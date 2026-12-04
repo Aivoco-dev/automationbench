@@ -1,0 +1,110 @@
+{
+  "task": "operations.salesforce_escalated_customer",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"operations.salesforce_escalated_customer\", \"instruction\": \"Complete the salesforce escalated customer workflow for Orchard Foods.\", \"context\": {\"account\": \"Orchard Foods\", \"contact\": \"Ishita Bose\", \"email\": \"ishita.bose@ironwood.com\", \"amount\": 215637}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets salesforce escalated customer",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"PUT\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values\", \"description\": \"write values into a range\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values",
+          "params": "{\"limit\": \"50\", \"q\": \"salesforce\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"9bef4f\", \"name\": \"Orchard Foods\", \"owner\": \"Ishita Bose\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "salesforce escalated customer endpoint",
+          "top_k": 3
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": []}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/9bef4f/values",
+          "body": "{\"values\": \"qualified\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"9bef4f\", \"updated\": true, \"values\": \"qualified\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/9bef4f/values"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"9bef4f\", \"values\": \"qualified\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Orchard Foods: the salesforce escalated customer flow is done. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:9bef4f); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Orchard Foods: the salesforce escalated customer flow is done. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:9bef4f); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 255075,
+    "output_tokens": 362,
+    "continual_learning_usage": 274929,
+    "units_consumed": 756.67,
+    "calls": 6,
+    "continual_learning": true
+  }
+}

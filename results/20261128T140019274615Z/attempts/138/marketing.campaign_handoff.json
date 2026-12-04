@@ -1,0 +1,94 @@
+{
+  "task": "marketing.campaign_handoff",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"marketing.campaign_handoff\", \"instruction\": \"Complete the campaign handoff workflow for Bluecrest Retail.\", \"context\": {\"account\": \"Bluecrest Retail\", \"contact\": \"Tara Menon\", \"email\": \"tara.menon@orchardfoods.com\", \"amount\": 193999}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets campaign handoff",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"POST\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets\", \"description\": \"create a spreadsheet with a title\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "params": "{\"limit\": \"50\", \"q\": \"campaign\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"9dec34\", \"name\": \"Bluecrest Retail\", \"owner\": \"Tara Menon\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Sending the update with only the fields the workflow asks for.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "body": "{\"values\": \"Follow up with Bluecrest Retail\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"9dec34\", \"updated\": true, \"values\": \"Follow up with Bluecrest Retail\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "One confirmation call, because a silent no-op is the usual failure mode.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"9dec34\", \"values\": \"Follow up with Bluecrest Retail\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Bluecrest Retail: the campaign handoff flow is done. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:9dec34); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Bluecrest Retail: the campaign handoff flow is done. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:9dec34); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 210613,
+    "output_tokens": 331,
+    "continual_learning_usage": 227038,
+    "units_consumed": 624.9,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

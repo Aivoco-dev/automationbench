@@ -1,0 +1,94 @@
+{
+  "task": "sales.advance_opportunity_stage",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"sales.advance_opportunity_stage\", \"instruction\": \"Complete the advance opportunity stage workflow for Lumen Analytics.\", \"context\": {\"account\": \"Lumen Analytics\", \"contact\": \"Asha Menon\", \"email\": \"asha.menon@pinegrovemedia.com\", \"amount\": 234469}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "crm advance opportunity stage",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"GET\", \"url\": \"https://api.automationbench.dev/crm/v2/contacts\", \"description\": \"search contacts by email or account\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/contacts",
+          "params": "{\"limit\": \"50\", \"q\": \"advance\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"1ce6d4\", \"name\": \"Lumen Analytics\", \"owner\": \"Asha Menon\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Applying the change now that the ids are confirmed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/crm/v2/contacts",
+          "body": "{\"stage\": \"sent\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"1ce6d4\", \"updated\": true, \"stage\": \"sent\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/contacts"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"1ce6d4\", \"stage\": \"sent\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the advance opportunity stage workflow for Lumen Analytics. Updated the CRM record for Lumen Analytics. Verified each change by reading the records back (crm:1ce6d4); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Finished the advance opportunity stage workflow for Lumen Analytics. Updated the CRM record for Lumen Analytics. Verified each change by reading the records back (crm:1ce6d4); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 216051,
+    "output_tokens": 335,
+    "continual_learning_usage": 226947,
+    "units_consumed": 628.54,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

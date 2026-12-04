@@ -1,0 +1,94 @@
+{
+  "task": "hr.monday_pip_tracking",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"hr.monday_pip_tracking\", \"instruction\": \"Complete the monday pip tracking workflow for Quanta Robotics.\", \"context\": {\"account\": \"Quanta Robotics\", \"contact\": \"Bilal Khan\", \"email\": \"bilal.khan@orchardfoods.com\", \"amount\": 93549}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "hr monday pip tracking",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"GET\", \"url\": \"https://api.automationbench.dev/hr/v1/employees\", \"description\": \"list employees by department, manager or status\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/hr/v1/employees",
+          "params": "{\"limit\": \"10\", \"q\": \"monday\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"eb9e51\", \"name\": \"Quanta Robotics\", \"owner\": \"Bilal Khan\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/hr/v1/employees",
+          "body": "{\"state\": \"qualified\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"eb9e51\", \"updated\": true, \"state\": \"qualified\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/hr/v1/employees"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"eb9e51\", \"state\": \"qualified\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Quanta Robotics: the monday pip tracking flow is done. Updated the HR record for Bilal Khan. Verified each change by reading the records back (hr:eb9e51); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Quanta Robotics: the monday pip tracking flow is done. Updated the HR record for Bilal Khan. Verified each change by reading the records back (hr:eb9e51); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 221355,
+    "output_tokens": 283,
+    "continual_learning_usage": 237123,
+    "units_consumed": 653.5,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "task": "marketing.seasonal_campaign",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"marketing.seasonal_campaign\", \"instruction\": \"Complete the seasonal campaign workflow for Ironwood Freight.\", \"context\": {\"account\": \"Ironwood Freight\", \"contact\": \"Bilal Khan\", \"email\": \"bilal.khan@redstone.com\", \"amount\": 204041}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Searching the simulated app catalogue for the resource this workflow touches.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets seasonal campaign",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"GET\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values\", \"description\": \"read a range in A1 notation\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values",
+          "params": "{\"limit\": \"50\", \"q\": \"seasonal\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"4dedb3\", \"name\": \"Ironwood Freight\", \"owner\": \"Bilal Khan\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Applying the change now that the ids are confirmed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/4dedb3/values",
+          "body": "{\"values\": \"2026-12-02T10:00:00Z\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"4dedb3\", \"updated\": true, \"values\": \"2026-12-02T10:00:00Z\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/4dedb3/values"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"4dedb3\", \"values\": \"2026-12-02T10:00:00Z\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the seasonal campaign workflow for Ironwood Freight. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:4dedb3); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Finished the seasonal campaign workflow for Ironwood Freight. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:4dedb3); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 219061,
+    "output_tokens": 341,
+    "continual_learning_usage": 235247,
+    "units_consumed": 648.08,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

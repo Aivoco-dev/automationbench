@@ -1,0 +1,94 @@
+{
+  "task": "operations.fleet_vehicle_maintenance",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"operations.fleet_vehicle_maintenance\", \"instruction\": \"Complete the fleet vehicle maintenance workflow for Umbra Security.\", \"context\": {\"account\": \"Umbra Security\", \"contact\": \"Chetan Rao\", \"email\": \"chetan.rao@orchardfoods.com\", \"amount\": 80505}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets fleet vehicle maintenance",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"PUT\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values\", \"description\": \"write values into a range\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values",
+          "params": "{\"limit\": \"25\", \"q\": \"fleet\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"a59378\", \"name\": \"Umbra Security\", \"owner\": \"Chetan Rao\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Sending the update with only the fields the workflow asks for.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/a59378/values",
+          "body": "{\"values\": \"Follow up with Umbra Security\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"a59378\", \"updated\": true, \"values\": \"Follow up with Umbra Security\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/a59378/values"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"a59378\", \"values\": \"Follow up with Umbra Security\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Worked the fleet vehicle maintenance flow for Umbra Security. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:a59378); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Worked the fleet vehicle maintenance flow for Umbra Security. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:a59378); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 217058,
+    "output_tokens": 307,
+    "continual_learning_usage": 233947,
+    "units_consumed": 643.88,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

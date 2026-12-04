@@ -1,0 +1,110 @@
+{
+  "task": "support.gorgias_order_lookup",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"support.gorgias_order_lookup\", \"instruction\": \"Complete the gorgias order lookup workflow for Halcyon Health.\", \"context\": {\"account\": \"Halcyon Health\", \"contact\": \"Jai Verma\", \"email\": \"jai.verma@bluecrest.com\", \"amount\": 182213}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "gmail gorgias order lookup",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"POST\", \"url\": \"https://api.automationbench.dev/gmail/v1/messages\", \"description\": \"create a draft or send a message\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "params": "{\"limit\": \"25\", \"q\": \"gorgias\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"c28db9\", \"name\": \"Halcyon Health\", \"owner\": \"Jai Verma\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "gorgias order lookup endpoint",
+          "top_k": 3
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": []}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "POST",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "body": "{\"labels\": \"Follow up with Halcyon Health\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"c28db9\", \"updated\": true, \"labels\": \"Follow up with Halcyon Health\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"c28db9\", \"labels\": \"Follow up with Halcyon Health\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the gorgias order lookup workflow for Halcyon Health. Handled the mailbox thread from jai.verma@bluecrest.com. Verified each change by reading the records back (gmail:c28db9); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Finished the gorgias order lookup workflow for Halcyon Health. Handled the mailbox thread from jai.verma@bluecrest.com. Verified each change by reading the records back (gmail:c28db9); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 254554,
+    "output_tokens": 373,
+    "continual_learning_usage": 273971,
+    "units_consumed": 754.31,
+    "calls": 6,
+    "continual_learning": true
+  }
+}

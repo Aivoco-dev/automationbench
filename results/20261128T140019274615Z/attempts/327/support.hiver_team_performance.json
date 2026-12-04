@@ -1,0 +1,94 @@
+{
+  "task": "support.hiver_team_performance",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"support.hiver_team_performance\", \"instruction\": \"Complete the hiver team performance workflow for Northwind Labs.\", \"context\": {\"account\": \"Northwind Labs\", \"contact\": \"Hari Prasad\", \"email\": \"hari.prasad@orchardfoods.com\", \"amount\": 107635}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "gmail hiver team performance",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"PATCH\", \"url\": \"https://api.automationbench.dev/gmail/v1/messages/{id}\", \"description\": \"change labels or read state of a message\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages/{id}",
+          "params": "{\"limit\": \"25\", \"q\": \"hiver\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"2a45d4\", \"name\": \"Northwind Labs\", \"owner\": \"Hari Prasad\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "POST",
+          "url": "https://api.automationbench.dev/gmail/v1/messages/2a45d4",
+          "body": "{\"labels\": \"qualified\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"2a45d4\", \"updated\": true, \"labels\": \"qualified\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages/2a45d4"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"2a45d4\", \"labels\": \"qualified\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Worked the hiver team performance flow for Northwind Labs. Handled the mailbox thread from hari.prasad@orchardfoods.com. Verified each change by reading the records back (gmail:2a45d4); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Worked the hiver team performance flow for Northwind Labs. Handled the mailbox thread from hari.prasad@orchardfoods.com. Verified each change by reading the records back (gmail:2a45d4); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 216358,
+    "output_tokens": 325,
+    "continual_learning_usage": 232127,
+    "units_consumed": 639.6,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

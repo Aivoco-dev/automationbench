@@ -1,0 +1,110 @@
+{
+  "task": "marketing.topic_cluster",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"marketing.topic_cluster\", \"instruction\": \"Complete the topic cluster workflow for Tessera Cloud.\", \"context\": {\"account\": \"Tessera Cloud\", \"contact\": \"Asha Menon\", \"email\": \"asha.menon@northwind.com\", \"amount\": 180217}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets topic cluster",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"POST\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets\", \"description\": \"create a spreadsheet with a title\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "params": "{\"limit\": \"25\", \"q\": \"topic\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"3a1eee\", \"name\": \"Tessera Cloud\", \"owner\": \"Asha Menon\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "topic cluster endpoint",
+          "top_k": 3
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": []}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "body": "{\"values\": \"active\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"3a1eee\", \"updated\": true, \"values\": \"active\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"3a1eee\", \"values\": \"active\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the topic cluster workflow for Tessera Cloud. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:3a1eee); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Finished the topic cluster workflow for Tessera Cloud. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:3a1eee); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 255695,
+    "output_tokens": 386,
+    "continual_learning_usage": 275237,
+    "units_consumed": 757.79,
+    "calls": 6,
+    "continual_learning": true
+  }
+}

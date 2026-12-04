@@ -1,0 +1,110 @@
+{
+  "task": "marketing.podcast_episode_promotion",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"marketing.podcast_episode_promotion\", \"instruction\": \"Complete the podcast episode promotion workflow for Quanta Robotics.\", \"context\": {\"account\": \"Quanta Robotics\", \"contact\": \"Nisha Pillai\", \"email\": \"nisha.pillai@quantarobotics.com\", \"amount\": 26908}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Searching the simulated app catalogue for the resource this workflow touches.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets podcast episode promotion",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"GET\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values\", \"description\": \"read a range in A1 notation\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/{id}/values",
+          "params": "{\"limit\": \"10\", \"q\": \"podcast\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"8e9db2\", \"name\": \"Quanta Robotics\", \"owner\": \"Nisha Pillai\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/8e9db2/values",
+          "body": "{\"values\": \"active\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"8e9db2\", \"updated\": true, \"values\": \"active\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/8e9db2/values"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"8e9db2\", \"values\": \"active\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the podcast episode promotion workflow for Quanta Robotics. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:8e9db2); nothing else in the workspace was modified."
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets/8e9db2/values"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"8e9db2\", \"values\": \"active\", \"verified\": true}"
+    }
+  ],
+  "answer": "Finished the podcast episode promotion workflow for Quanta Robotics. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:8e9db2); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 254485,
+    "output_tokens": 404,
+    "continual_learning_usage": 273545,
+    "units_consumed": 753.43,
+    "calls": 6,
+    "continual_learning": true
+  }
+}

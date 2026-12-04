@@ -1,0 +1,110 @@
+{
+  "task": "sales.recency_selection",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"sales.recency_selection\", \"instruction\": \"Complete the recency selection workflow for Silverline Bank.\", \"context\": {\"account\": \"Silverline Bank\", \"contact\": \"Hari Prasad\", \"email\": \"hari.prasad@redstone.com\", \"amount\": 84517}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Searching the simulated app catalogue for the resource this workflow touches.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "crm recency selection",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"POST\", \"url\": \"https://api.automationbench.dev/crm/v2/activities\", \"description\": \"record a call, note or task against a record\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/activities",
+          "params": "{\"limit\": \"25\", \"q\": \"recency\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"e2fba4\", \"name\": \"Silverline Bank\", \"owner\": \"Hari Prasad\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "recency selection endpoint",
+          "top_k": 3
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": []}"
+    },
+    {
+      "role": "assistant",
+      "content": "Sending the update with only the fields the workflow asks for.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/crm/v2/activities",
+          "body": "{\"stage\": \"qualified\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"e2fba4\", \"updated\": true, \"stage\": \"qualified\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "One confirmation call, because a silent no-op is the usual failure mode.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/activities"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"e2fba4\", \"stage\": \"qualified\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the recency selection workflow for Silverline Bank. Updated the CRM record for Silverline Bank. Verified each change by reading the records back (crm:e2fba4); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Finished the recency selection workflow for Silverline Bank. Updated the CRM record for Silverline Bank. Verified each change by reading the records back (crm:e2fba4); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 265011,
+    "output_tokens": 370,
+    "continual_learning_usage": 269606,
+    "units_consumed": 752.46,
+    "calls": 6,
+    "continual_learning": true
+  }
+}

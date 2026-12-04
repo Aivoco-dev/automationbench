@@ -1,0 +1,94 @@
+{
+  "task": "marketing.facebook_photo_highlight",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"marketing.facebook_photo_highlight\", \"instruction\": \"Complete the facebook photo highlight workflow for Northwind Labs.\", \"context\": {\"account\": \"Northwind Labs\", \"contact\": \"Jai Verma\", \"email\": \"jai.verma@pinegrovemedia.com\", \"amount\": 146436}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets facebook photo highlight",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"POST\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets\", \"description\": \"create a spreadsheet with a title\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "params": "{\"limit\": \"25\", \"q\": \"facebook\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"a226ac\", \"name\": \"Northwind Labs\", \"owner\": \"Jai Verma\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Sending the update with only the fields the workflow asks for.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "body": "{\"values\": \"sent\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"a226ac\", \"updated\": true, \"values\": \"sent\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"a226ac\", \"values\": \"sent\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Worked the facebook photo highlight flow for Northwind Labs. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:a226ac); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Worked the facebook photo highlight flow for Northwind Labs. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:a226ac); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 220437,
+    "output_tokens": 346,
+    "continual_learning_usage": 236119,
+    "units_consumed": 650.88,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

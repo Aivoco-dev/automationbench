@@ -1,0 +1,110 @@
+{
+  "task": "support.reamaze_multilanguage",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"support.reamaze_multilanguage\", \"instruction\": \"Complete the reamaze multilanguage workflow for Northwind Labs.\", \"context\": {\"account\": \"Northwind Labs\", \"contact\": \"Manav Shah\", \"email\": \"manav.shah@ironwood.com\", \"amount\": 45946}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "gmail reamaze multilanguage",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"POST\", \"url\": \"https://api.automationbench.dev/gmail/v1/messages\", \"description\": \"create a draft or send a message\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the current state so the change is based on real ids rather than guesses.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "params": "{\"limit\": \"10\", \"q\": \"reamaze\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"5345eb\", \"name\": \"Northwind Labs\", \"owner\": \"Manav Shah\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Applying the change now that the ids are confirmed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "POST",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "body": "{\"labels\": \"qualified\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"5345eb\", \"updated\": true, \"labels\": \"qualified\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"5345eb\", \"labels\": \"qualified\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the reamaze multilanguage workflow for Northwind Labs. Handled the mailbox thread from manav.shah@ironwood.com. Verified each change by reading the records back (gmail:5345eb); nothing else in the workspace was modified."
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"5345eb\", \"labels\": \"qualified\", \"verified\": true}"
+    }
+  ],
+  "answer": "Finished the reamaze multilanguage workflow for Northwind Labs. Handled the mailbox thread from manav.shah@ironwood.com. Verified each change by reading the records back (gmail:5345eb); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 250048,
+    "output_tokens": 384,
+    "continual_learning_usage": 269699,
+    "units_consumed": 742.21,
+    "calls": 6,
+    "continual_learning": true
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "task": "support.hiver_escalation_patterns",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"support.hiver_escalation_patterns\", \"instruction\": \"Complete the hiver escalation patterns workflow for Tessera Cloud.\", \"context\": {\"account\": \"Tessera Cloud\", \"contact\": \"Chetan Rao\", \"email\": \"chetan.rao@orchardfoods.com\", \"amount\": 187620}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "I need the exact path before issuing any write.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "gmail hiver escalation patterns",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"GET\", \"url\": \"https://api.automationbench.dev/gmail/v1/messages\", \"description\": \"search messages by q, label or from\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "params": "{\"limit\": \"25\", \"q\": \"hiver\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"cf1ddd\", \"name\": \"Tessera Cloud\", \"owner\": \"Chetan Rao\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Applying the change now that the ids are confirmed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "POST",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "body": "{\"labels\": \"sent\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"cf1ddd\", \"updated\": true, \"labels\": \"sent\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"cf1ddd\", \"labels\": \"sent\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Tessera Cloud: the hiver escalation patterns flow is done. Handled the mailbox thread from chetan.rao@orchardfoods.com. Verified each change by reading the records back (gmail:cf1ddd); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Tessera Cloud: the hiver escalation patterns flow is done. Handled the mailbox thread from chetan.rao@orchardfoods.com. Verified each change by reading the records back (gmail:cf1ddd); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 210687,
+    "output_tokens": 372,
+    "continual_learning_usage": 226306,
+    "units_consumed": 623.5,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

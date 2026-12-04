@@ -1,0 +1,94 @@
+{
+  "task": "sales.chatgpt_lead_classification_pipeline",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"sales.chatgpt_lead_classification_pipeline\", \"instruction\": \"Complete the chatgpt lead classification pipeline workflow for Umbra Security.\", \"context\": {\"account\": \"Umbra Security\", \"contact\": \"Nisha Pillai\", \"email\": \"nisha.pillai@northwind.com\", \"amount\": 98610}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "crm chatgpt lead classification pipeline",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"GET\", \"url\": \"https://api.automationbench.dev/crm/v2/accounts\", \"description\": \"search accounts by name, owner or segment\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/accounts",
+          "params": "{\"limit\": \"50\", \"q\": \"chatgpt\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"f7c8af\", \"name\": \"Umbra Security\", \"owner\": \"Nisha Pillai\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/crm/v2/accounts",
+          "body": "{\"stage\": \"sent\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"f7c8af\", \"updated\": true, \"stage\": \"sent\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/accounts"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"f7c8af\", \"stage\": \"sent\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Worked the chatgpt lead classification pipeline flow for Umbra Security. Updated the CRM record for Umbra Security. Verified each change by reading the records back (crm:f7c8af); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Worked the chatgpt lead classification pipeline flow for Umbra Security. Updated the CRM record for Umbra Security. Verified each change by reading the records back (crm:f7c8af); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 219204,
+    "output_tokens": 315,
+    "continual_learning_usage": 235322,
+    "units_consumed": 648.28,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

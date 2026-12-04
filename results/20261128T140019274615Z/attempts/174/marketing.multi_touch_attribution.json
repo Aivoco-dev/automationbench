@@ -1,0 +1,94 @@
+{
+  "task": "marketing.multi_touch_attribution",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"marketing.multi_touch_attribution\", \"instruction\": \"Complete the multi touch attribution workflow for Redstone Energy.\", \"context\": {\"account\": \"Redstone Energy\", \"contact\": \"Lakshmi Das\", \"email\": \"lakshmi.das@orchardfoods.com\", \"amount\": 215898}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Searching the simulated app catalogue for the resource this workflow touches.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "sheets multi touch attribution",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"POST\", \"url\": \"https://api.automationbench.dev/sheets/v4/spreadsheets\", \"description\": \"create a spreadsheet with a title\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "The prompt names a record, so the lookup has to come before the update.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "params": "{\"limit\": \"25\", \"q\": \"multi\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"c9014d\", \"name\": \"Redstone Energy\", \"owner\": \"Lakshmi Das\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Applying the change now that the ids are confirmed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets",
+          "body": "{\"values\": \"qualified\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"c9014d\", \"updated\": true, \"values\": \"qualified\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/sheets/v4/spreadsheets"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"c9014d\", \"values\": \"qualified\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the multi touch attribution workflow for Redstone Energy. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:c9014d); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Finished the multi touch attribution workflow for Redstone Energy. Wrote the tracker rows in the shared sheet. Verified each change by reading the records back (sheets:c9014d); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 212142,
+    "output_tokens": 319,
+    "continual_learning_usage": 228760,
+    "units_consumed": 629.55,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

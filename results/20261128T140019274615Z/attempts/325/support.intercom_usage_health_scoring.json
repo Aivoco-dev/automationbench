@@ -1,0 +1,94 @@
+{
+  "task": "support.intercom_usage_health_scoring",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"support.intercom_usage_health_scoring\", \"instruction\": \"Complete the intercom usage health scoring workflow for Tessera Cloud.\", \"context\": {\"account\": \"Tessera Cloud\", \"contact\": \"Jai Verma\", \"email\": \"jai.verma@halcyonhealth.com\", \"amount\": 87428}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "gmail intercom usage health scoring",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"GET\", \"url\": \"https://api.automationbench.dev/gmail/v1/messages\", \"description\": \"search messages by q, label or from\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "params": "{\"limit\": \"50\", \"q\": \"intercom\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"c1f506\", \"name\": \"Tessera Cloud\", \"owner\": \"Jai Verma\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "POST",
+          "url": "https://api.automationbench.dev/gmail/v1/messages",
+          "body": "{\"labels\": \"sent\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"c1f506\", \"updated\": true, \"labels\": \"sent\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "One confirmation call, because a silent no-op is the usual failure mode.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/gmail/v1/messages"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"c1f506\", \"labels\": \"sent\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Worked the intercom usage health scoring flow for Tessera Cloud. Handled the mailbox thread from jai.verma@halcyonhealth.com. Verified each change by reading the records back (gmail:c1f506); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Worked the intercom usage health scoring flow for Tessera Cloud. Handled the mailbox thread from jai.verma@halcyonhealth.com. Verified each change by reading the records back (gmail:c1f506); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 217136,
+    "output_tokens": 314,
+    "continual_learning_usage": 233517,
+    "units_consumed": 643.04,
+    "calls": 5,
+    "continual_learning": true
+  }
+}

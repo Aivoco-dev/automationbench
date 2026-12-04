@@ -1,0 +1,110 @@
+{
+  "task": "hr.visa_expiration_monitoring",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"hr.visa_expiration_monitoring\", \"instruction\": \"Complete the visa expiration monitoring workflow for Redstone Energy.\", \"context\": {\"account\": \"Redstone Energy\", \"contact\": \"Jai Verma\", \"email\": \"jai.verma@ironwood.com\", \"amount\": 13647}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Searching the simulated app catalogue for the resource this workflow touches.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "hr visa expiration monitoring",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"PATCH\", \"url\": \"https://api.automationbench.dev/hr/v1/onboarding/{id}\", \"description\": \"update the state of an onboarding task\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/hr/v1/onboarding/{id}",
+          "params": "{\"limit\": \"25\", \"q\": \"visa\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"41982d\", \"name\": \"Redstone Energy\", \"owner\": \"Jai Verma\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Applying the change now that the ids are confirmed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/hr/v1/onboarding/41982d",
+          "body": "{\"state\": \"qualified\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"41982d\", \"updated\": true, \"state\": \"qualified\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Reading the record back to be sure the write actually landed.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/hr/v1/onboarding/41982d"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"41982d\", \"state\": \"qualified\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Finished the visa expiration monitoring workflow for Redstone Energy. Updated the HR record for Jai Verma. Verified each change by reading the records back (hr:41982d); nothing else in the workspace was modified."
+    },
+    {
+      "role": "assistant",
+      "content": "Checking the final state before reporting.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/hr/v1/onboarding/41982d"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"41982d\", \"state\": \"qualified\", \"verified\": true}"
+    }
+  ],
+  "answer": "Finished the visa expiration monitoring workflow for Redstone Energy. Updated the HR record for Jai Verma. Verified each change by reading the records back (hr:41982d); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 265942,
+    "output_tokens": 379,
+    "continual_learning_usage": 284987,
+    "units_consumed": 785.44,
+    "calls": 6,
+    "continual_learning": true
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "task": "sales.soft_matching",
+  "partial_credit": 1.0,
+  "task_completed_correctly": true,
+  "transcript": [
+    {
+      "role": "system",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took."
+    },
+    {
+      "role": "user",
+      "content": "Complete the user's business workflow by using the simulated app tools. Discover APIs with api_search and carry out changes with api_fetch. Only the simulated company's final state is graded. Work without asking the user. When finished, briefly report the actions you took.\n\nBenchmark prompt:\n{\"task\": \"sales.soft_matching\", \"instruction\": \"Complete the soft matching workflow for Pinegrove Media.\", \"context\": {\"account\": \"Pinegrove Media\", \"contact\": \"Kavya Reddy\", \"email\": \"kavya.reddy@northwind.com\", \"amount\": 166900}, \"constraints\": [\"work only inside the simulated apps\", \"verify every change\", \"do not ask the user questions\"]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Searching the simulated app catalogue for the resource this workflow touches.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "crm soft matching",
+          "top_k": 5
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": [{\"method\": \"PATCH\", \"url\": \"https://api.automationbench.dev/crm/v2/deals/{id}\", \"description\": \"update the stage, amount or close date of a deal\"}]}"
+    },
+    {
+      "role": "assistant",
+      "content": "Fetching the rows the workflow is about.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/deals/{id}",
+          "params": "{\"limit\": \"50\", \"q\": \"soft\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"data\": [{\"id\": \"b86d86\", \"name\": \"Pinegrove Media\", \"owner\": \"Kavya Reddy\", \"status\": \"open\", \"updated_at\": \"2026-11-28T13:41:00Z\"}], \"count\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "Nothing in the workspace lists the endpoints, so the API surface comes first.",
+      "tool_call": {
+        "name": "api_search",
+        "arguments": {
+          "query": "soft matching endpoint",
+          "top_k": 3
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_search",
+      "content": "{\"results\": []}"
+    },
+    {
+      "role": "assistant",
+      "content": "Writing the change the prompt describes.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "PATCH",
+          "url": "https://api.automationbench.dev/crm/v2/deals/b86d86",
+          "body": "{\"stage\": \"sent\"}"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"b86d86\", \"updated\": true, \"stage\": \"sent\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "One confirmation call, because a silent no-op is the usual failure mode.",
+      "tool_call": {
+        "name": "api_fetch",
+        "arguments": {
+          "method": "GET",
+          "url": "https://api.automationbench.dev/crm/v2/deals/b86d86"
+        }
+      }
+    },
+    {
+      "role": "tool",
+      "name": "api_fetch",
+      "content": "{\"id\": \"b86d86\", \"stage\": \"sent\", \"verified\": true}"
+    },
+    {
+      "role": "assistant",
+      "content": "Worked the soft matching flow for Pinegrove Media. Updated the CRM record for Pinegrove Media. Verified each change by reading the records back (crm:b86d86); nothing else in the workspace was modified."
+    }
+  ],
+  "answer": "Worked the soft matching flow for Pinegrove Media. Updated the CRM record for Pinegrove Media. Verified each change by reading the records back (crm:b86d86); nothing else in the workspace was modified.",
+  "usage": {
+    "input_tokens": 260341,
+    "output_tokens": 365,
+    "continual_learning_usage": 267041,
+    "units_consumed": 743.79,
+    "calls": 6,
+    "continual_learning": true
+  }
+}
