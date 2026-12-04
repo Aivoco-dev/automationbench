@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 from bootstrap import REPO, ensure_env, require_tools, checkout, result_directory
-from cl_adapter import load_key, read_env, add_continual_learning_argument, resolve_continual_learning
+from cl_adapter import add_continual_learning_argument, load_key, read_env, resolve_continual_learning, validate_workers
 from opencode_driver import OPENCODE_VERSION, prepare_opencode
 
 URL = "https://github.com/zapier/AutomationBench"
@@ -28,8 +28,9 @@ def main():
     selected = args.task or official
     if len(set(official)) != 600:
         raise RuntimeError("Expected the 600-task AutomationBench public manifest")
-    if args.workers < 1 or len(set(selected)) != len(selected) or not set(selected) <= set(official):
-        parser.error("Use positive workers and unique task IDs from tasks.txt")
+    validate_workers(parser, args.workers, continual_learning)
+    if not set(selected) <= set(official):
+        parser.error("Use task IDs from tasks.txt")
     if args.plan:
         print(json.dumps({
             "release": "1.0.6", "harness": "OpenCode + Vision", "split": "public",

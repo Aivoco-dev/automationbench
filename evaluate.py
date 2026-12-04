@@ -16,7 +16,10 @@ from automationbench.scripts.eval import _task_name
 from automationbench.tools.api import api_fetch, api_search, base64_encode
 
 from bootstrap import REPO
-from cl_adapter import add_continual_learning_argument, bridge, load_key, read_env, resolve_continual_learning
+from cl_adapter import (
+    add_continual_learning_argument, bridge, load_key, read_env,
+    resolve_continual_learning, run_weights, validate_workers,
+)
 from opencode_driver import OpenCode
 
 SYSTEM = (
@@ -27,7 +30,7 @@ SYSTEM = (
 )
 
 
-def run_attempt(row, task, env, key, output, *, continual_learning):
+def run_attempt(row, task, env, key, output, *, continual_learning, weights_path=None):
     state = asyncio.run(env.setup_state(dict(row)))
     world = state["world"]
     lock = threading.Lock()
@@ -42,7 +45,9 @@ def run_attempt(row, task, env, key, output, *, continual_learning):
             except (KeyError, TypeError, ValueError):
                 return {"isError": True, "content": [{"type": "text", "text": "Invalid simulator tool arguments"}]}
 
-    with bridge(key, limit=50, rpc=rpc, continual_learning=continual_learning) as (url, token, vision):
+    with bridge(
+        key, limit=50, rpc=rpc, continual_learning=continual_learning, weights_path=weights_path,
+    ) as (url, token, vision):
         with tempfile.TemporaryDirectory(prefix="vision-automation-") as profile:
             open_code = OpenCode(Path(profile), url, token, [
                 sys.executable, str(REPO / "mcp_tools.py"), url.removesuffix("/v1") + "/tools", token,
@@ -57,6 +62,7 @@ def run_attempt(row, task, env, key, output, *, continual_learning):
                 record = {"task": task, "error": str(error)}
             record["usage"] = vision.report()
     safe_name = task.replace("/", "_")
+    output.mkdir(parents=True, exist_ok=True)
     (output / (safe_name + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n")
     print(task, "error" if "error" in record else record["task_completed_correctly"], flush=True)
     return record
@@ -74,6 +80,7 @@ def main():
         continual_learning = resolve_continual_learning(args.continual_learning, read_env(REPO))
     except ValueError as error:
         parser.error(str(error))
+    validate_workers(parser, args.workers, continual_learning)
     dataset = get_combined_dataset(PUBLIC_DOMAINS)
     if len(dataset) != 600:
         raise RuntimeError(f"Expected 600 tasks, found {len(dataset)}")
@@ -83,21 +90,29 @@ def main():
     names = (REPO / "tasks.txt").read_text().splitlines()
     if args.task and not set(args.task) <= set(names):
         parser.error("Provide task IDs from the public manifest")
-    indices = [index for index, name in enumerate(names) if not args.task or name in args.task]
-    selected_names = [names[index] for index in indices]
+    selected_names = args.task or names
+    indices_by_name = {name: index for index, name in enumerate(names)}
+    indices = [indices_by_name[name] for name in selected_names]
     dataset = dataset.select(indices)
     if args.plan:
         print(json.dumps({"task_count": len(dataset), "continual_learning": continual_learning, "tasks": selected_names}, indent=2))
         return 0
-    if args.workers < 1 or args.output is None:
-        parser.error("Provide positive workers and an output directory")
+    if args.output is None:
+        parser.error("Provide an output directory")
     key = load_key(REPO)
     env = AutomationBenchEnv(dataset=dataset, rubric=create_rubric(), max_turns=50, toolset="api")
-    with ThreadPoolExecutor(max_workers=args.workers) as executor:
-        records = list(executor.map(
-            lambda row, task: run_attempt(row, task, env, key, args.output, continual_learning=continual_learning),
-            dataset, selected_names,
-        ))
+    revisits = len(set(selected_names)) != len(selected_names)
+
+    def evaluate_attempt(attempt):
+        index, (row, task) = attempt
+        output = args.output / "attempts" / f"{index:03d}" if revisits else args.output
+        return run_attempt(
+            row, task, env, key, output,
+            continual_learning=continual_learning, weights_path=weights_path,
+        )
+
+    with run_weights(continual_learning) as weights_path, ThreadPoolExecutor(max_workers=args.workers) as executor:
+        records = list(executor.map(evaluate_attempt, enumerate(zip(dataset, selected_names), 1)))
     complete = [record for record in records if "error" not in record]
     summary = {
         "planned": len(records), "graded": len(complete), "errors": len(records) - len(complete),

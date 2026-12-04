@@ -6,14 +6,14 @@
 
 1. Install Python 3.9+, Git, and uv. Have Node.js with npm available if OpenCode 1.19.5 is absent.
 2. Set `VISPARK_LAB_API` in this repository’s `.env`. Copy `.env.example` if needed.
-3. Double-click `Start.command` or run `./start` to run all 600 public tasks. The launcher checks out the pinned Zapier release, installs its locked dependencies, and installs pinned OpenCode locally if needed. Set `BENCH_WORKERS` in `.env` to change default concurrency.
+3. Double-click `Start.command` or run `./start` to run all 600 public tasks. The launcher checks out the pinned Zapier release, installs its locked dependencies, and installs pinned OpenCode locally if needed. Set `BENCH_WORKERS` in `.env` to change default concurrency when continual learning is off.
 
 ```sh
 ./start --plan
 ./start --task sales.multi_hop_lookup
 ```
 
-OpenCode uses Zapier’s simulated apps through the local tool adapter. Each task starts with a fresh simulated company. With continual learning enabled, Vision starts each task with empty learning weights. The launcher uses local task labels from `tasks.txt`. Zapier's original assertions grade the simulated company's final state.
+OpenCode uses Zapier’s simulated apps through the local tool adapter. Each task starts with a fresh simulated company. The launcher uses local task labels from `tasks.txt`. Zapier's original assertions grade the simulated company's final state.
 
 ## Continual learning
 
@@ -25,9 +25,13 @@ Set `CONTINUAL_LEARNING=on` or `CONTINUAL_LEARNING=off` in this repo’s `.env` 
 ./start --plan --no-continual-learning
 ```
 
-Both modes use the same tasks, harness, and conversation history within each task. Turning continual learning off skips the additional learning call and the use of learning weights. `run.json` records the selected mode.
+With continual learning on, each benchmark run starts with empty weights. Each task starts with a fresh conversation and inherits the latest weights from the run. Tasks run sequentially with `--workers 1`. Repeat `--task` in the order you want, including any task you want to revisit. A revisit inherits the latest weights, including learning from intervening tasks. Weights are discarded when the run ends.
+
+With continual learning off, tasks can run in parallel. `run.json` records the selected mode and task list.
 
 ## Results
+
+When a run revisits a task, each attempt has its own directory under `results/<run>/attempts/<number>/`.
 
 Open `results/<run>/summary.json` for strict pass rate, partial credit, and the number of errors. Aborted tasks contribute zero to the reported aggregate. `run.json` records the release, settings, and task IDs. Each task has an individual JSON result with Vision usage.
 
