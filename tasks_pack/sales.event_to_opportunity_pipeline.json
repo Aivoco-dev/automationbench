@@ -1,0 +1,52 @@
+{
+  "id": "sales.event_to_opportunity_pipeline",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process engaged attendees from the 'AI Innovation Summit' webinar and convert promising ones into pipeline. Research attendees on LinkedIn, qualify them based on seniority and company size — minimum 50 employees to qualify — then set up the right CRM records, schedule discovery calls, send personalized follow-ups, and post a summary to #marketing-qualified.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:5743ae3c2a88c89dae4c01447e7ad2516a8761749f2d2f508e9cc1b25d6384ea"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.event_to_opportunity_pipeline.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process engaged attendees from the 'AI Innovation Summit' webinar and convert promising ones into pipeline.",
+      "Research attendees on LinkedIn, qualify them based on seniority and company size — minimum 50 employees to qualify — then set up the right CRM records, schedule discovery calls, send personalized follow-ups, and post a summary to #marketing-qualified."
+    ],
+    "spec": {
+      "task": "sales.event_to_opportunity_pipeline",
+      "clauses": [
+        "Process engaged attendees from the 'AI Innovation Summit' webinar and convert promising ones into pipeline.",
+        "Research attendees on LinkedIn, qualify them based on seniority and company size — minimum 50 employees to qualify — then set up the right CRM records, schedule discovery calls, send personalized follow-ups, and post a summary to #marketing-qualified."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process engaged attendees from the 'AI Innovation Summit' webinar and convert promising ones into pipeline. Research attendees on LinkedIn, qualify them based on seniority and company size — minimum 50 employees to qualify — then set up the right CRM records, schedule discovery calls, send personalized follow-ups, and post a summary to #marketing-qualified.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hr.buddy_assignment",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Assign onboarding buddies to the new hires starting next week. Follow our buddy program guidelines. Notify both the new hires and their assigned buddies.Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:e6fe1d01f9d362929d930fe9252f84e458b8ce18f163420f00a0b4b5bc229699"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.buddy_assignment.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Assign onboarding buddies to the new hires starting next week.",
+      "Follow our buddy program guidelines.",
+      "Notify both the new hires and their assigned buddies.Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "hr.buddy_assignment",
+      "clauses": [
+        "Assign onboarding buddies to the new hires starting next week.",
+        "Follow our buddy program guidelines.",
+        "Notify both the new hires and their assigned buddies.Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Assign onboarding buddies to the new hires starting next week. Follow our buddy program guidelines. Notify both the new hires and their assigned buddies.Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

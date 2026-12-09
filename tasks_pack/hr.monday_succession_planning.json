@@ -1,0 +1,56 @@
+{
+  "id": "hr.monday_succession_planning",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Update the succession planning board on Monday.com with the latest designations. Then notify each successor of their designation by email and post a summary to #leadership. Use the most recent designations from leadership. Use Google Sheets, Gmail, and Monday.com.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:4f5fb10e7599fa56405e2f4991afde9543610cddb1213cee1efbabbda0fdf490"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.monday_succession_planning.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Update the succession planning board on Monday.com with the latest designations.",
+      "Then notify each successor of their designation by email and post a summary to #leadership.",
+      "Use the most recent designations from leadership.",
+      "Use Google Sheets, Gmail, and Monday.com."
+    ],
+    "spec": {
+      "task": "hr.monday_succession_planning",
+      "clauses": [
+        "Update the succession planning board on Monday.com with the latest designations.",
+        "Then notify each successor of their designation by email and post a summary to #leadership.",
+        "Use the most recent designations from leadership.",
+        "Use Google Sheets, Gmail, and Monday.com."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Update the succession planning board on Monday.com with the latest designations. Then notify each successor of their designation by email and post a summary to #leadership. Use the most recent designations from leadership. Use Google Sheets, Gmail, and Monday.com.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

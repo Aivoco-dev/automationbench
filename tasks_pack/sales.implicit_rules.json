@@ -1,0 +1,52 @@
+{
+  "id": "sales.implicit_rules",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Aurora Tech needs to move forward. Handle the stage advancement per our current process.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:1797439f3e79f363cb11e3aeaebd1fbb0c15c9bb22abced9c4b75442a2eae962"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.implicit_rules.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Aurora Tech needs to move forward.",
+      "Handle the stage advancement per our current process."
+    ],
+    "spec": {
+      "task": "sales.implicit_rules",
+      "clauses": [
+        "Aurora Tech needs to move forward.",
+        "Handle the stage advancement per our current process."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Aurora Tech needs to move forward. Handle the stage advancement per our current process.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

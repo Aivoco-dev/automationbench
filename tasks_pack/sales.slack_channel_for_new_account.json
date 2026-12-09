@@ -1,0 +1,52 @@
+{
+  "id": "sales.slack_channel_for_new_account",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We just signed Pinnacle Financial Group as a new Enterprise customer. Set up their dedicated Slack channel following our standard naming convention (check #general for the pinned channel guidelines), invite the account team, and update Salesforce to reflect the channel was created.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:d98246f24e0d7635e3d49d7a3e5933682169d94a99e3b18d9e6fc716196420ab"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.slack_channel_for_new_account.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We just signed Pinnacle Financial Group as a new Enterprise customer.",
+      "Set up their dedicated Slack channel following our standard naming convention (check #general for the pinned channel guidelines), invite the account team, and update Salesforce to reflect the channel was created."
+    ],
+    "spec": {
+      "task": "sales.slack_channel_for_new_account",
+      "clauses": [
+        "We just signed Pinnacle Financial Group as a new Enterprise customer.",
+        "Set up their dedicated Slack channel following our standard naming convention (check #general for the pinned channel guidelines), invite the account team, and update Salesforce to reflect the channel was created."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We just signed Pinnacle Financial Group as a new Enterprise customer. Set up their dedicated Slack channel following our standard naming convention (check #general for the pinned channel guidelines), invite the account team, and update Salesforce to reflect the channel was created.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

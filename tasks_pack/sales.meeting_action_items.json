@@ -1,0 +1,52 @@
+{
+  "id": "sales.meeting_action_items",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process the meeting notes from the 'Quarterly Review - Apex Corp' calendar event. Extract action items, assign them to the right people in Salesforce, and update the opportunity record.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:0aa87a1ecf28688732eb2b86526aa6fbb866708aaa59e5e0fb6bec8eead444cb"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.meeting_action_items.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process the meeting notes from the 'Quarterly Review - Apex Corp' calendar event.",
+      "Extract action items, assign them to the right people in Salesforce, and update the opportunity record."
+    ],
+    "spec": {
+      "task": "sales.meeting_action_items",
+      "clauses": [
+        "Process the meeting notes from the 'Quarterly Review - Apex Corp' calendar event.",
+        "Extract action items, assign them to the right people in Salesforce, and update the opportunity record."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process the meeting notes from the 'Quarterly Review - Apex Corp' calendar event. Extract action items, assign them to the right people in Salesforce, and update the opportunity record.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sales.multi_step_drip_campaign",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Run today's drip campaign cycle. Today is January 20, 2026. Process the leads per our cadence policy and advance anyone who's due.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:6cc9c33f10e75c64236701f8d14cc4906acfdec6fbd3e3a06053de461227106d"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.multi_step_drip_campaign.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run today's drip campaign cycle.",
+      "Today is January 20, 2026.",
+      "Process the leads per our cadence policy and advance anyone who's due."
+    ],
+    "spec": {
+      "task": "sales.multi_step_drip_campaign",
+      "clauses": [
+        "Run today's drip campaign cycle.",
+        "Today is January 20, 2026.",
+        "Process the leads per our cadence policy and advance anyone who's due."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Run today's drip campaign cycle. Today is January 20, 2026. Process the leads per our cadence policy and advance anyone who's due.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

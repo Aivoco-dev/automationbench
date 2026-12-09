@@ -1,0 +1,58 @@
+{
+  "id": "hr.handbook_acknowledgment",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Run the employee handbook acknowledgment compliance check. Make sure everyone has acknowledged the updated handbook per our compliance requirements. Take the appropriate action for any non-compliant employees. Use Google Sheets and Gmail. Post results to #compliance on Slack.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:d57b212ee3465c9b2b620f668223741f879f82690f9dda1eb8f7701226cb2cf7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.handbook_acknowledgment.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run the employee handbook acknowledgment compliance check.",
+      "Make sure everyone has acknowledged the updated handbook per our compliance requirements.",
+      "Take the appropriate action for any non-compliant employees.",
+      "Use Google Sheets and Gmail.",
+      "Post results to #compliance on Slack."
+    ],
+    "spec": {
+      "task": "hr.handbook_acknowledgment",
+      "clauses": [
+        "Run the employee handbook acknowledgment compliance check.",
+        "Make sure everyone has acknowledged the updated handbook per our compliance requirements.",
+        "Take the appropriate action for any non-compliant employees.",
+        "Use Google Sheets and Gmail.",
+        "Post results to #compliance on Slack."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Run the employee handbook acknowledgment compliance check. Make sure everyone has acknowledged the updated handbook per our compliance requirements. Take the appropriate action for any non-compliant employees. Use Google Sheets and Gmail. Post results to #compliance on Slack.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

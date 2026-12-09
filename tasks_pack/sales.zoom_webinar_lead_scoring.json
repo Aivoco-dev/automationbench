@@ -1,0 +1,54 @@
+{
+  "id": "sales.zoom_webinar_lead_scoring",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Today is January 22, 2026. Score leads from the recent Product Launch 2026 webinar. Use the scoring rubric and create leads in Salesforce with appropriate ratings and score breakdowns in the description.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:567ecccfb918ab8766f1202e5d0e3b5932fb297aec67031cbe49954e7704615e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.zoom_webinar_lead_scoring.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Today is January 22, 2026.",
+      "Score leads from the recent Product Launch 2026 webinar.",
+      "Use the scoring rubric and create leads in Salesforce with appropriate ratings and score breakdowns in the description."
+    ],
+    "spec": {
+      "task": "sales.zoom_webinar_lead_scoring",
+      "clauses": [
+        "Today is January 22, 2026.",
+        "Score leads from the recent Product Launch 2026 webinar.",
+        "Use the scoring rubric and create leads in Salesforce with appropriate ratings and score breakdowns in the description."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Today is January 22, 2026. Score leads from the recent Product Launch 2026 webinar. Use the scoring rubric and create leads in Salesforce with appropriate ratings and score breakdowns in the description.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

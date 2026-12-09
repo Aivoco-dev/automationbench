@@ -1,0 +1,56 @@
+{
+  "id": "sales.linkedin_event_promotion",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Promote our upcoming webinar to relevant LinkedIn connections. Get the webinar details from the webinar promotion email. Target Salesforce contacts whose industry and seniority match the webinar topic — send messages to existing connections and connection requests to others. Update each contact's Description with the exact outreach marker 'Webinar invite sent' and summarize results in #marketing-outreach.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8795b7cbe1fe783c77413ab88a890fd06f97c33b1f476928fab38ba3f8dd3f96"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.linkedin_event_promotion.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Promote our upcoming webinar to relevant LinkedIn connections.",
+      "Get the webinar details from the webinar promotion email.",
+      "Target Salesforce contacts whose industry and seniority match the webinar topic — send messages to existing connections and connection requests to others.",
+      "Update each contact's Description with the exact outreach marker 'Webinar invite sent' and summarize results in #marketing-outreach."
+    ],
+    "spec": {
+      "task": "sales.linkedin_event_promotion",
+      "clauses": [
+        "Promote our upcoming webinar to relevant LinkedIn connections.",
+        "Get the webinar details from the webinar promotion email.",
+        "Target Salesforce contacts whose industry and seniority match the webinar topic — send messages to existing connections and connection requests to others.",
+        "Update each contact's Description with the exact outreach marker 'Webinar invite sent' and summarize results in #marketing-outreach."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Promote our upcoming webinar to relevant LinkedIn connections. Get the webinar details from the webinar promotion email. Target Salesforce contacts whose industry and seniority match the webinar topic — send messages to existing connections and connection requests to others. Update each contact's Description with the exact outreach marker 'Webinar invite sent' and summarize results in #marketing-outreach.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

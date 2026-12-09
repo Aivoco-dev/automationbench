@@ -1,0 +1,52 @@
+{
+  "id": "sales.mark_vip_emails_read",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process the VIP inbox per our email processing policy. Today is January 15, 2026.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:cb2ab3a7a321ef1586ea298794106b6d29aa7551733ed36ff2c63da72eb65a35"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.mark_vip_emails_read.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process the VIP inbox per our email processing policy.",
+      "Today is January 15, 2026."
+    ],
+    "spec": {
+      "task": "sales.mark_vip_emails_read",
+      "clauses": [
+        "Process the VIP inbox per our email processing policy.",
+        "Today is January 15, 2026."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process the VIP inbox per our email processing policy. Today is January 15, 2026.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

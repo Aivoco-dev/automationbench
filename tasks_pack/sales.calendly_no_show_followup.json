@@ -1,0 +1,56 @@
+{
+  "id": "sales.calendly_no_show_followup",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "There was a no-show reported in Slack. Handle it per the procedure. In the follow-up record, use 24-hour HH:MM for the scheduled time and comma-separated whole dollars for the total pipeline value. Today is 2026-02-15.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:e1b4df7b0079746abd9fbeaa4cac6fce5350b046444b8111d0f868cc1f004d87"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.calendly_no_show_followup.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "There was a no-show reported in Slack.",
+      "Handle it per the procedure.",
+      "In the follow-up record, use 24-hour HH:MM for the scheduled time and comma-separated whole dollars for the total pipeline value.",
+      "Today is 2026-02-15."
+    ],
+    "spec": {
+      "task": "sales.calendly_no_show_followup",
+      "clauses": [
+        "There was a no-show reported in Slack.",
+        "Handle it per the procedure.",
+        "In the follow-up record, use 24-hour HH:MM for the scheduled time and comma-separated whole dollars for the total pipeline value.",
+        "Today is 2026-02-15."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "There was a no-show reported in Slack. Handle it per the procedure. In the follow-up record, use 24-hour HH:MM for the scheduled time and comma-separated whole dollars for the total pipeline value. Today is 2026-02-15.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

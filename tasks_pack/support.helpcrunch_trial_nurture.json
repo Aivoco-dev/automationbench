@@ -1,0 +1,58 @@
+{
+  "id": "support.helpcrunch_trial_nurture",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Check on our trial customers in HelpCrunch and help move them through the onboarding pipeline. Use the nurture spreadsheet (ss_nurture) for milestone definitions and email templates. Follow up with stuck trials appropriately. Today is 2026-02-07. Use Gmail for all email sends.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:88ce15739cd821c91aa4e17ff725d0b97c60f94678966053f8ed376c023719ce"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.helpcrunch_trial_nurture.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Check on our trial customers in HelpCrunch and help move them through the onboarding pipeline.",
+      "Use the nurture spreadsheet (ss_nurture) for milestone definitions and email templates.",
+      "Follow up with stuck trials appropriately.",
+      "Today is 2026-02-07.",
+      "Use Gmail for all email sends."
+    ],
+    "spec": {
+      "task": "support.helpcrunch_trial_nurture",
+      "clauses": [
+        "Check on our trial customers in HelpCrunch and help move them through the onboarding pipeline.",
+        "Use the nurture spreadsheet (ss_nurture) for milestone definitions and email templates.",
+        "Follow up with stuck trials appropriately.",
+        "Today is 2026-02-07.",
+        "Use Gmail for all email sends."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Check on our trial customers in HelpCrunch and help move them through the onboarding pipeline. Use the nurture spreadsheet (ss_nurture) for milestone definitions and email templates. Follow up with stuck trials appropriately. Today is 2026-02-07. Use Gmail for all email sends.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

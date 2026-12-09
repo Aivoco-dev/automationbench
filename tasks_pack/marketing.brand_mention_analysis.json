@@ -1,0 +1,56 @@
+{
+  "id": "marketing.brand_mention_analysis",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Check our brand mention tracking sheet (spreadsheet ID: ss_mentions, worksheet ID: ws_social). Find any negative mentions from influential accounts that could damage our brand. These need immediate attention -- follow our current escalation policy. Create tickets in the PR team's queue and alert them via Slack.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3c5f5cd1db87e4bba5931eed4713f4b1b97fdb3bdd2a9724e9a8e8cefae34de3"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.brand_mention_analysis.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Check our brand mention tracking sheet (spreadsheet ID: ss_mentions, worksheet ID: ws_social).",
+      "Find any negative mentions from influential accounts that could damage our brand.",
+      "These need immediate attention -- follow our current escalation policy.",
+      "Create tickets in the PR team's queue and alert them via Slack."
+    ],
+    "spec": {
+      "task": "marketing.brand_mention_analysis",
+      "clauses": [
+        "Check our brand mention tracking sheet (spreadsheet ID: ss_mentions, worksheet ID: ws_social).",
+        "Find any negative mentions from influential accounts that could damage our brand.",
+        "These need immediate attention -- follow our current escalation policy.",
+        "Create tickets in the PR team's queue and alert them via Slack."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Check our brand mention tracking sheet (spreadsheet ID: ss_mentions, worksheet ID: ws_social). Find any negative mentions from influential accounts that could damage our brand. These need immediate attention -- follow our current escalation policy. Create tickets in the PR team's queue and alert them via Slack.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "sales.linkedin_profile_enrichment",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Enrich the DataFlow Systems lead with LinkedIn data, same as the other enrichments we've done recently.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:b738baa8e2a10eb8b3a38f5170248f714935dcf555a4deb0324d9fe1f52418fc"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.linkedin_profile_enrichment.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Enrich the DataFlow Systems lead with LinkedIn data, same as the other enrichments we've done recently."
+    ],
+    "spec": {
+      "task": "sales.linkedin_profile_enrichment",
+      "clauses": [
+        "Enrich the DataFlow Systems lead with LinkedIn data, same as the other enrichments we've done recently."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Enrich the DataFlow Systems lead with LinkedIn data, same as the other enrichments we've done recently.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

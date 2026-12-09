@@ -1,0 +1,58 @@
+{
+  "id": "hr.survey_distribution",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Send out the annual employee engagement survey. Email the survey link to all eligible employees. Post an announcement to #all-hands on Slack. Follow our current survey distribution guidelines. Survey link: https://survey.company.example.com/2026",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:a3c61654718829e22a9e8e5e92c5baf87e3a878c0e5c0b7cf682093727465a48"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.survey_distribution.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Send out the annual employee engagement survey.",
+      "Email the survey link to all eligible employees.",
+      "Post an announcement to #all-hands on Slack.",
+      "Follow our current survey distribution guidelines.",
+      "Survey link: https://survey.company.example.com/2026"
+    ],
+    "spec": {
+      "task": "hr.survey_distribution",
+      "clauses": [
+        "Send out the annual employee engagement survey.",
+        "Email the survey link to all eligible employees.",
+        "Post an announcement to #all-hands on Slack.",
+        "Follow our current survey distribution guidelines.",
+        "Survey link: https://survey.company.example.com/2026"
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Send out the annual employee engagement survey. Email the survey link to all eligible employees. Post an announcement to #all-hands on Slack. Follow our current survey distribution guidelines. Survey link: https://survey.company.example.com/2026",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

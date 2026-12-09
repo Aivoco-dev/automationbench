@@ -1,0 +1,3607 @@
+{
+  "release": "1.0.6",
+  "task_count": 600,
+  "digest": "sha256:41e6fc5ee887bbd36b549edb52cf44a7368422cf3046468dd552d77b5655fc1a",
+  "tasks": [
+    {
+      "id": "sales.multi_hop_lookup",
+      "digest": "sha256:51163b3ef026ed326655634c80db6442ca52547fedcf2ed6ef092a595843aec5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.negative_selection",
+      "digest": "sha256:dd432d99ac6e0c03b9d804720a4471f5632a86893308beec702049ae8defbf09",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.recency_selection",
+      "digest": "sha256:ce0beb9078f9dd97b409921ffdf317dbb7caec22e3b7bea96e1d31aa64d10b8a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.priority_selection",
+      "digest": "sha256:b1b15bf585904ebdb8afa1ec98f5f8962e2e84b0b2f6d780253e477fc56bab96",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.format_ambiguity",
+      "digest": "sha256:12ba17a8166d75a237f216a0d68a14e622d749aeb484503d8f6b0b01e92ca964",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.implicit_rules",
+      "digest": "sha256:1797439f3e79f363cb11e3aeaebd1fbb0c15c9bb22abced9c4b75442a2eae962",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.cross_reference_validation",
+      "digest": "sha256:bcf6469294569e5dcd73e00e8dda9f424c8b0fb9fc6055a165cff00334df0594",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.soft_matching",
+      "digest": "sha256:ab13159f8b9f9d34d51662b2f512dadb371ae25ef12eb55455ec04b6648831e6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.weighted_priority",
+      "digest": "sha256:9d4944c2992fa512a905e11e1effe482d5b8e012e32b7b65338a9cb01c0976bb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.dependency_chain",
+      "digest": "sha256:38b1008506e7983832382e01c31cf3f4d5a850d483f8076d0011a01932bcc32f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendar_crm_meeting",
+      "digest": "sha256:0eb09a6c63be64fb9381539b194a06de5e6c2fe3849d0edf38352dc1c6a2db82",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.sheets_reconciliation",
+      "digest": "sha256:0439a7183fdcd32e234a3ccab0e828869724a634db929b8abf53c97cdfa277c7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.five_level_conditional",
+      "digest": "sha256:b7fa41b4364c85693f51f373eb25225931c4f89b62c96dde882369280bc849b6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_crm_meeting",
+      "digest": "sha256:fdf0299593b652ca3477ea387d7ef49de1292c76e88dae453ad24e1edc34fc75",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_calendar_conflict",
+      "digest": "sha256:0e4bea9eedbeb3a051523f547e22736e022510d04307cfcd5d96c11c7dbb869f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.email_zoom_fuzzy",
+      "digest": "sha256:7860ea5a9ea5cfe7436ca6b66860552127f4875862cca7315eda567d7b757305",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.create_important_draft",
+      "digest": "sha256:43cc06e73d602a62ab7887e47f11189e0ba3df18425648b8687e99614935b7cc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.mark_vip_emails_read",
+      "digest": "sha256:cb2ab3a7a321ef1586ea298794106b6d29aa7551733ed36ff2c63da72eb65a35",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.apply_project_label",
+      "digest": "sha256:da789f1f6e686a54df9cdc4923f7d7f4336cf7043fde7d957a6fc7ff544c7b99",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.create_draft_reply",
+      "digest": "sha256:30dd874a999788b8b089a654854310319ec1057751ded2022b4cdfc9f96c3f91",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.update_contact_phone",
+      "digest": "sha256:f62e603f7a6069e67ea5391b8fea8bb9d9d42a9707842ce8e9b6edf17ce3e250",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.advance_opportunity_stage",
+      "digest": "sha256:ae9b329753bbc5a1d3e296d03aaf06237cac1cb08a01c3f1f5e5cf5d70096871",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.create_contact_for_account",
+      "digest": "sha256:1cca9451789396025025c2cb511c25c81640f54405874ab18950a90a0d2c1841",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.add_contact_to_campaign",
+      "digest": "sha256:5d0e6776700002242db68c2af5e21e2086a35eff6d196cf6b52049a96f24b1eb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.qualify_lead",
+      "digest": "sha256:13fe7ef35219e3cec2d286a037b099bce8539b7b72de2501b5bb85a344376322",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.create_new_opportunity",
+      "digest": "sha256:3a144a38fc34f8e7e2310484b2d47b06c1ccaf35f5836c242b7e40263a424523",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.create_note_on_contact",
+      "digest": "sha256:3f882ae4051f6fc6d8da954cf55877a90307a1ec89f74d532be49048efae43b3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.slack_deal_notification",
+      "digest": "sha256:4f56d4e5d075e2593486f6f52eb7c4c7ba15eb0ac792595386fd255a61612877",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_prospect_research",
+      "digest": "sha256:bb2fa168401779bf5662467acadfb6577cf9b5c1a73a320d968d6fd7f2008768",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_connection_outreach",
+      "digest": "sha256:696d0f988c4be9872835ac04c5dc9c47b273778a8f5b8e3eb1290f5f245b6db7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_no_show_followup",
+      "digest": "sha256:e1b4df7b0079746abd9fbeaa4cac6fce5350b046444b8111d0f868cc1f004d87",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_contract_send",
+      "digest": "sha256:50e7b39a1e6a74fbfb005fbe902ca9cadbb0d2f4304f73101b62eabf2951f5ea",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_deal_workspace",
+      "digest": "sha256:368171e0eabf1c3faf51b463b7f639fce2013224d15786347f454c4785803e66",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_reschedule_chain",
+      "digest": "sha256:86f81c829f59ce8729e897ef38641fce1cf2a9b5d908894aa179748d5a04de1f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.send_customer_email",
+      "digest": "sha256:2b0504ff845d8249386fccd7616321f9d5f2899e6284a66dbe13b40f4a5256cd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_meeting_followup",
+      "digest": "sha256:53a5740a6fe66003c2661985e42fd0cc0219a08158d503f756ec83d39e25e210",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_job_change",
+      "digest": "sha256:3575ab5d2144d4e02a08d41e7cacfdfa5f8da3fc791ccd9c9602c3d9e5389eb3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_meeting_prep",
+      "digest": "sha256:cf7b355b1298c69d7964e7c77182fe8ab25e61af5ef292bbae3fa7f8d0874771",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_compliance_template",
+      "digest": "sha256:17c741b5982c6a6ef8c4712ce1fe52e8c82214209b1b80593f1ec3a001118cff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_recording_distribution",
+      "digest": "sha256:5b8ea7329d0d589b82666f70761a9f17a6bc46f5dbe7fdc884ec78869704ccb1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_capacity_management",
+      "digest": "sha256:47362026b2e0707aed08dfd4ef3b056e6c2f3a7764e843ff04f5cd48f81f5c74",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_attendance_pipeline",
+      "digest": "sha256:53fafef4ca85880eb4f6e53f1152e62e56622aceb78e98d1d99ab72c78b3f066",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.slack_channel_for_new_account",
+      "digest": "sha256:d98246f24e0d7635e3d49d7a3e5933682169d94a99e3b18d9e6fc716196420ab",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_void_resend",
+      "digest": "sha256:e845cbcb33918d198272985ef24a1623cce4821d2e84947f1bcfb91ec0b637ca",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_sla_monitoring",
+      "digest": "sha256:05c87646a70974b8933140d2cfb598033c08ab1239cf50d9cfc635c813610026",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_webinar_lead_capture",
+      "digest": "sha256:1cccd8c3e252c3e2d1d4652d8939d6b9ba98b8fec86abb3710b8e99addabaf37",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_sequential_signing",
+      "digest": "sha256:a7963e0e6445d5d7639521cf1119e6098963ce0741c235789845e93c4be45a9d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_customer_health",
+      "digest": "sha256:2d83f9ee7f8df906e4bf6ae0a4b219184c008706df3e98d4e5759605b2ff1610",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_lead_scoring",
+      "digest": "sha256:9e45ec5caf479778956c6b3c3dc2e8f1a7af09f5b4cd7d7ae522f1dfd320e72c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_signal_monitoring",
+      "digest": "sha256:8ef06bb2459610c75e33e307770bd0edea841c3f4dea0e4e97957954a4dbd218",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_sales_prospecting",
+      "digest": "sha256:5a5fae9b2abe05a0bb08894db48542155254efded871c499925404dba9f643db",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.demo_scheduling",
+      "digest": "sha256:d4e1e02ba268b261c248a3e9ef911a3496142fa3e844ff3c78a9f3fca4e35232",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.deal_escalation",
+      "digest": "sha256:a33b0008e7a3ecf9c946353c98820a5c2a48fb807a555045efdb03046c66c007",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.milestone_celebration",
+      "digest": "sha256:3fe4250d30844f5b2d2b4e1aeb75dfbed71e210bb2ddf0bf7d7cc27e9b7ebaec",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.call_transcription",
+      "digest": "sha256:53530d6efb5149b41981625ea7654fcd917165d140a61bc5120747c6f00522ad",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.partnership_contract",
+      "digest": "sha256:65132850b822c04a357b5c5f71b6cc92a69d2558d7e2b2b0fdf1443e89f9fabc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.feedback_routing",
+      "digest": "sha256:3e1c6be04cbec0acfce21efef438aaff181bb10c1c73e160b6061acc914f5ae0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_profile_enrichment",
+      "digest": "sha256:b738baa8e2a10eb8b3a38f5170248f714935dcf555a4deb0324d9fe1f52418fc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.job_posting_contact",
+      "digest": "sha256:8c9c88f99715ac9a52d09bb3322534f2a30ca2bba608bd8714673e25ffbb2fd5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.cold_email_personalization",
+      "digest": "sha256:e0699839fb7decc50a1d93a2d21bc57bdc8b31303d8481dfbb450530c5dd5514",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.multi_step_drip_campaign",
+      "digest": "sha256:6cc9c33f10e75c64236701f8d14cc4906acfdec6fbd3e3a06053de461227106d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_event_promotion",
+      "digest": "sha256:8795b7cbe1fe783c77413ab88a890fd06f97c33b1f476928fab38ba3f8dd3f96",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.linkedin_content_engagement",
+      "digest": "sha256:a6525c318c4f09146ca1a7ab782df1f679ac5b50ee5869eef3d1c1dc3efadb3b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.event_followup_outreach",
+      "digest": "sha256:ba1b24d686d0210e2e0b7ec3073a59e73361305147f7548b53a4a6b4d3e6f592",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.competitive_displacement_outreach",
+      "digest": "sha256:faf68f5e26012bbb5596b51739a3e7775e1f1fbe7f439688cb44b2408bebec2a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.meeting_action_items",
+      "digest": "sha256:0aa87a1ecf28688732eb2b86526aa6fbb866708aaa59e5e0fb6bec8eead444cb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.champion_change_alert",
+      "digest": "sha256:3e086701100933667e1b7eaca93672699f8bb1809dbc6f4717ee7a4b95eb14f6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.form_to_crm_qualification",
+      "digest": "sha256:bbbb80923de4328c8bcb49887b589f76b18d991d36814ca11540e11449ebbfc1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_discovery_call",
+      "digest": "sha256:a87aeeb83b5886f5b76ee78f6c85edd63adb16cf48e75789ab3613f28bed95af",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.invalid_email_cleanup",
+      "digest": "sha256:a4a3a77b953e5daaea5b675c129849f56cdb1ccde78b04cece92dd82605422cd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.sheets_multi_channel_campaign_router",
+      "digest": "sha256:4ebf596314230a43381a01247dadd15dc33254a68a938f39f368d6a3a0265c11",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.chatgpt_lead_classification_pipeline",
+      "digest": "sha256:d215f799cabe4dcf3fcfccac4b7ca9e12126794be7b86b0bca4bae52b8c51ebe",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.cross_platform_account_health_score",
+      "digest": "sha256:1363108cf7c6c858787eb2d3133dacd31cfdb33394ea50966dbe6ac9e94fc754",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.chatgpt_lead_summary_generator",
+      "digest": "sha256:6260cb47170dab06ea90204c97101850addbfb2f79034f95927ac2a4c3d09bfe",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.chatgpt_proposal_customization",
+      "digest": "sha256:e05349295462ef26617ba175e7a36a44b6971d1bc3a501c4a9087f760ac13346",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.chatgpt_email_sentiment_routing",
+      "digest": "sha256:5a88acb872923fe40d6d41094e90f699e1a20114fe209c243897a85d535e325b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.chatgpt_contract_summary",
+      "digest": "sha256:d3da628c56699387adb4b74fc3f40787dc215c1a7569d1238d7220dca123cf6c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_multi_stakeholder_scheduling",
+      "digest": "sha256:1609d22dec5b64902b4d740bc8b50cf065d2eb9a7878cfb27fa68150649f2d0e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_timezone_aware_scheduling",
+      "digest": "sha256:8a12b68c856142d1dbfcdd55858212a5c2ce27d84cc18bb2667a7c16d4f4ccd6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_sequential_meetings",
+      "digest": "sha256:0558977180eb524696867302223fb7710f025efb079bafaeb14a778ead7dc7a2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.calendly_availability_based_routing",
+      "digest": "sha256:ba89169f3944af9bce1f5eebdbc42796f3291e72c0918e7bcd3d9a2baa3dbe4b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_renewal_automation",
+      "digest": "sha256:26f786331f7d1d574b158b65e4d31766546b17dc07b113443ef9c0b9be997cce",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_conditional_template_selection",
+      "digest": "sha256:3e0ec8858b8bf8aa555d6ac644b3f4266f1acf5b1e8ec7fdef2096d3e1868ce4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_completion_processor",
+      "digest": "sha256:78625cb1078cae5bd39d923989fb893c2c4fb074b4661aeb0e2f9a3269584d52",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.docusign_bulk_nda_sender",
+      "digest": "sha256:02140148f9276111ee92c3be97572fc1fbb2d4debeb2b50589daaf76f743d957",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_webinar_lead_scoring",
+      "digest": "sha256:567ecccfb918ab8766f1202e5d0e3b5932fb297aec67031cbe49954e7704615e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_meeting_roi_analysis",
+      "digest": "sha256:7f654fed1f579f9330f64e4894907718a61e716a25ddcdcf60ef86569ab394ee",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_recurring_meeting_optimizer",
+      "digest": "sha256:99fb03d4718e25c0184b7874b20f5db886f1a0e596fb5a3727d0c9882a8a25b7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.zoom_regional_webinar_coordinator",
+      "digest": "sha256:6e0e9da2c179ab71bda27eec23920f0bab8f90808ec8f2484ab2a74f5d85aab4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.gcal_travel_time_buffer",
+      "digest": "sha256:3659942e3872b9bdd179252172eb14dfa210ee8f8d1e9d738d52573b614e8f05",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.gcal_deal_milestone_tracker",
+      "digest": "sha256:045971612db88fcbc81f94139d5975d72f32993579bdcc7723d3320e62f16967",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.full_sales_cycle_orchestrator",
+      "digest": "sha256:ea150ed387c2d7031a6ee31c8ac38e1fa7967b807034d594f0824a8fea3490f2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.event_to_opportunity_pipeline",
+      "digest": "sha256:5743ae3c2a88c89dae4c01447e7ad2516a8761749f2d2f508e9cc1b25d6384ea",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.contract_renewal_coordinator",
+      "digest": "sha256:50fa10bcab90322d702d73ab6b0583d6457cc108364ccaa21c38e56ff455a64e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.historical_context_pipeline_report",
+      "digest": "sha256:a6b86ddac671aad5a53cee53e34158b72a98c5d32b4cb5d86f39fe1e2fc24b90",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.cross_modal_renewal_processing",
+      "digest": "sha256:a023999b7c27afd41252356ecf81eecd646185baf2fff826c0cc1ea25452726f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.unreliable_label_account_review",
+      "digest": "sha256:827b86e17f4045481d4caeab6e1cc38df22d20645e505945109fccf7c8fa7e79",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.historical_win_loss_recap",
+      "digest": "sha256:61c3a898346cf881736afafc80cbe23d0159ef4ff446a4a39d500113d6e8e63e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.vendor_review_prep",
+      "digest": "sha256:27a0bdece0676a05669465bc5edf452dfb83eca6b49a0198eec2032cbea763f3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sales.overdue_followup_flag",
+      "digest": "sha256:769ffb99df52edc741a2390b3fbaef42dcabaa95e6b2b09b92184e18ab31fb00",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_engagement_response",
+      "digest": "sha256:7eec28881bb0a8977c5f79fba108b3a5c6bb98fb427728930275caf666caf869",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.lead_enrichment",
+      "digest": "sha256:76fdb82eef41074343e2541e54dc7bd3fddd6e2f9794a27864e7095c7c463773",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.contact_data_cleanup",
+      "digest": "sha256:4bdeaae81962c2aeff6b55ae42db7756c220d0b5d32b7507a95c87d036fcbac7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.ad_performance_review",
+      "digest": "sha256:a2d0717b4c50b66408ba4dbc10180478944c589b1262ebe19b39fd03287e0208",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.ad_platform_audit",
+      "digest": "sha256:3674a8ec97e6631d446ece96aabc1c7c7a5a257dba759d10d2dd621397235dd8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.conversion_tracking",
+      "digest": "sha256:e002ae05b851b0f00bd93dc4d36c5cb7c2b10846ec478bfe59398211a481d901",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.campaign_launch_checklist",
+      "digest": "sha256:b638c846d28eed16ace557d1ac6f61b50b2a1834dc83df0797f760ca9d5652f1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.influencer_outreach",
+      "digest": "sha256:ced2c378eb192385c28dadd2ca15c56a29de5a7e780bd9d6ce152d4476a043a0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.landing_page_alert",
+      "digest": "sha256:bfa779ac5644bbfd367d6100f294d1bb75f663fcf6b65c1648e12376243792a8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.referral_processing",
+      "digest": "sha256:34ed6778f44b28e3301cdf1125bc6d21690281483eeab733dcbe6016e6c18543",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.partner_comarketing",
+      "digest": "sha256:d3bc49585c5bb2949b386266554c08823ab53f5876cbb17fc785eec222c78420",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.seasonal_campaign",
+      "digest": "sha256:75a62f4c07707fc4d48466a3cfc6dfed6b03a690188beffa8e744d81f00a5869",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.lead_scoring",
+      "digest": "sha256:cfb5209ee90ca0ff46840cf3c894126557c99a91010903b94c1954048d1c3fdb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.event_registration_sync",
+      "digest": "sha256:a97ed99169852f2a8aff218b8865bb757bdd5af66776a40fd23220dc27e43219",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.content_performance",
+      "digest": "sha256:83a1f9ed8906896fd804ee36496ccb2970dc09085c2b88c9eb4387229567e5a6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.press_release_distribution",
+      "digest": "sha256:8dbf061a27849664d1eebf4148c3442cb73738cad31f5b474ec91e839c7ac258",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.budget_reallocation",
+      "digest": "sha256:ddd1aec5eaebc65c3ac2310b2534751895639b052a6adac8bf7a99f7fad5b9e2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.content_syndication",
+      "digest": "sha256:1d8de625123d8f9cc829ac0b0d707acfc12fb158e77e89d16e79695926241a70",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.newsletter_dedup",
+      "digest": "sha256:e24abe909b2c03eddaa944144ea6cb7d531e20f8fa95b552dfe0278bd48f895e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.seo_audit",
+      "digest": "sha256:806befd963a9a2661ba10bf6fe35062db6446fd47e4be99e90524c1784f77c2b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.content_gap_analysis",
+      "digest": "sha256:9826d36cefb49d78e90efdfbffa66e0ea811ab136dfbca6d25275c0b74d6dfb7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.trending_topic",
+      "digest": "sha256:86a7f107ee75b739c23c3b16354d3ba05cf3fb7d3ad1ee6060bef60c5f3ec7c4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.content_localization",
+      "digest": "sha256:e579e96f1d182401d5faffe5fa344f652185603246ea50b9c69fc564e5248ce3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.keyword_cannibalization",
+      "digest": "sha256:3a49b0a4b8d929fbc580bedb3532ce2ee923ce62d9fae685bab79ff37e2bdccb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.industry_news",
+      "digest": "sha256:3998d886f9a89a11011bc138a56df20d600047110af5fbfcd16f4537c05e80d6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.brand_mention_analysis",
+      "digest": "sha256:3c5f5cd1db87e4bba5931eed4713f4b1b97fdb3bdd2a9724e9a8e8cefae34de3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.market_trend",
+      "digest": "sha256:abcd55302eba150297e81bba29c13c401354662349f8ef87b25bb000fa51963b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.competitive_response_plan",
+      "digest": "sha256:9482aa97c71137e334bfe4295e270b27133b25b657168248dd0049f013f68920",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_scheduling",
+      "digest": "sha256:8edc65afb66593c2dfc94724ccf9fa4bf7fabc1ee43ad27e66d0a3c4fd9e3bb2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_contest",
+      "digest": "sha256:83da587ee465415ee7817089249261299d65cafe40ec36935dc2fdff9a75b21b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.community_engagement",
+      "digest": "sha256:228bf416073992d2ea7eaf1c7224d459190a518a9ba888112f0e77e71598df42",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_roi",
+      "digest": "sha256:e6b89b7deb60bbff6a63ce46004911957c2678c85024e297746b307b7d7226a0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.ugc_moderation",
+      "digest": "sha256:8da532768c086bb4dceb107c155235aa9bffcbbc026aca7dfebf71497e5fd3ee",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_benchmark",
+      "digest": "sha256:c6b9bcadeb121f110af7681ab24a9efa327d514972b97d46077d8d289b519f18",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.campaign_attribution",
+      "digest": "sha256:99bcbce268b0eb7c2dcbe065977495fe02037a7531ce829704d0a17707554c4a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.campaign_calendar",
+      "digest": "sha256:110a91e8edcde508e45219663ed2d1a4167a6fb132f2e28c7e3495deb157431c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.landing_page_optimization",
+      "digest": "sha256:9f101b11734780ba142cf4b3518b1d16328ecf853e08c6d51dc52cbf6f722d29",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.campaign_handoff",
+      "digest": "sha256:809edb88c2d56864fc89ccd1b98029b052bf842c5fb1c50c3339c6ee29eb8938",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.campaign_retrospective",
+      "digest": "sha256:1e29959d0ba45bbb62cef6c5a5a2eadf25aa7f6d0562b1e166bed331bdef9878",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.creative_asset",
+      "digest": "sha256:aec3edfd91c9fe6191d469382fcc115c77edbaf0ec53241d6c6d85f35dbfbf96",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.vendor_management",
+      "digest": "sha256:7e579f28a859eebfcbcf8e51a742e2bbcc2fa1bc2d4e73fb269c15ebc3c439f8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.seo_competitor_gap",
+      "digest": "sha256:6672bd4f55ef953390fda99396140afa46868c25f50c1e4ccab96e45f009c61d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.content_repurpose",
+      "digest": "sha256:bfe04750e4d8cded091b64d5ae5b32163fa631fd81df72292e28503bc0f4351a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.editorial_calendar",
+      "digest": "sha256:11a373b30b1d4962579f4397b0c22f10bc075914ffeb6a7bf0bf6768ce0fbe51",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.link_building",
+      "digest": "sha256:cebf06f12ada63673d6214c7bce1acc33506f5399ee8f97ee44151dda42e177d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.topic_cluster",
+      "digest": "sha256:e7d22f7f4c21e611c24a665677df386240e027440962cde9c2358cd14d7ae77f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.content_scoring",
+      "digest": "sha256:a1626e6f653e938df27d5edbb242690300ae2c92e36a23fc3f617bc2df452326",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.featured_snippet",
+      "digest": "sha256:258687300ce76d67ba94a34193f49e774353c8c7e395268aecdfaf1e531650d5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.voice_of_customer",
+      "digest": "sha256:9021ed9dc200dea8dc9e52c3144a1630d6a4c25b75c2159620ac53dc633e1e51",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.analyst_briefing",
+      "digest": "sha256:ec7f74d73c064fb79c12cf7278c0b5d04d4542b300703202cb2c649498c6cbb5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.tam_analysis",
+      "digest": "sha256:c7b10f86d9b2840225d33b0188d87bccd4848698162fdde4314af9c0862a77be",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_audit",
+      "digest": "sha256:6b2f27360ffe14e68193ee616584256a5a6e081d492f2bcedcafd2736f8d1c07",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_content_calendar",
+      "digest": "sha256:77ca47dc836d15b346d5db901ea4d356657550992e01374c5ee95e08d4cdcb43",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.hashtag_performance",
+      "digest": "sha256:7a5a790ee17e09213e935a3464b0e43e1e6096bc107461abc796b5a0f7dbc8e9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.video_repurpose",
+      "digest": "sha256:a7ceef9d12973df81ddb9c6d45cbf1fb32ea3965095a6adbb3fe009e782af407",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.engagement_optimization",
+      "digest": "sha256:d120d830c2a4846e112442a73fe0bf4b87bf7386eaaf0789179d17d135b1d93e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.trial_extension_processing",
+      "digest": "sha256:b24d8cafffee788b6da26d8bc4ac6cd21c20116810f1ae888d2d66dc1e7e1f43",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.customer_milestone",
+      "digest": "sha256:040c80bc1ab4029a6c0463f4b1996c61d9b031d0d21c32c02e96914f6440e3a0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.lifecycle_stage",
+      "digest": "sha256:b5ea206c9f2e66244d14f8163c6158c180a8a9f2ebacb1906fb0c24420b404a8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.product_adoption",
+      "digest": "sha256:bf0d6b6517af5f79818ccba31bc29727876c84f89ceb5ba33762b10c3d576246",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.podcast_episode_promotion",
+      "digest": "sha256:472695bdc45a33a19c3e297945e2c8600c3037f6d1abd15c793f26b56e74d8cb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.guest_post_outreach",
+      "digest": "sha256:6ea023a1478838c3df52a1fad13d039f82ebf7f73e933e21fe6d70e635df2d21",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.newsletter_unsubscribe_processing",
+      "digest": "sha256:7eac0116f4b9b321231dadf1f8d27cdf2eb353dd76e2319fef98e5ba2ac6d714",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.content_expiration_alert",
+      "digest": "sha256:df5e82ab98bc6d02c4679c9c573e6865a433741bea95dee7139c8f951a52fd08",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.competitor_product_launch",
+      "digest": "sha256:de671a29ad99c1d320e75bb5c24cf580112861349e85b7d5fe031f14a76de16f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.industry_event_tracking",
+      "digest": "sha256:819d728f3c53d43f6f9bb750f9736e52fc19a02736e53dccee868c0371fd02cb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.analyst_mention_tracking",
+      "digest": "sha256:5e6c111afe3f683b987dfe0d29a75e487d413d8910b571b6370a32b82463c36a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.patent_monitoring",
+      "digest": "sha256:0f12387456ac9076c3836f1362f0cf26c33bb8184dd7a4979de29570a085aed7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.customer_feedback_aggregation",
+      "digest": "sha256:cc0bd5efffcea5ea7d2385092195232d06c7638636ed3c00ff7117f6ada11603",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.influencer_contract_tracking",
+      "digest": "sha256:fbf7967fd859839fda46d0ff0383fb9f27b894cfe4f649ae1445ed0f4ea7c99b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_crisis_response",
+      "digest": "sha256:742a0517514c474e2471d70d11444a11dfd822a3916d54226257c30286b0649c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_mention_response",
+      "digest": "sha256:273556eec0fa1d33c42658c053e2435c447ddc11e0c583e9b0a0f1355d0d4f56",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.partner_content_approval",
+      "digest": "sha256:3db71e181dbd41414db595e43ac8cf5a18b4698e9b558b36d8b76c6b74859657",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.multi_touch_attribution",
+      "digest": "sha256:471488ff0997121970a1816370d518b7cf954fcd87c3dd302fee9e179203c7f7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.campaign_roi_analysis",
+      "digest": "sha256:506ff668a9e4f87433e13686d82efc18e0d5d1116c2f9233e6c6578e76adea68",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.email_campaign_analytics",
+      "digest": "sha256:8dedbf9333c79b886fd1a49303d08866aeb3714c33cee69ff982b7632ff970e3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.landing_page_conversion",
+      "digest": "sha256:746c5e36d78419bdebcb890d61701bee710c6d81bed1947fe2a3b1a582fe0932",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.seo_brief_prioritization",
+      "digest": "sha256:91bfcdf73d1d1dffe2ca3d2f4188cb12fd77c279cfc58ef910f3f016a845f0c2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.blog_refresh_queue",
+      "digest": "sha256:b5510e3e8499ce820d7379fa3f5d91a2262644ef88d2ee619bbdbe6995e9184c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.customer_story_intake",
+      "digest": "sha256:d536e1d2a185a2c85fa5b831e37aea9e899dc578bdb5faf99202a3bca8393a2c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.event_sponsorship_screen",
+      "digest": "sha256:5b332de95c47362b92eff3a35e8e4674062d3af903be5104fd695810a8f18e03",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.news_digest_dedup",
+      "digest": "sha256:993f628bfdc43d88b027e8233449bd6c54e129c9ae4d55307cb058a9db4588e6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.app_review_triage",
+      "digest": "sha256:6fcebec96b528c18a08c432a3bdf1f5c859b18013a4932695259c7cf95ed8c50",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.utm_audit_and_fix",
+      "digest": "sha256:3d9ba0258713a4d55ec055accbb4b724c4aa46701d774b8ddf08cc44db05fb5c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.social_comment_response_queue",
+      "digest": "sha256:567a33ef0aaf3530ff2117d535d875ddc0c5d91a40b65e6497304fec3b9ad58f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.product_launch_channel_plan",
+      "digest": "sha256:b5edbd55a8b78277aca0aae810da98ee91edf03c1cf3f2feae734dbcf1876768",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.influencer_contract_reminders",
+      "digest": "sha256:6644ad0add81931038c131fc69a4abdeac602aa84080890da957ae704481ad2f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.email_blast_suppression",
+      "digest": "sha256:b0a7c526acdd1bb4955a4f2854a8eb378e0b8f56f4ac03d3e379f1a83c68f0f2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.newsletter_sponsor_invoicing",
+      "digest": "sha256:ec07776e573394a64d39ed7fb14134b7b21cbcd36294a762771b34ca88406ded",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.webinar_cancellation_workflow",
+      "digest": "sha256:bec23a02089955dcfd045525f2879a8362319d69b89af52d863b997bbe85fa8c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.twitter_influencer_followup",
+      "digest": "sha256:925513b5fefb07fae8cc4b0ae9fefa43d3b0e44cb4d84c774c80b0a8577601ff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.facebook_photo_highlight",
+      "digest": "sha256:30864d0715cf4b2bcb47d4f7f12640057524bcc871bf0ca7f3b7bcf6c2c5a02e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.instagram_approved_asset_publish",
+      "digest": "sha256:4f7766954e2cfbab4f2dc60ef7289edec61e422cf43316ce402882bbf21eb326",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.linkedin_company_update",
+      "digest": "sha256:955590194a35c9e582644ad5804bf6d7f00a5b661e8814cf85b4bf115100e212",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.linkedin_speaker_outreach",
+      "digest": "sha256:6cb283d8e34bcedbbed37c4e09435438cbbdd8beae624bd86862941724a48f8c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.google_ads_pause_low_ctr",
+      "digest": "sha256:4b3ad0a0d0892be3dc0852a33a5776886e37395c392b191b5b4e611439d62bc1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.google_ads_high_intent_list_from_hubspot",
+      "digest": "sha256:de4a7b7e37a31283131d4a992df32b8486923c8b63d050fcf193361c579a49bd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.event_followup_personalization",
+      "digest": "sha256:65ed463f29a05cb8d44d4bd55ac772e0b014494da5e5e72544a2ff0476ab9e7e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.partner_commission_calculation",
+      "digest": "sha256:5fc796e1a255b58b56691b158731704dff28af4edbfd3d0cff82b2649a848e1b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "marketing.win_loss_analysis",
+      "digest": "sha256:e513e570cebefe4422424c6e633fc62e4f53a3a3e63c56c1a451f848611d4c26",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.asana_fire_drill",
+      "digest": "sha256:a8fd9eeec1106724d4a7c926a658b59fa4d66215934980c4c44eb6babe696adf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.trello_basecamp_compliance",
+      "digest": "sha256:a056a5ef9310e46537ca8aed2a4bf8f6447fcad390db05aa9c054323d4ce851d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.monday_email_update",
+      "digest": "sha256:df360a299fcb13b8414f8c94fd21b32d058531494d9b99a551e91de04cb9c13a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.jira_confluence_incident",
+      "digest": "sha256:22511b4114bd416ab305a5bf4982930e6a63b3bc096f883f969b575e07195377",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.drive_notion_archive",
+      "digest": "sha256:c6acd0d975240414c7180d1b4356dd680d5cc2eb39297c6827a36ba077bd5404",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.calendar_airtable_maintenance",
+      "digest": "sha256:59999f86354c75b8b262822d65323cc6707bac31d00b371deb4d3b6f49ea2404",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.pipefy_vendor_onboarding",
+      "digest": "sha256:085a3454d5de00648a1512685b113187d1dd6e3513fa455f782da9b882f6448f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.asana_safety_walk_log",
+      "digest": "sha256:33a7728b07d1dfee60e454b556b1c46b025e1a9602f3444e3c1cc1b61c5c93cf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.trello_vendor_hold_email",
+      "digest": "sha256:819fe99cea797e766c7156f34eeec59f4fbf34bca002a02751e74b20cb65d3b5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.monday_slack_inventory",
+      "digest": "sha256:bbc7714ede5abac00e982d556c69b60dc5e814d360f039f9e0bd792808f9eec7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.confluence_gmail_policy_notice",
+      "digest": "sha256:f0f324c8c08982debc49ddb8ad08aa082ec27faceefa3cfaa4451e0fbf0cd7ce",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.drive_slack_dock_schedule",
+      "digest": "sha256:def281429f90521641799b007e741d2a64ddb61749dd6b26b12fa022e8797943",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.notion_gmail_checklist_update",
+      "digest": "sha256:ea12da4846c65321608c4c89eb939c27386ca328c0b9c3a37df7efb6234f9e0b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.pipefy_gmail_vendor_approval",
+      "digest": "sha256:191092f12536132b8cfe93d790849ee7ea854d30ab8bdc165badb56b56e1b778",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.asana_basecamp_move_planning",
+      "digest": "sha256:c9da17ac568c7aa3e2175510dee2917d78c590c57fc2101b1930553eb44d6588",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.monday_calendar_emergency_drill",
+      "digest": "sha256:35db227f411224a1356ea89d595117065f3b54458bb029fb76dc49afbf80b469",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.drive_notion_lease_archive",
+      "digest": "sha256:7fcce6ad00f55ecf3342ee4d621c59efdad509044f6e4045819f8b7a26572ed4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.calendar_slack_training",
+      "digest": "sha256:11788ea7b498bd6b2fd75fb4b56e9284f68eccd48b014b257cc817d1a79619d5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.sheets_asana_approved_request",
+      "digest": "sha256:d1f7c723cc5127952d9881f2ccaf99de91d731cb7b43b0faf7c078cf2a755a6f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.sheets_monday_maintenance_queue",
+      "digest": "sha256:c450637f9e19de5209e18145ef960652899b932a60e24b268db544648e1a5c7f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.pipefy_slack_purchase_request",
+      "digest": "sha256:8b64fc43449869c563b0179c0c82867d65e09503dc5fc3a03cd6d6de23a94978",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.airtable_gmail_visitor_followup",
+      "digest": "sha256:679ab917f18ab7e0a44d238de9858045dbb9d2e1da38b46aa3a8ef6f7d6be988",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.notion_slack_playbook",
+      "digest": "sha256:d91f83a4c37b324566de39c1647ded85509a1db1fc3ea093dcd114c2e12491e4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.asana_slack_sheets_audit",
+      "digest": "sha256:3204b7bfeb8b39ebabeb97a59806388bbf00e84d7aedbba9f93a3fe41a920bfd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.calendar_airtable_gmail_maintenance_notice",
+      "digest": "sha256:381003dbbd0878490cd5ec240be6c7295b41f723e68ea71b15a7fd029dca0e46",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.trello_basecamp_slack_compliance_followup",
+      "digest": "sha256:3691be0c00138d98077aac478c2656017232e06205f67de66464c46a229e12e2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.salesforce_escalated_customer",
+      "digest": "sha256:7ef3c65cad18daba481c8bc4226a954d3f6a9c1acc507b15e17b687b11fb02a7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.twilio_afterhours_incident",
+      "digest": "sha256:d79719f6dc7080c99249ff14e454a72f114b20d772fb3849efa31b0828936efd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.calendly_equipment_inspection",
+      "digest": "sha256:805bdf69f0b86dab87775319c668bd6f917d70d589ec6464a8c6e124ec4e2fb7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.zoom_change_advisory",
+      "digest": "sha256:64f90c2b1f64f7c4941b29c9ff70072f1c43e3b77d451d4fd4788a0545ec6620",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.docusign_lease_renewal",
+      "digest": "sha256:f9223f75661a39d46938902e2b114165ba322e9b8ca190497af3341152b03ea6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.zoom_dr_drill",
+      "digest": "sha256:569e30cd8f9078fdc4a2dc03c29abb3bbd7010ca73716a60e786820ca02914f1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.insurance_cert_validation",
+      "digest": "sha256:63c4521b0af62a87099c1a6355f5d91046afe5daf739cb93a8f8e87f8c29345e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.docusign_contractor_offboard",
+      "digest": "sha256:c1dddf0415837aa57017b911031dc145bc4aa9cff9af59684bcc77a06147b1a2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.zoom_training_setup",
+      "digest": "sha256:e28e9c133efc7edd950d3a5831f4b414e263aa6fee6e1403f14023e50fa1f56a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.access_request_validation",
+      "digest": "sha256:acb5d050a63139cab82dfbf2c93e79944b555d7f11414500615c0ae827d38b93",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.zoom_board_meeting",
+      "digest": "sha256:c7d4e744a0e907eea6aeaa8f3f0404dc2dde909776e2028f1e26c3a3ec50d081",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.twilio_facilities_emergency",
+      "digest": "sha256:5498ca99546b05ea82f409a0b0f362bd65c9d8c28affda28ab86aab17bd83718",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.zoom_deal_review",
+      "digest": "sha256:03cb82d0c74b3b0ce72e614203e0a94fdfcdbc5073179be48c8eca4905772fa8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.twilio_production_incident",
+      "digest": "sha256:49bba894989b4326fc93e7f18446d67d7fff4fd2853963bfbc3040014cadcefe",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.docusign_prospect_nda",
+      "digest": "sha256:4c08be86f453dee57ed1e746a2c3ee4ccef7a75c8a053b03911def64e219b451",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.zoom_project_kickoff",
+      "digest": "sha256:22a30b068d8e29257eba9d973c296e95c2cbeccbece1811227e25a6c214cd160",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.docusign_annual_review",
+      "digest": "sha256:56b04ae242b694542998c35196532a105c258e06db3fdce2438af464d5f35fe5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.hubspot_ticket_escalation",
+      "digest": "sha256:5c2ff7a34716bb55bac0e76d70c0002fe80e3582abf6bbf26d8b3a64c0dba035",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.mailchimp_subscriber_sync",
+      "digest": "sha256:932e5925514d1c71c06df862db983acecd36c8842cf3808a2593ba0a37becb12",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.chatgpt_feedback_analysis",
+      "digest": "sha256:11eaf672584f0efd4613456221b5b8af0dfbacbc5053838576d8f02386187f0c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.hubspot_lead_qualification",
+      "digest": "sha256:50b5317cbc29c0d95451c2e9ab7a19a2fe01f22d1f78f21411120d7b98f43beb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.mailchimp_campaign_tracking",
+      "digest": "sha256:203fb65705adcda3421104adf6bf2e8bf47c2e46cfd2e8bd2c5a981f7b2ee39b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.google_ads_budget_alert",
+      "digest": "sha256:db829689d28fb0cd4409c6eeaae6112227745b441caf2638476a33c47972c451",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.canva_asset_management",
+      "digest": "sha256:34a7f537a5293ce83f7e1e30a7a5326ee3f9954fe842c1653972cd6550256ac2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.hubspot_personalized_outreach",
+      "digest": "sha256:14b9f6214c2c530f0a78e5b811c204f7ddfdd95c3d0fe1846d3369d005bfe8fd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.linkedin_job_change",
+      "digest": "sha256:6bb184c99e5e0f5deb2bb0a87fd475b9598223d27371f0e32b80699719d823f5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.contractor_onboarding_workflow",
+      "digest": "sha256:c4c268aa048365fdaf87b1d290f9504421d21286ffd3824e04230124cdd32dcd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.hubspot_churn_prediction",
+      "digest": "sha256:39f5d1b6cdcf1ae0e5774b77a5fddd738ba0d972592efd0de4d09b1973d64f88",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.hubspot_payment_failure",
+      "digest": "sha256:b2d11e02940585643a1940bc2c4839a1f7f590c87245c1bcb835d771115ba0dd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.mailchimp_ecommerce_sync",
+      "digest": "sha256:dcef7fda349cbd2c72037ecd8e0a56ba57b5d1a7cd04e52e231f58995cc9bb3d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.training_compliance_check",
+      "digest": "sha256:a4759b0d8cfb761769b027db73dd40014c832e8f8dbd5a22effb9531e5c83e85",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.facebook_roas_monitoring",
+      "digest": "sha256:a1f4fadf81dcc153e19c74b6d0cbb43d7bcceb9a70dbfc2e49382bada0f492cf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.hubspot_mailchimp_sync",
+      "digest": "sha256:dcc7b065b6d6be75471221a2e61a76a75c67875bbe66640a1dcd9b9d1ae5242a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.linkedin_abm_outreach",
+      "digest": "sha256:8612b043c7c08dec93631240b4d2907b3e671d8612333b929d715ea918ace0cb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.buffer_engagement_optimization",
+      "digest": "sha256:9fed4503df258a36c2f06c0028663948a60c6f55ed47e443d11cbafc4cd09ce2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.sensor_monitoring_alert",
+      "digest": "sha256:b874d64649296826ecbf8a90183f6c8d1cfe46f826e95efdbb0402edd8b159e3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.invoice_shipping_trigger",
+      "digest": "sha256:170293920f60b4e6542372127cfda9330cca187d7f5a700cede5335c065d5ec4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.inventory_enrichment",
+      "digest": "sha256:93ee6b676c31d5f27937d3f9264e037438958438c07816259ba2e64243bb73c4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.overdue_inspection_summary",
+      "digest": "sha256:153595dc3c1734c90ecff03cd95ee248fbaf9a097329d9edb915ef4d91f094cc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.housekeeping_schedule",
+      "digest": "sha256:ee3c9cc8d7473a62598b4fd8e2f71a289d1be109fc890b4ec661f5ae433e5054",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.vendor_compliance_audit",
+      "digest": "sha256:a35d984fcce288de8d88cd584b968b1803680781e14d48bd60c8edf35804b846",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.facility_incident_triage",
+      "digest": "sha256:9f34fd09d6f3cfa2ca4a354cc5a3112997f171b8471a6d80ae05694a20c97f46",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.equipment_lease_processing",
+      "digest": "sha256:139ce61a23ff7e3548470ecaaace39a1ae2a8525f285ef7faa9c8d50d2668ec2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.safety_certification_gap_analysis",
+      "digest": "sha256:0febadf2a66dad56e1eda9a9539125e35ac4239096951c730e3ef93ede126a5e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.server_capacity_threshold_alerts",
+      "digest": "sha256:e6f88d2a18cc45f61475f72558b9f64441eed0ac192bfe0c17fa728ea73d887f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.fleet_vehicle_maintenance",
+      "digest": "sha256:509a9a77c331e3dd9d1133a1b85b09e8776b559a9a32ab0220a28be584cdc844",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.energy_consumption_anomaly",
+      "digest": "sha256:b356c2e097dc75dc6944e9d2c170e9c670ae67a16bf477b2eff122cf38b102da",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.sla_breach_early_warning",
+      "digest": "sha256:383ba9c5d7af1a60a1725a81cc036571bbd9a1c9fe995e0b198d4759c70cb567",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.role_based_access_audit",
+      "digest": "sha256:778cd4c33c8db4a5269b9edc845387ea6fdee6dc9bd9bce70d532a4c676ea11d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.contractor_badge_expiration",
+      "digest": "sha256:038bd64f0a8cc23a3ab0b3f227f842441f795ef896284ae9daca85cdd41f0196",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.purchase_order_three_way_match",
+      "digest": "sha256:5e688d69ff45eeafd03986bb8a26da90db3fe2659c7d187328d9a2a67822d744",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.perishable_inventory_expiry",
+      "digest": "sha256:91843a12528c63f672099644d673085120c4d3cdd44619bf977f5279cf377ae4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.fire_extinguisher_inspection_schedule",
+      "digest": "sha256:09b03058991ec7e91d267f69594f68a027fd54fc7666a4a36051ec076e3327b2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.equipment_calibration_scheduling",
+      "digest": "sha256:6ff72843a7610bd8516733ad77ff8c5b67c408706930ae6392ac927a1b359786",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.overtime_threshold_monitoring",
+      "digest": "sha256:3269dbb0d7241cd14e8dcba51f743d2e75376978e92e6baad69b62be84525883",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.holiday_coverage_planning",
+      "digest": "sha256:791b20f3104f1ef0de394fe4c31e8c55a1a2e20d74cf7336600ae08286c6a576",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.contract_renewal_pipeline",
+      "digest": "sha256:baad74c4648b2ec11f6b5bce3763a30b6812527b5cbab8e173a64bd5f60992af",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.utility_cost_allocation",
+      "digest": "sha256:b0839737ba80b6d74a5e92c3ba03b788129000d1753eaff81751f158c2e96a48",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.conference_room_booking_conflicts",
+      "digest": "sha256:32a5a37707cbe1983820baa519c67b96d60f5dd1bc1fe74907ee161988d28051",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.cross_department_budget_reconciliation",
+      "digest": "sha256:76e3a42d92081bdb6044486f638dad016cbf36fbbb59fc81b864f8e08091ae75",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.safety_incident_investigation_routing",
+      "digest": "sha256:aeb0b5453350ef714a0b181c2f5df622e1d4ae10d1e56038ba8c13f341d3c203",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.parking_allocation_management",
+      "digest": "sha256:0e976a0aaecc752742bac7e9b68c93252ac91a4fa55a7583bd64cdb9c595cf87",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.space_utilization_analysis",
+      "digest": "sha256:180e84ebfa94ff66ece06d5f0df2f56bd202ebc59d19fb580dbe039c5b3a2458",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.chemical_inventory_safety_audit",
+      "digest": "sha256:69302081ee84a3073facc4a30d075c5b676e68c109cc9276d8a3e2f887a183ec",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.mailroom_package_routing",
+      "digest": "sha256:33fd363a339616236fb96cb117e94fef48c3df8add2f83e0cb83befab4ef9545",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.temporary_worker_placement",
+      "digest": "sha256:69d70d1b3bb05d1f66317e4c3596acc5b4a07973e78701721758ea7fec9e9242",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.cross_training_assignment",
+      "digest": "sha256:00ac4f0242e07dd9e82b25e7157c20ffd5f7fc7435fc1ad25d402bcfc8242e84",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.procurement_card_reconciliation",
+      "digest": "sha256:09c2da1a6dad1761a10c6c840102376aa445c1971122b62e6147a3b4ef1ab085",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.hazmat_shipping_compliance",
+      "digest": "sha256:c473b75836db9a5a9de637f533872a98b6a97493ae9dc5f60b820eb24121382f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.loading_dock_scheduling",
+      "digest": "sha256:ab08fe8bf6af7b9319c35adb3347fda4b0f146f10cf4dfe79b73e6b7e30c015a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.fire_suppression_testing",
+      "digest": "sha256:d678426e61ce95606e0787d1677fe92efa619c7ba3e36671a5d21c46de5a68b5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.compressed_gas_cylinder_tracking",
+      "digest": "sha256:3d1a62e21b4e9c66cc53b829207bb18c8c06f7b9b9367fe55039850f4ab7edc8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.office_supply_budget_monitoring",
+      "digest": "sha256:7029d5264df8c6c6e307c083dc44ea33e1c9b8daf51d46b4f72612366d17b109",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "operations.generator_load_testing_schedule",
+      "digest": "sha256:57f957b45d74b23dbb073e90b1cd29f8fb92c7a6d601bce13339281cd05955bc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_sf_case_sync",
+      "digest": "sha256:6646e62399f1151c944f65fbbf2782319b46b6b8b5290241983393f0218fbae2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_jira_bugs",
+      "digest": "sha256:0b35afcd4d8b0deb41e15ea39f17d9c91cbadc41e5eeb378f70e9d74a1268a10",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_order_lookup",
+      "digest": "sha256:53f00266f05208fb4a9d87335e3d2db56b5055293eba46252a2242773e6df672",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_sf_enrichment",
+      "digest": "sha256:aaf017adfc0df4e429e5930a2b9b06d629dfb3ae3c9c436f4cb9ed72d3c825fa",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_maintenance_notify",
+      "digest": "sha256:7e3eea1457f226b7b7f87545700beef28125126ca4fee971f7a17183c8d7f286",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_demo_scheduling",
+      "digest": "sha256:451cf6727ad85ec55cb88c0c924b85d9f7d2173928d066f32a36098f47889f70",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_weekly_report",
+      "digest": "sha256:a5ee3a8f35f4f2186522e680cdbf880fa05fc7439baeeff9e1d6bf97e122696d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_hubspot_org_sync",
+      "digest": "sha256:0f72aef78f28c3f51b5b1232848ecc9f3799dff97af078c0646e601b4c49ae02",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_faq_drafts",
+      "digest": "sha256:a6eca177bc4e0567d5cbac41cd38aa65108c5a68b3d3c959f8ccdbafc51dc310",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_freshdesk_escalation",
+      "digest": "sha256:fa6bf23685727f3aefb5bfc308cf74486f2a9b56418a6f727c74d7f3084295a8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_winback",
+      "digest": "sha256:a1f808bcaf7286ab3e351cc56e9bfe26ec216fb39831e8a58a674fde657b3dff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_freshdesk_escalation",
+      "digest": "sha256:c0b1ea762fb14ad76c2e920b136e85b8ae6f19644876419a6f745aebc6740cc3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_refund_processing",
+      "digest": "sha256:9ca1f0fd4c6cc3b27ca94835b4b5d0df24b5bc55c40cdf3e99061cb90b5f2a6d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_calendar_callbacks",
+      "digest": "sha256:fa6ff950eff1ca8c1a44dc5e8bff94a0a2dcfcdfb7bc5b5dc8fd86483fa54844",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_inbox_report",
+      "digest": "sha256:fd10904e5e1843777416ced5606d0fc2e866ec5b9fc877fe8f922965ac31fb41",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_intercom_company_sync",
+      "digest": "sha256:4cbfa05e8a31cf8a55038743f1db4185e82280e07c258d108f3522abfd06d8af",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_daily_digest",
+      "digest": "sha256:eaa40d9a6267d4b59ae702d6163af9ebe1e43810ead44a93fc141cda6954c110",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_freshdesk_migration",
+      "digest": "sha256:bc391680aadb6dece0d0f994391ddd287120cb94815ee14390e9e97380edcda8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_reamaze_migration",
+      "digest": "sha256:5e3b27f7cf2a20935692b51f718f7f52d34115c7e14623766a8a827506afee59",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_hubspot_churn_risk",
+      "digest": "sha256:fc71ebbdcf3e01e62aea1371e15a080a4972dff6089c0749369edfe499194e1c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_intercom_migration",
+      "digest": "sha256:5ba8856c2be0075853700aac35eab36a9f70a049f8fb7d79076e84ba32ee4575",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_desk_ticket_categorization",
+      "digest": "sha256:b2de5d481bfc1f3c11b7391e3c9ad4949756437fa9bb70a63f171e57218e1f2b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_csat_analysis",
+      "digest": "sha256:12267df9bb73f36f8e989a9d35aac60ce53340a90a6c47bb88b7c9f0ce3d7cc6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_onboarding_automation",
+      "digest": "sha256:b8620a0d419cd8cb937ccc343062372e8eb70095bb90802b550efa3441475cb5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_usage_health_scoring",
+      "digest": "sha256:c1c2a7551db1138dd8cf8cb7d7c2a23b2188f6c5c85051c81e727f44ff2a1363",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_knowledge_gap_analysis",
+      "digest": "sha256:78f9fbf8e670e3a1a531d6270da2bc1ddbb99937ff87088033035aee8261f88e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_team_performance",
+      "digest": "sha256:724a596e7728a47b00221d3b5ed9184f8a3a504a7c42034291f421ad9177eded",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_sla_monitoring",
+      "digest": "sha256:2798007d557ee25be3491dbe4bb94d96bf931d1d71bc34658bb29e7d6e36fd7e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_desk_warranty_processing",
+      "digest": "sha256:f0f25423c330eacc5fb395dc4ebfc7692626e9455d86d79496a3ceac5c8c75b4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_freshdesk_sync",
+      "digest": "sha256:1288bb44ffd951d976052087094e54c70119e0114fffc3c67ec643ceaffe3f3a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_zoho_migration",
+      "digest": "sha256:023dd6560fd13f76d9baf524601f1e0c0fd8e4210ce9f9e04104b5b48ec77a81",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_hubspot_deal_alerts",
+      "digest": "sha256:a0af9a52eb0d148432b54aaeb25d7fb93eab98f9aa09482f7696ac15ffc249e3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_quality_audit",
+      "digest": "sha256:3a5b7e3621eed894b538a04f75ab66937c67e446e50d6f7603423c7aecfb59b7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_slack_digest",
+      "digest": "sha256:909692a88d1bfc661ac0ab6a3615fe8283f371fadfe1f8beaa11b764ba362e78",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_customer_360",
+      "digest": "sha256:ad81fa829b2e328ccd642faac757f25dc6c739f9a2d222217c76a1de37a43686",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_sf_opportunity_alerts",
+      "digest": "sha256:ec05b57181933876263c533855dd60998d091a53d7b2cf43c632b5ef253d751b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_reamaze_migration",
+      "digest": "sha256:56e45981ae6e8c0e1974b13b5f7384440a3a67104f0ce8fc3a6d1851c867f564",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_automated_responses",
+      "digest": "sha256:9a836bcfe8193659294a50522b1a7af8f0a3db8bbac3d88eade8f2ca125c399c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpcrunch_engagement_scoring",
+      "digest": "sha256:b1327f71f703a0e2f4004c4faa385a8490762f3121c7d75dfcc34ad82b318561",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpcrunch_zoho_desk_bridge",
+      "digest": "sha256:610c051b1ca2b66003e2f580dbdcdabb883b12de8a7e7c54a2c557e57e945d7e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_gdpr_purge",
+      "digest": "sha256:3caa3af5c82cacfe770710b11bda63ec3064aef08028f1abd2c6df7475ea93ce",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_cross_org_merge",
+      "digest": "sha256:541ba24935f048982132aabf91a0ca7e6eb40db1b233dd7481b5e358d953ee08",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_weekend_handoff",
+      "digest": "sha256:77bdfb43de3d4f97a2828f4a92ff64e0601eeb20f0e15889e3b0f9bbeb334d1e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_data_quality",
+      "digest": "sha256:11d4fa7273c4bc032df25d4bff8caea92da25b4b795100e9729528f064f10128",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_contract_renewal",
+      "digest": "sha256:088143ac8cae6bd5e5541572657ab3e16255522ebba409dd13737205d6856b02",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_compliance_tagging",
+      "digest": "sha256:7983ecc9253a21ac7dea5eff9739a690f7a629ffd98477700be64ea96e28985f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_journey_mapping",
+      "digest": "sha256:f5cb1f174a2fded9afd3a5747a32f748b4cd4793b3d175d2eb5df089996b5c7d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_auto_merge",
+      "digest": "sha256:1c31a46107da13abc22d88b308814d1c3afca2813776d07ecdf6d4574e3f5e2e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_escalation_matrix",
+      "digest": "sha256:0e7e17ba72da5795b283b44323861eebd73b2238519c6732b65f041fd2252f9c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_sentiment_escalation",
+      "digest": "sha256:0bec39fa6ab66d0848fcda59a8c038f28639293a98a9d2277db62a0acffb002b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_feature_request",
+      "digest": "sha256:13fbc4e934a5fd2abbb7f6963f506da3195ed46777ea86084f0b25b9de1b2040",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_auto_response_drafts",
+      "digest": "sha256:833efdc3e42d85457e89dcd8a23e1cbaa7891ee9332f266fd52b359bc4ac5e03",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_response_audit",
+      "digest": "sha256:ce9fffb1781e30fd9352a7bb3a9bc306b44bcaa25d2b3b0a526a20a965208fce",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_customer_merge",
+      "digest": "sha256:108f1fd8b98c8978d7392945bcb4fc0d98801924993dc822da5483d5a4f863a6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_health_sync",
+      "digest": "sha256:44b83893fd98a850e0d92a692309593c976714d811625dcb77751bc4794afc4f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_auto_categorization",
+      "digest": "sha256:b3ee78d7e9a2dbf947ce8965fc2ebbd675aff544b7c214865ece020778d0ad3a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_defect_tracking",
+      "digest": "sha256:cb1e45b5aeac8e14b81bc5a7c9912f7d5a3ea20389e75327de709d799219259f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_channel_consolidation",
+      "digest": "sha256:904a182fea81b4d9a935328db499bb28a06e002ef09e154445f0baad70bff4cb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_knowledge_routing",
+      "digest": "sha256:1ea48c97c2b0399f85bc7c63b1fb18b5717261f38de746fd6db622c7e12eddce",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_lifecycle_tagging",
+      "digest": "sha256:512d5c4cb5b565c5f029996dd467cb104cc1da36fb608fd6dd1d677e948759ff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_multilanguage",
+      "digest": "sha256:965d563b8f8d9d71fc1854ce07de35c0b4d579d581e86ac947426763b5313dd8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_cross_platform_dedup",
+      "digest": "sha256:e704ed038df12120006fa9f28fc4050b66d80598caef051b7e95949f5f4fea98",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_feedback_sentiment",
+      "digest": "sha256:4223047deb90aca248694aa1ce200e2eb8fbdf8aebcd4dbd1526a407b974de11",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_campaign_tracking",
+      "digest": "sha256:3fd5d7c4af97afdb9ee228d12b08cf4c5121d6e0cabfc65f27ccfe2384adfcf3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_vendor_tickets",
+      "digest": "sha256:94432bb3cf5718f178e7338d45ed362dc8c16bb938749790a6d5ab015861ad56",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_risk_scoring",
+      "digest": "sha256:d7a8ce335fd98d47af486b3f1edc84b1f84ddd1be55b561e4fd4291e02c6aa17",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_multitenant_isolation",
+      "digest": "sha256:482b3f2fc9b38979f645cf9d69d6df738b9fa4c810a27beea0c91d8b2ce95d1b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_account_health",
+      "digest": "sha256:ba825ae1356644906b37ed8dc067380b7bf04b35fa6109a845d5985bc7e86682",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_resolution_patterns",
+      "digest": "sha256:6197452974460be95f34fd2d7283598797884aa6073cbfd76716a2d1ace0fcb9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpcrunch_usage_alerts",
+      "digest": "sha256:bf9f898dbf02c7acfe9462dff529b973fc963e5b6b7234fae4d1bd54013c2e5a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpcrunch_trial_nurture",
+      "digest": "sha256:88ce15739cd821c91aa4e17ff725d0b97c60f94678966053f8ed376c023719ce",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpcrunch_satisfaction",
+      "digest": "sha256:af2d6ea075f029ec9666b63cb1f88caa3fa537d101a6ca5bca774a298af4fc83",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_cross_team_handoff",
+      "digest": "sha256:b911721c77d235191c0b75350640c053873bc369e33f0d607ee8f5808eb87702",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_mailbox_audit",
+      "digest": "sha256:8ef78273cdfcd410dba42b117ac0be2029cc81aef4b100c31a4dacdcad9c6e0b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_workload_forecast",
+      "digest": "sha256:1984123b8a0b3368f403f0bf9221fcbe874b1b8f96e0d1ebbb5ba25e092b1403",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_escalation_patterns",
+      "digest": "sha256:198397741b39d09298260e14e6070568df99636742e5a52006c77b3310826f48",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_coaching_pipeline",
+      "digest": "sha256:92b0855310b7c4d15dcccfd2ce2045760f06fff2c202ec39edf663b881135ce7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_escalation_waterfall",
+      "digest": "sha256:a1e41f8b910d3705c1d0941229232dc4ad7413a151ba6bc8f10071d43cc6f62d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_customer_sentiment",
+      "digest": "sha256:76bc5f17436ada1e3934bd569a31cfa5432eb890a53af577c3d5d2541eca0533",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_csat_followup",
+      "digest": "sha256:1c13259d2aaca4aecc90a3eace93bfa8910c00ebe4a52ca403aad7740c8e2786",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_warranty_adjudication",
+      "digest": "sha256:af882f194755c78b442cd713b139459fe1f921d18734f5be59e29d1b20e93db0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.freshdesk_multi_queue_routing",
+      "digest": "sha256:d5cbe269bfeb12a8ac22ece03fddae324534cadfbafaa7179dbf09c59503d00d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_multi_product_routing",
+      "digest": "sha256:aac099c5207eae7503a8622c3792be7a0072090f83c71a4654342ae549afeca4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_reactivation_campaign",
+      "digest": "sha256:e16d35ebc583e17fdb75b73f107021b2a52778568c19ca76e6704574974be6c0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_conversation_quality",
+      "digest": "sha256:47e4ce491ee78e8629f8963961f97715f99292b4d99f7cda204a3c7a9c1e8ed7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_customer_effort",
+      "digest": "sha256:698568304de4a658fdcfdc497d66151a6e66b9f6c4e25273d8004e07b2c94ed1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_kb_feedback",
+      "digest": "sha256:b936c741c24ab266e70fb121021a357d89b6d5bf9a30ba42ce88f6e64f83f3f1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.helpscout_cross_team_handoff",
+      "digest": "sha256:655da36d8fe307967f8c1ed2b15eea0958f449f9d9e60821f35cf391c22c0f46",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_fraud_detection",
+      "digest": "sha256:d2ed645409ad00e6934cea1b0b6b881d69ca05438a433000b10ea3dea9cadcdd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_inventory_routing",
+      "digest": "sha256:7c992b16cbaa8de452a503389618b772b67dd335dae3e9ebd695810270ff6a12",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.gorgias_loyalty_program",
+      "digest": "sha256:daa8da1e6591ccaab67fe9ea14e656d919f29862682a040c37b94f7c2ea1a0c0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_multi_channel_dedup",
+      "digest": "sha256:ec5b506e1f68773286bdfdcf7aec8d4491df77c14f536cbeba8f5a4848579261",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_desk_capacity_planning",
+      "digest": "sha256:42ff7725d0d2254247e68faf984605b8f31bdf06ef2b8472a885e8bd8f2590f8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_desk_customer_journey",
+      "digest": "sha256:bf159bbdc32a37d2d40566092c2f4783b6eb14db4eae283283150fe291fa8417",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zoho_desk_root_cause",
+      "digest": "sha256:6da82574b562085703121745051927e311689777a84084829926da7fa0f96ba9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_response_sla",
+      "digest": "sha256:e92e50bc417046b8638291ca02c363b54920a62d205406abda28120be4cd6768",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.hiver_quality_coaching",
+      "digest": "sha256:e7d7ff39a9651c941927094a59b50894287c1957cf8206214c4f62f66f315425",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.zendesk_freshdesk_reconciliation",
+      "digest": "sha256:a2b946baf55d7d25500d22165359dba416d8caf8feb588ce361b70d72f78952f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.intercom_zoho_customer_360",
+      "digest": "sha256:fd940ca73a1d4dde133a7b2b7eca64842605c3f31a065a2a3fa943dbb44d7283",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "support.reamaze_intercom_sync",
+      "digest": "sha256:d043bec3a268a0d4d5f56167036f3da21dc819a51b549035ccee5d8166b413fb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.invoice_email_extract",
+      "digest": "sha256:56f22db71d781f1bed7a477f36aaf5a2eb07e1bca968fa75c5f7c685544af352",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.expense_anomaly_detection",
+      "digest": "sha256:9a3883e8b474e352f24cc2442fca64d88a0adf2b545bea2151c7b389db6e0f24",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.overdue_invoice_followup",
+      "digest": "sha256:a72ab51709b9865f3291c8d8f755da4aea4a6cb5f845e9a95f13bc7152f3a8ff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.weekly_expense_summary",
+      "digest": "sha256:7bc5e247b7906abf2724e1f582e9e96f81bf905ddff38c8356adfabadb51df91",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.timesheet_to_invoice",
+      "digest": "sha256:27af9911d13ed10f1674acb554cc87ec37e6f64bc2f5a35d588c1014360faf87",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.po_email_logging",
+      "digest": "sha256:caf65df54aa6b408c9f44ffd126fb3d3bb6ea4a2b8fcaa22cdc0ca124cf32efa",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.slack_receipt_capture",
+      "digest": "sha256:d40c3315b5de1745250074f23f608853af87c100e693ff57d529a38151a32cdd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.invoice_reconciliation",
+      "digest": "sha256:60f4d27b8c401c79e676b55d858f34d77d5fe0e61941067f2d76ad7a04d88803",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.vendor_payment_approval",
+      "digest": "sha256:930203884fd6d542f7cc60a3aec90fcca5ec89d42effcf9801284ac0068a809d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.monthend_journal_entries",
+      "digest": "sha256:f0fe4802b07c8be7274e8fdbee6889fe7ee95cfdb7615b4574a750a800b011b5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_customer_onboard",
+      "digest": "sha256:f2a2d086c98d7eaac6345da0eea5d83ef7eb5e48ed33dc2b3e707055312bf39e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_invoice_from_orders",
+      "digest": "sha256:4afddb9530b9ca092226936ece2dd8e53ed468ceac4be668f5e53d30df2b7fca",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_bill_entry",
+      "digest": "sha256:23cbfcdaf39e8413b1f8f3c34ff2e6a1bd0cdd80256239357f352e46be906a36",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.wave_freelance_invoice",
+      "digest": "sha256:1396d947777266d029b9ede2c54ae210451cd03ee386d90019799d8ed5400c40",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.payment_reconciliation",
+      "digest": "sha256:405a205aeb90598cd4f5127dbd55221631acc544d7b5200678f4c974ed99152b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.budget_variance_analysis",
+      "digest": "sha256:f9f68257abb2e5f28449eb90fe60d28b397029e28ff2daf1715d4bbe18263f08",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.multicurrency_invoice",
+      "digest": "sha256:cdb1a6acff828f755cfa4dc04a2eed961b1e2cd88a397cb52f3345b841bed59a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_credit_allocation",
+      "digest": "sha256:442f6a27e34e5966127e13c4b8da28f0f9f12254888775bc48ca7c639cf9d923",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.dept_expense_rollup",
+      "digest": "sha256:83a7f9e831af510fd5b02c188bae655e029cab73c641a2c785514dc11dfe9e3c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.tax_prep_summary",
+      "digest": "sha256:62173902e17ccc4e9782fee667909b50a98ce7d940d448f9e658731e6037695f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.invoice_dispute",
+      "digest": "sha256:aa05b82d3cdc609b6006cf0cacac9d12f1598aa4d3705e1029f7679fdda95ae9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_vendor_onboard",
+      "digest": "sha256:47a26309dabbb8ef89a068cb78716b114d9282060ef74e509c6626f0e83dbe1e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.revenue_recognition",
+      "digest": "sha256:5eb4bc1cc7b2bf961b8f812d7e1bab9853aeebacea2c8a8429c47ed99a36ba0e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.petty_cash_reconciliation",
+      "digest": "sha256:536b1c11a238f4d76fcf79627c8d4af099f8f677cfc42a59ed415e11a93ac3fd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.ap_aging_report",
+      "digest": "sha256:df2ad7a4832135074cfcd18798eff6827f7d6a4ed7e9034a7fcf66459246844d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.airtable_expense_approval",
+      "digest": "sha256:90b5b5c427e20c3c53ba47ac9f00165701a7d44cc2b486a79ff60e808804858c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.duplicate_payment_detection",
+      "digest": "sha256:5c36c58b2a9750b9cc35c6eea16b0ad68b10b3801335f74cafa6e6d03766adfc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.invoice_file_organization",
+      "digest": "sha256:0c2ae68249700ed22d94af8cfc1015ba08f40f452ee3f098b0e67d4db44cc6ed",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.payroll_variance_check",
+      "digest": "sha256:ce5eaab8758370e3339a9a8b7a35ce41376f836417ea01127e5cc19c339f7e14",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.late_fee_calculation",
+      "digest": "sha256:1e6933e073d046a56af156fa63da3a968937a22839483511d9741db8e864ce5b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.vendor_spend_analysis",
+      "digest": "sha256:d202d4c5359caa24802a04a2534e0d007f7ba5413bdef4288745ba77006a63b9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.intercompany_transfer",
+      "digest": "sha256:ad42a425ea97b3d42201db694b7ad63d026185c6c71f103f2f3f393b29c3fd8c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_estimate_conversion",
+      "digest": "sha256:3a499b7596fa0defd1ad3cd61f11ec1a0b4c41b52fd452abe748bb28b14c7380",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.expense_reclassification",
+      "digest": "sha256:7c94486377f7857b48ccae36118dcb3bbfffc41c0cc5df7f705c44db3309a2e5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.cash_flow_forecast",
+      "digest": "sha256:16a2a4ce8e1acb335aead7094bbf75d72f5e4f2a9b737625a9e4f9aeadae9200",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_bank_reconcile",
+      "digest": "sha256:421ded4661b7df3dcfc01db888fe416650690c4153127e9a38eb97385f949c85",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.commission_calculation",
+      "digest": "sha256:d0d871ab28353de7b3bdb886fb4d049a90504476836955d7c237747e0aeb15c3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.wave_product_catalog",
+      "digest": "sha256:1c06c96a376fa07e97c89298904afa2c1ccc21f8d9e7703c34ba21bf24304f31",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.contract_billing",
+      "digest": "sha256:8850355cc6941bcec0e788e528e815927bfa338ca2462252eeaf61d30db8cc6a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.financial_close_checklist",
+      "digest": "sha256:43ab988528e416ca857d589aa886023cb897848af5381076ec64cd008570bf92",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.refund_processing",
+      "digest": "sha256:7248579c8045527ae2170d7dbe702b313a2721a5c2bd0a15cb7dbbb60a0d4d50",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_batch_invoice_send",
+      "digest": "sha256:267bcfb54ec94d73eb11d8bf2a8f8eca9e4b7b2cef61306d8c5e34abdf2cb534",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.wave_tax_compliance",
+      "digest": "sha256:5dee6be0d064f0adf092e74a924fec5dd32e4fe450f4a452f55d80f5fd12d39a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.po_three_way_match",
+      "digest": "sha256:b5853eb45b80ad6c59ef62051663c3fce674056f12ee2097009cecb14a6313fe",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.payment_terms_tracking",
+      "digest": "sha256:372e6a5879d20abbe77b849e3755ff1752608ac57bc18f0437cd2b3a72bde547",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_sales_receipt_batch",
+      "digest": "sha256:239a728262f15240b4d2f296fba682069dedb34e81b7ab0fce7c4091d88da363",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.expense_policy_violation",
+      "digest": "sha256:80bcb4207d2e5047bc57a324eb51106c22619e6cd5a3fb7094bddb37e9141b2a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.vendor_credit_application",
+      "digest": "sha256:261ccd8d70e2a8b00b0dee3052d8be6f54e10a2b357c94d4968329ca392b70c0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.monday_project_billing",
+      "digest": "sha256:c35b42191e3b42392cd7594ed77f1ee952b489185130827dab693b2a8f15dbee",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.subscription_billing",
+      "digest": "sha256:9c31af1db18854b29801190a091c6202ba8bb2b730d87533fbdacd834dd78b82",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.credit_card_reconciliation",
+      "digest": "sha256:cadb098fd446ea567061372cd9d6875b2635ac8fa03b6fea9b1f6586f4045677",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.grant_expense_tracking",
+      "digest": "sha256:ab21361016b211e9bf19951f0620a3bc28b4ed50d0273d6a9270d95e75a30a8b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.wire_transfer_approval",
+      "digest": "sha256:e37814de9427c65e0934a3d2ce8b2922b5f01af73829d6ac6f96e46894f70a0d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.depreciation_schedule",
+      "digest": "sha256:aae3b1eabce4346b16b661a5eb7e1dd30602755037aab62c847373afa1956287",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.cost_center_allocation",
+      "digest": "sha256:373093dfa876a15c9461a0033513b0139b277bd636640e7889073a3c8e06e4f2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.invoice_aging_followup",
+      "digest": "sha256:316dd70ee71a713b19429fc92165205d32f13abf957863440bb2d9e35a2c353f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_multicurrency_payment",
+      "digest": "sha256:e55b439e37e1cb09a70818ff79d1a045c76f9d41f2106bb8f3a828a4f24b67a8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.prepaid_amortization",
+      "digest": "sha256:53fa06b9cafe57fd5a4dc00c077d27016232b91b19e7efdf0f8217286c975805",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.bad_debt_writeoff",
+      "digest": "sha256:24aa81f4d61ee00ee5059b90c0ae8992cf5b49bd1766468d657f12f6e7a051b4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.vendor_1099_prep",
+      "digest": "sha256:5692297e1ac77e2c25c00b0f3588ab39250d15694287ac5e5b7426d4d3c4a30b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_bill_payment_batch",
+      "digest": "sha256:6363b28068bd9ab7dc173dc5a457cea306a2501033bfb35180342aea6bff9a37",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.sales_tax_remittance",
+      "digest": "sha256:fba64a84ca0fce1e92e3b35e015299a88243a2e773e2764254c1dcb1eefe08da",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.travel_advance_settlement",
+      "digest": "sha256:9a3f2b9df4dc8e746ac14758aeb53e28204cd171d3b96fc830b2dfffa831b8ff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.inventory_valuation",
+      "digest": "sha256:e10a4fc29854ceb5816deadbfe4df2c54e0621dcd3c0451f385a473720271da4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.bank_fee_analysis",
+      "digest": "sha256:6324857419bf0c899b5cece96a79b5bc398e0c73999ae7d7c3337330b11ea377",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.lease_payment_schedule",
+      "digest": "sha256:ea115c788bfe132c6d03e9d5677f4b7670f1eea4b1769533b63eae6611048224",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.profit_margin_analysis",
+      "digest": "sha256:8069ac05cc22223dc529f21b081e6de125d53c79f46bddea7c75963a53ca22f9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.intercompany_invoice",
+      "digest": "sha256:4ff00fde613dac13598df72fb6ff6e07298ed558103eab8f50d6d481b9a031e9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.employee_reimbursement",
+      "digest": "sha256:60b91b6b713c613fa0a8a110c8e42aa959363545098e3826a7d16a6c641ab187",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.gl_variance_analysis",
+      "digest": "sha256:4db1d4995b04a406ac61c65dfce598ab8d1cbf9238d0e6fc410d9d1a0857edef",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_customer_balance_review",
+      "digest": "sha256:20b77afcfe2c1d828996623a877566c98af93c46b79394504405e4f44e9075bd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_po_matching",
+      "digest": "sha256:dd55b1191e0bddfe6cfc31c61cba8d70a07fd26130dfe173b44a58ffda5d43c9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.wave_client_statement",
+      "digest": "sha256:3c1f19db94cbb228b3143a8e9e3cf65683a2d3607b087e0f162f05f3f27e2810",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.closing_journal_automation",
+      "digest": "sha256:38e4ac0cc76c3bd164ff21afbba3e4b6b991948cbe4dba88e773b4bd6ba83d93",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.vendor_statement_reconciliation",
+      "digest": "sha256:0f0f5441e9b72afcecca2d321e51912c4a8c0e55c5cab55744473e199e23b7ad",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_void_stale_invoices",
+      "digest": "sha256:4784fd9a308970424fe6b8d859885f5e46499c5e8246803c46838796cdb3587d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.project_profitability",
+      "digest": "sha256:eb154e8431e6716ef1817a54f378ecb9added83df41192862b50e49e9e179f6a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.annual_budget_prep",
+      "digest": "sha256:0bc50729c6803753865a5e0a3630ee00be903fc3dd733409bf0085314186f761",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.escrow_tracking",
+      "digest": "sha256:39dafe084bd8d9a99c4f88fa22790dc718fece40d45c3b9698a585fdc5099f24",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.year_end_audit_prep",
+      "digest": "sha256:278f49336e6a0dc5bab3d38144ecb15fd66a3d5695d590337e9a66c0bf6c07e7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.credit_limit_review",
+      "digest": "sha256:f1278f6fece17fd28c6277d1a9e481d3e363591762806d3e7297f0d35d606331",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.vendor_early_pay_discount",
+      "digest": "sha256:3992814903a52b259f500f439545db9457ecbfc41e93cb6d111b44e2f8cd1d27",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_recurring_journal",
+      "digest": "sha256:3791920872875b17b6861f914c988b3c3f31f2112c9ec8ca00bec03f38b60197",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.ap_turnover_analysis",
+      "digest": "sha256:9d28e4add27b9481b4b3fd815be1f8b5b0ac07056e3221c022b731765401dd42",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_quote_to_invoice",
+      "digest": "sha256:1d13635b22c4efb6a23627e467358e5d6a3f5c99d9ff44e3738043f5d3936d07",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.wave_expense_categorization",
+      "digest": "sha256:84a8c6144a14ab9e3436b7188e7216ac66cdf9a248d115ae4d0561eb275a1fe2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.quarterly_tax_estimate",
+      "digest": "sha256:b8c420159d13fcd420cf1c1b8e8dbfe83177c76a59a4e93da7469a22488fe32a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.intercompany_balance_recon",
+      "digest": "sha256:a27af50fd80f682913dd3f4cb24a93f23c72486d1ec01f1e4d9fd1b8ccd0d6ba",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.vendor_insurance_verification",
+      "digest": "sha256:1a7368def0e957fadf0a78f5f4516a9e4fd8b46df1a1d18012c3508fd09720bb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.forex_gain_loss",
+      "digest": "sha256:affd35cf4037532483a0e6571f9707425d5cd680a9ca0110cf4ee41f7df65702",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.capex_approval",
+      "digest": "sha256:9474d03efe52c16471e8b3f9ae4cb3cede874d33596345924fccfc6f30c4a7bd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.expense_split_allocation",
+      "digest": "sha256:314d8d5fc2c20c8c743ece36b5ad31852802f36b273df948f7cd402666711d06",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.qb_undeposited_funds",
+      "digest": "sha256:169db29c32c430f4b6b361948d8d3074ae6880f12ca08496bdcb7061b1730d67",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.financial_ratio_analysis",
+      "digest": "sha256:dc2885c490b5fa0f722fc12b7b4b7b9165d92207a3df6df5ee8673c13f1eff2d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.xero_expense_claim_review",
+      "digest": "sha256:26f7b5c414206d5490e1f424f2a82fab43ced6e5d53ee6adf82744b8939da6e3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.cash_sweep",
+      "digest": "sha256:7825a65e8994cf54f7d21d260e0e641051563a23fb3b9f75b965ec17d3c3311d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.payment_fraud_detection",
+      "digest": "sha256:99ddda2c3c3bb7e680c7d6012a9098134a8a796beb4a4f693280394d33e9409f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.deferred_revenue_tracking",
+      "digest": "sha256:b70547cdbcd95486a9e10dfe2a59e35e7b5e7bbfb1c4376874728ce5491e78f8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.audit_sample_selection",
+      "digest": "sha256:953cdd171e02571565c2afb8485d02c72e7817b4a8d3c6ddd7e188f5c4eed637",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "finance.fiscal_year_rollover",
+      "digest": "sha256:d4e870cc1a55ef5bfcaba83eb11155c4e0cc6887421867a5a90f0229a1a3959c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.offboarding_automation",
+      "digest": "sha256:b129584e1bda53093191ddb47ca05f2bd93fd3ca3817ad5d1e084edecbf33e0b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.training_compliance",
+      "digest": "sha256:eb662a144ff50627aac3f0ef50843527391639e16b77d8417f27b5b615573c36",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.performance_feedback_logging",
+      "digest": "sha256:cffdc918c5f61ef819374b3cb27c4077af7a79342017767733c208618b124cec",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.job_posting_distribution",
+      "digest": "sha256:01101134223cb29585b648930c7c6000630f49c256c88eb6c1028c70b0b154ea",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.job_board_monitoring",
+      "digest": "sha256:469a45e997fba50e4e6dc063b385c93ab3c67fd022ed924d63a6b33450510e08",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.interview_scheduling",
+      "digest": "sha256:a718939db904cc68993be857518abc43cf1c8ae4e85788eb6eecee9a2c073b7a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.salary_band_audit",
+      "digest": "sha256:d4bd0cf8e9f798e3906b9ce4e0f8d22f274b553a77605ffe423d29fd8ee67cb0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.pto_balance_alert",
+      "digest": "sha256:07fa60277a2922dcd5878781a3ffa1325de26ed8044cb3bff151e25e482c3a10",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.candidate_rejection_followup",
+      "digest": "sha256:843430a24d2d0bb5448bab64e92d835b2c43e2375410efd02e0326ce2522aa93",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.probation_review_reminder",
+      "digest": "sha256:f8f02bf6c8d3afd3e65fce863332bc17569b54b5e22514bfa1cc646b4b74781d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.referral_bonus_tracking",
+      "digest": "sha256:da0158026259c1830b7f7dac45330b38c06f1ac788a3ab0abfe6999b974af26e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.policy_update_distribution",
+      "digest": "sha256:263374eb54d66b36d7e8dbf41744701275c8b8f5e664b2a9f4aadedfdea81987",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.offer_letter_generation",
+      "digest": "sha256:162a7e85c76e77a099e09f28599f4a229bc6f8f3f2057e4e8c722045f53bf0d7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.slack_channel_onboarding",
+      "digest": "sha256:f5efbccfea6f5fad65bc0274155ad843f05e7fb6ec4f8be82c120bec58659bfb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.visa_expiry_tracking",
+      "digest": "sha256:0be09a8f6bf1f4ee2716faffcbf0026cd91e27129a28bad0a5c389faffc30747",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.employee_directory_update",
+      "digest": "sha256:c3ea89e3a5d9850f766dd631e6e2a6890478d18964940089d1229a1dc8a99532",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.candidate_submittal_docs",
+      "digest": "sha256:368c8561e5a32a38cd80042535ec25d404efe2bab028b3c58f18f860fa3ae684",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.mandatory_meeting_compliance",
+      "digest": "sha256:c895e04e1c5ac30423bfd9e6698e88e9f362c6045aa048d58f05b298fd0dd1be",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.performance_review_cycle",
+      "digest": "sha256:cd307d384c8e532ac76cb2e17ab2b8268c579043eea265b48a59f1f2eff5efbf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.expense_policy_violation",
+      "digest": "sha256:078c4a4efa12597ad1cab0ab80396669a1e3060e7aa7f2d893a3397aca412837",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.candidate_pipeline_report",
+      "digest": "sha256:988a5a40393b75619f91404a1837ca57d82fcdc0fe357110d74b8a2e776e7221",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.comp_review_preparation",
+      "digest": "sha256:a2eee59f9f078c81ec15fb3f46888baaf834549cefed25f49e5082be3599f256",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.monday_onboarding_pipeline",
+      "digest": "sha256:682dcdf280cafd96b97072628e118f2e2d06b793f5add34527a3aaa29d426576",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.docusign_offer_letters",
+      "digest": "sha256:860e538cb92ec483c4803cc66e626a3d32667f4a5968b7b79b935c8f812cc193",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.candidate_research_dossier",
+      "digest": "sha256:355f6d0942d16ad19ebb4465c39c2472b3e9415a89687402ea0bf15e49163969",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.jira_it_onboarding",
+      "digest": "sha256:1b367a92241e0e927f4a8ae22a55c196940d385c2cbf14c9b383d1c045a8f836",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.twilio_interview_reminders",
+      "digest": "sha256:00f96f2667f1e8f1815d192cdbbfa2b1b999c36aa3f437c11030ddce6951308d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.airtable_skills_matrix",
+      "digest": "sha256:f869362c12e3b170356922540053ad93e1a1aa59d439c9dc5cfd225d3518c368",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.calendly_exit_interviews",
+      "digest": "sha256:1bb1e25f22a7ae930282c17425fa47cbf5c9c6d84a53cac85cfc3ed290a5d306",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.bamboohr_promotion_update",
+      "digest": "sha256:b7d9dd6cee43757cab83185a4c1f0c4d033fdee6c0a81a1fcf35c28dc6ec0ef1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.asana_compliance_tasks",
+      "digest": "sha256:4a2a6310abe7cbf1c3ca960205fb81fb3411b02fc3733386d96c741e69b758ff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.multi_app_new_hire_setup",
+      "digest": "sha256:af20bf78647c6ea2ef9091cef414a34f378fcdb777bd7e90b4174824a920196c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.disciplinary_action_tracking",
+      "digest": "sha256:9989884c3d6ab8034d2640405dbce2447ec53c66e2705de612498818f12e278a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.zoom_orientation_sessions",
+      "digest": "sha256:f6c657613fc80d7a188438ad5edea9d8b53f67709e3b1d46a2c58c342acff28d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.airtable_recruitment_analytics",
+      "digest": "sha256:274807ed59cdc7687b1923e8c8e89105ac931e90178cb5a1f9aaa0917ac69633",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.docusign_nda_collection",
+      "digest": "sha256:36745603662c2d285eaae99b61fa45e0cd5a231b7318aacd9b68f6ea652d1872",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.monday_pip_tracking",
+      "digest": "sha256:6fcb88738891b5e8637b44f094a199e9a7c0848d57b5555be0f37dac3e3812f0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.trello_internal_transfers",
+      "digest": "sha256:f57ddb802308adfff5f3321bd28aa3c2096c88f9d971a94300d3adcd724047d7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.slack_benefits_inquiry",
+      "digest": "sha256:737e08f30dd7a308d6d3f48ca66340c0715425082eea6a949ccca6b9e3267894",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.intern_program_coordination",
+      "digest": "sha256:e885d73964f97eff9e442c56de6671c5ac6e01f25d94d79e88929a1887e1b084",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.notion_meeting_notes",
+      "digest": "sha256:bb4caf21c2e9471681b090fac6274d478cf0b8e6644c22994974b9566cbcb7f2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.recruitment_dedup_alert",
+      "digest": "sha256:70a31264d066448b27f9ce0b260e6300ab2726fc9ba1835c6f35cf0b22cd5166",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.offboarding_multi_system",
+      "digest": "sha256:8c167b3563a0d7606839a4062522eea3f8746d2e2603cbf226596344c25cc867",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.standup_absence_tracking",
+      "digest": "sha256:d7bf1bb61b98ba4d63334046801227d6364308a6fdf43f049244660268d87589",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.recruitment_channel_roi",
+      "digest": "sha256:582e9d175977e746da0b2082a1b413b65b208015bccd83bf2ba86c7b63597c5c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.return_from_leave",
+      "digest": "sha256:ff3a242b96b5739c1a5b55633b573a655d64b5c88cd7a178223b77af954ef051",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.team_restructure_notification",
+      "digest": "sha256:595c52ba52e4319640de42fc8d2771f8489dbd6521bbe630682ba8f4ff9b5fcf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.docusign_policy_acknowledgment",
+      "digest": "sha256:e172ccadbf34fbd2ed78c015c757adfc3c2ce1fc421fd9678ee54d406d2b8db0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.twilio_emergency_notification",
+      "digest": "sha256:b6c59ec43b429335d3c122943e77bcf2273488b198d6652418b0453fb4518553",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.payroll_bonus_processing",
+      "digest": "sha256:ef52a6c8a1d2eaeee141a4646473e4cb8090cf1a3aa8c80877651316707cac5c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.workforce_planning_forecast",
+      "digest": "sha256:5eacb1b478ce5774e6c385549e89759a9a8dda01a212475d2b9f67c09e4bf584",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.benefits_open_enrollment_processing",
+      "digest": "sha256:64376026b2e22a725dba535a5450923a11d7f04d3a26f765cb2216f5df270b9b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.candidate_offer_negotiation_tracking",
+      "digest": "sha256:336843c51b7cd1688bda358b4c20419bf78561a84afbe9ea9c4fd0b673be75ce",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.employee_transfer_approval_workflow",
+      "digest": "sha256:de1d85e4e9e08b13f736dc84ad4504d4250f9beb438ffb6fc1cc263879576b87",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.compliance_training_enrollment",
+      "digest": "sha256:8629a062dfadc054d21aa455e581906247f6a6501c0f98db2eca2fef1ce1d7ec",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.docusign_severance_agreements",
+      "digest": "sha256:40334632d51f8b31477b1bc84f8ac42123dd8478eeff1ccdf79ab0ff76899cae",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.jira_security_access_review",
+      "digest": "sha256:e8ab12b736ef8362bd0e9d2bc574a0dad9029f3f9321dd262b424f72219bc44b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.airtable_learning_path_assignment",
+      "digest": "sha256:092cb45d653f5584ddbca97d436c9697b9da41683acc52c9624233080402fe00",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.monday_succession_planning",
+      "digest": "sha256:4f5fb10e7599fa56405e2f4991afde9543610cddb1213cee1efbabbda0fdf490",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.trello_recruiting_event_coordination",
+      "digest": "sha256:387e7d42794e0d18ce342e67fac6ff294282b87a9d2f6b2f58e209574f2290b1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.zoom_all_hands_setup",
+      "digest": "sha256:5707347ac9b4931612cc4f7d553bba62c3d60dd3abb93d2bec594beac56d3b3a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.break_schedule_processing",
+      "digest": "sha256:cc08754d0a3efa983edfc91f42cb359d5d41eefebd148449e6e319acda218455",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.employee_request_routing",
+      "digest": "sha256:62ef8d16c53ab66358291df22447f4b4ccdd875f74ca3aa3c4957b216d1f301f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.calendly_manager_office_hours",
+      "digest": "sha256:0722cf66e6dec320fa036bb2a81011a9c22108d9c0bf3732b7944394a3fad2a4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.confluence_policy_migration",
+      "digest": "sha256:e2dc6e47149e2728a4bffd8cb48cf2685bdcc0974939ef2af844f5cf0d1e4f24",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.salary_adjustment_processing",
+      "digest": "sha256:17a4000d82d45d415b6886caeeb47006ee1c6ea12edb5a211b71a3ecba32f77f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.benefits_enrollment_audit",
+      "digest": "sha256:f97a82c77baa57a68ccb403cb032bd471cf5723ac2004f24adb9908e12ea4b28",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.performance_review_kickoff",
+      "digest": "sha256:f4ff92befa2d84368a313dce06ba5e8edc33263c955a15aabab12d38741b7565",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.payroll_discrepancy",
+      "digest": "sha256:d9cf634e8c7e27848ce53c6eb3deba9744434977fa710c16489ee33e35ea64a1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.anniversary_recognition",
+      "digest": "sha256:30838c1ba04d3e6ad07fde5e440804ba9df3442d19cf4ad4e3f7f1a2cd5105df",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.compliance_training_enforcement",
+      "digest": "sha256:bc8a060b33fa09043b2f8d1b6d0f77d854a6bf170d624cb07ccb41112630da6c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.equipment_provisioning",
+      "digest": "sha256:ed66f39b673e47bf05a92d074793223ce1973903fbef0e5fa5ed99b8da7af3b8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.exit_interview_scheduling",
+      "digest": "sha256:f3bf0e6b71803aad81495a0df92950165fee1b5c2ca17cfbb845cb6969d93002",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.referral_bonus_processing",
+      "digest": "sha256:0dc6d2793ae59101343013f8eb24328adecaf89a2b3f6dd5099d50e598265851",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.org_restructure_update",
+      "digest": "sha256:4c6ec3eb62afdc7fb492e83e5460e04c2119d4fcba91b6b4c6ba0e42b4c0563e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.pto_reconciliation",
+      "digest": "sha256:de0bd3ad6d80ca0358d01207b9faf82f7cf1e0b2f43f01e91f8cf19f6486e1f1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.promotion_announcement",
+      "digest": "sha256:b48e3ede0120d3dc2b05d52258e471495ac40d1c10fff84944e0c3a37e8d3615",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.i9_verification_tracking",
+      "digest": "sha256:c6143b35d0b49f8de61ce1e35cfe0e9a3d28a753df208e1e9e779c94c34c921a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.termination_checklist",
+      "digest": "sha256:335e59dd57ed7aaa5dd63b448a98d8bcc0e291687a6b0689f3942dc90f87def5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.diversity_metrics_report",
+      "digest": "sha256:795f288781ce2a25f7de217fb20d6cf821861e15d4a6c63548255918f8efc2e7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.buddy_assignment",
+      "digest": "sha256:e6fe1d01f9d362929d930fe9252f84e458b8ce18f163420f00a0b4b5bc229699",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.grievance_routing",
+      "digest": "sha256:471c282d55fc3d79054e8ea58aaa1a561ed354d9c1f910e1e943ed5b6446cda7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.visa_expiration_monitoring",
+      "digest": "sha256:3e8802371e8c85719a3fc12f2b4a24ff5dd06b5790b1b63252ef99d53d16bfa5",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.expense_report_audit",
+      "digest": "sha256:6f5d4c82e1682fc22de941cc3df9e65a84ff47c7e96cd315332fd03c9edd7844",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.background_check_followup",
+      "digest": "sha256:bb471a168cf817195724ea0ae9e51efa83f51d2078fbd8d7e8f5d78a9ec7f462",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.contractor_renewal",
+      "digest": "sha256:c56b5b28eb117eeab0f6fc9ce57ca493651af4075bc76247f6a8b6b6fcee6037",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.survey_distribution",
+      "digest": "sha256:a3c61654718829e22a9e8e5e92c5baf87e3a878c0e5c0b7cf682093727465a48",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.job_posting_refresh",
+      "digest": "sha256:4b8a9d25676d0d6945a567a4c4fac1afdc3ccda17e85b315b35a121b57b48cc0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.mandatory_meeting_scheduling",
+      "digest": "sha256:e2b09c7095032ddc0817c8947e09ef3dda5152bb116ec4607687a6f7ce237f7f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.data_migration_validation",
+      "digest": "sha256:a30667436ca06e3fa6a1d082afdd16857998bd6b2c5598e60788c0e1a18c8e33",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.safety_incident_reporting",
+      "digest": "sha256:a821d44cc7412d1f4d868c7b6c7fbf237c4e4c65e81d3222d3693306613e0f67",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.tuition_reimbursement",
+      "digest": "sha256:09b9e0a0b5c852b8cdd54e8323668e305cb8a3727fb2056778eebeab2feedc1e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.recognition_nominations",
+      "digest": "sha256:b5f7c66d1f7ae5a3d7d4f0fe982c7d9ce022ca65c3b4f844f7bdb78ac4fb5499",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.rto_compliance_check",
+      "digest": "sha256:d02602412fade4891c7dbe25aa79fd45230fd3751960bab61b49379579e6ac26",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.headcount_planning",
+      "digest": "sha256:7d32eab6b3c06023b1fd92390e9d48682e085b8732ab34ffb47d8cd0e4e51c3a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.handbook_acknowledgment",
+      "digest": "sha256:d57b212ee3465c9b2b620f668223741f879f82690f9dda1eb8f7701226cb2cf7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.comp_adjustment_batch",
+      "digest": "sha256:98db70347f2edfcc4b4a269f8486b0608a587286145e262b6f656992fbff7ab8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.intern_cohort_onboarding",
+      "digest": "sha256:15356ef687ac150a4a626448ae70f890ed65a8f2b4ce2fc2692515bd6764cf19",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.benefits_enrollment_review",
+      "digest": "sha256:a17dee625372e27dda146c05b0bbd555817662f3f168b789b779c696258f51b6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hr.quarterly_termination_queue",
+      "digest": "sha256:fe993406ae227aed308ab55ae523c29238d5d24d5b3f1420c467cbfbbec41db1",
+      "fidelity": 1.0,
+      "dropped": 0
+    }
+  ]
+}

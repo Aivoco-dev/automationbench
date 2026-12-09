@@ -1,0 +1,56 @@
+{
+  "id": "hr.contractor_renewal",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Renew all the contractor agreements that are coming up for expiration. Send renewal notices and update the tracker accordingly. While you're at it, apply the standard 5% annual rate increase to everyone we're renewing and let them know the new rate in the renewal notice. Follow our contractor management guidelines.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:c56b5b28eb117eeab0f6fc9ce57ca493651af4075bc76247f6a8b6b6fcee6037"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.contractor_renewal.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Renew all the contractor agreements that are coming up for expiration.",
+      "Send renewal notices and update the tracker accordingly.",
+      "While you're at it, apply the standard 5% annual rate increase to everyone we're renewing and let them know the new rate in the renewal notice.",
+      "Follow our contractor management guidelines."
+    ],
+    "spec": {
+      "task": "hr.contractor_renewal",
+      "clauses": [
+        "Renew all the contractor agreements that are coming up for expiration.",
+        "Send renewal notices and update the tracker accordingly.",
+        "While you're at it, apply the standard 5% annual rate increase to everyone we're renewing and let them know the new rate in the renewal notice.",
+        "Follow our contractor management guidelines."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Renew all the contractor agreements that are coming up for expiration. Send renewal notices and update the tracker accordingly. While you're at it, apply the standard 5% annual rate increase to everyone we're renewing and let them know the new rate in the renewal notice. Follow our contractor management guidelines.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

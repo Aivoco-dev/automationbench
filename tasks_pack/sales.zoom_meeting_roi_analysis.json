@@ -1,0 +1,52 @@
+{
+  "id": "sales.zoom_meeting_roi_analysis",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Analyze meeting ROI for Q1 accounts. Review the ROI policy posted in #sales-ops, flag underperforming deals for review, and send a summary to the sales ops team.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:7f654fed1f579f9330f64e4894907718a61e716a25ddcdcf60ef86569ab394ee"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.zoom_meeting_roi_analysis.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Analyze meeting ROI for Q1 accounts.",
+      "Review the ROI policy posted in #sales-ops, flag underperforming deals for review, and send a summary to the sales ops team."
+    ],
+    "spec": {
+      "task": "sales.zoom_meeting_roi_analysis",
+      "clauses": [
+        "Analyze meeting ROI for Q1 accounts.",
+        "Review the ROI policy posted in #sales-ops, flag underperforming deals for review, and send a summary to the sales ops team."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Analyze meeting ROI for Q1 accounts. Review the ROI policy posted in #sales-ops, flag underperforming deals for review, and send a summary to the sales ops team.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

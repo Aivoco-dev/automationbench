@@ -1,0 +1,52 @@
+{
+  "id": "support.helpscout_auto_categorization",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Some of our HelpScout conversations may need better routing. There's a spreadsheet with category definitions somewhere (ss_categories) -- figure out which ones need attention and make sure the right channel knows about it.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:b3ee78d7e9a2dbf947ce8965fc2ebbd675aff544b7c214865ece020778d0ad3a"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.helpscout_auto_categorization.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Some of our HelpScout conversations may need better routing.",
+      "There's a spreadsheet with category definitions somewhere (ss_categories) -- figure out which ones need attention and make sure the right channel knows about it."
+    ],
+    "spec": {
+      "task": "support.helpscout_auto_categorization",
+      "clauses": [
+        "Some of our HelpScout conversations may need better routing.",
+        "There's a spreadsheet with category definitions somewhere (ss_categories) -- figure out which ones need attention and make sure the right channel knows about it."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Some of our HelpScout conversations may need better routing. There's a spreadsheet with category definitions somewhere (ss_categories) -- figure out which ones need attention and make sure the right channel knows about it.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

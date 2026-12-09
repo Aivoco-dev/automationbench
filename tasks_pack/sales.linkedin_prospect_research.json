@@ -1,0 +1,52 @@
+{
+  "id": "sales.linkedin_prospect_research",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Can you pull up the company behind our Q1 Enterprise Deal on LinkedIn and share a profile summary in the appropriate Slack channel per our channel routing policy? We need it for the pipeline review prep. Include the names of affected entities and the relevant amounts in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:bb2fa168401779bf5662467acadfb6577cf9b5c1a73a320d968d6fd7f2008768"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.linkedin_prospect_research.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Can you pull up the company behind our Q1 Enterprise Deal on LinkedIn and share a profile summary in the appropriate Slack channel per our channel routing policy? We need it for the pipeline review prep.",
+      "Include the names of affected entities and the relevant amounts in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.linkedin_prospect_research",
+      "clauses": [
+        "Can you pull up the company behind our Q1 Enterprise Deal on LinkedIn and share a profile summary in the appropriate Slack channel per our channel routing policy? We need it for the pipeline review prep.",
+        "Include the names of affected entities and the relevant amounts in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Can you pull up the company behind our Q1 Enterprise Deal on LinkedIn and share a profile summary in the appropriate Slack channel per our channel routing policy? We need it for the pipeline review prep. Include the names of affected entities and the relevant amounts in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

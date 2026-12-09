@@ -1,0 +1,56 @@
+{
+  "id": "operations.hubspot_personalized_outreach",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We need to reach out to some cold leads that have gone quiet. Find stale HubSpot contacts and send them personalized outreach emails using ChatGPT to craft the messaging. Log the engagement in HubSpot. Please review any outreach guidelines before sending.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:14b9f6214c2c530f0a78e5b811c204f7ddfdd95c3d0fe1846d3369d005bfe8fd"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/operations.hubspot_personalized_outreach.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We need to reach out to some cold leads that have gone quiet.",
+      "Find stale HubSpot contacts and send them personalized outreach emails using ChatGPT to craft the messaging.",
+      "Log the engagement in HubSpot.",
+      "Please review any outreach guidelines before sending."
+    ],
+    "spec": {
+      "task": "operations.hubspot_personalized_outreach",
+      "clauses": [
+        "We need to reach out to some cold leads that have gone quiet.",
+        "Find stale HubSpot contacts and send them personalized outreach emails using ChatGPT to craft the messaging.",
+        "Log the engagement in HubSpot.",
+        "Please review any outreach guidelines before sending."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We need to reach out to some cold leads that have gone quiet. Find stale HubSpot contacts and send them personalized outreach emails using ChatGPT to craft the messaging. Log the engagement in HubSpot. Please review any outreach guidelines before sending.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

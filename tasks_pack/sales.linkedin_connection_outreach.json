@@ -1,0 +1,56 @@
+{
+  "id": "sales.linkedin_connection_outreach",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Check the inbox for recent product inquiries. For any sender who is an uncontacted lead in Salesforce, reach out to them on LinkedIn with a personalized connection request that references their inquiry, industry, and network size. Follow our standard outreach policies. Update the leads in Salesforce to reflect the outreach.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:696d0f988c4be9872835ac04c5dc9c47b273778a8f5b8e3eb1290f5f245b6db7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.linkedin_connection_outreach.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Check the inbox for recent product inquiries.",
+      "For any sender who is an uncontacted lead in Salesforce, reach out to them on LinkedIn with a personalized connection request that references their inquiry, industry, and network size.",
+      "Follow our standard outreach policies.",
+      "Update the leads in Salesforce to reflect the outreach."
+    ],
+    "spec": {
+      "task": "sales.linkedin_connection_outreach",
+      "clauses": [
+        "Check the inbox for recent product inquiries.",
+        "For any sender who is an uncontacted lead in Salesforce, reach out to them on LinkedIn with a personalized connection request that references their inquiry, industry, and network size.",
+        "Follow our standard outreach policies.",
+        "Update the leads in Salesforce to reflect the outreach."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Check the inbox for recent product inquiries. For any sender who is an uncontacted lead in Salesforce, reach out to them on LinkedIn with a personalized connection request that references their inquiry, industry, and network size. Follow our standard outreach policies. Update the leads in Salesforce to reflect the outreach.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

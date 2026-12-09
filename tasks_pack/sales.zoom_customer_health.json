@@ -1,0 +1,56 @@
+{
+  "id": "sales.zoom_customer_health",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Time for the quarterly customer health check. Pull up the scoring policy and run the numbers on our accounts using the Zoom engagement data. Classify each one, update Salesforce, flag anything concerning to #cs-alerts, and create tasks where needed. Today is 2026-02-20.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:2d83f9ee7f8df906e4bf6ae0a4b219184c008706df3e98d4e5759605b2ff1610"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.zoom_customer_health.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Time for the quarterly customer health check.",
+      "Pull up the scoring policy and run the numbers on our accounts using the Zoom engagement data.",
+      "Classify each one, update Salesforce, flag anything concerning to #cs-alerts, and create tasks where needed.",
+      "Today is 2026-02-20."
+    ],
+    "spec": {
+      "task": "sales.zoom_customer_health",
+      "clauses": [
+        "Time for the quarterly customer health check.",
+        "Pull up the scoring policy and run the numbers on our accounts using the Zoom engagement data.",
+        "Classify each one, update Salesforce, flag anything concerning to #cs-alerts, and create tasks where needed.",
+        "Today is 2026-02-20."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Time for the quarterly customer health check. Pull up the scoring policy and run the numbers on our accounts using the Zoom engagement data. Classify each one, update Salesforce, flag anything concerning to #cs-alerts, and create tasks where needed. Today is 2026-02-20.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

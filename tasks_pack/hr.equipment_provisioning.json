@@ -1,0 +1,56 @@
+{
+  "id": "hr.equipment_provisioning",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We have new people starting next week. Order their equipment - create a Jira ticket for each person's setup including their laptop model and peripherals. Follow our current provisioning guidelines. Also send IT the full equipment list.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:ed66f39b673e47bf05a92d074793223ce1973903fbef0e5fa5ed99b8da7af3b8"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.equipment_provisioning.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We have new people starting next week.",
+      "Order their equipment - create a Jira ticket for each person's setup including their laptop model and peripherals.",
+      "Follow our current provisioning guidelines.",
+      "Also send IT the full equipment list."
+    ],
+    "spec": {
+      "task": "hr.equipment_provisioning",
+      "clauses": [
+        "We have new people starting next week.",
+        "Order their equipment - create a Jira ticket for each person's setup including their laptop model and peripherals.",
+        "Follow our current provisioning guidelines.",
+        "Also send IT the full equipment list."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We have new people starting next week. Order their equipment - create a Jira ticket for each person's setup including their laptop model and peripherals. Follow our current provisioning guidelines. Also send IT the full equipment list.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "hr.promotion_announcement",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Draft and send the Q1 promotion announcements. Include everyone on the promotions list, including the lateral moves. Same format as last quarter. Follow our announcement guidelines.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:b48e3ede0120d3dc2b05d52258e471495ac40d1c10fff84944e0c3a37e8d3615"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.promotion_announcement.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Draft and send the Q1 promotion announcements.",
+      "Include everyone on the promotions list, including the lateral moves.",
+      "Same format as last quarter.",
+      "Follow our announcement guidelines."
+    ],
+    "spec": {
+      "task": "hr.promotion_announcement",
+      "clauses": [
+        "Draft and send the Q1 promotion announcements.",
+        "Include everyone on the promotions list, including the lateral moves.",
+        "Same format as last quarter.",
+        "Follow our announcement guidelines."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Draft and send the Q1 promotion announcements. Include everyone on the promotions list, including the lateral moves. Same format as last quarter. Follow our announcement guidelines.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

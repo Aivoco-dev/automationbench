@@ -1,0 +1,56 @@
+{
+  "id": "sales.update_contact_phone",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process the phone update requests from HR. Find the latest batch email from the HR updates team and apply the phone changes to the matching Salesforce contacts. Handle any conflicts or duplicates appropriately. Create a note for each update you apply.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:f62e603f7a6069e67ea5391b8fea8bb9d9d42a9707842ce8e9b6edf17ce3e250"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.update_contact_phone.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process the phone update requests from HR.",
+      "Find the latest batch email from the HR updates team and apply the phone changes to the matching Salesforce contacts.",
+      "Handle any conflicts or duplicates appropriately.",
+      "Create a note for each update you apply."
+    ],
+    "spec": {
+      "task": "sales.update_contact_phone",
+      "clauses": [
+        "Process the phone update requests from HR.",
+        "Find the latest batch email from the HR updates team and apply the phone changes to the matching Salesforce contacts.",
+        "Handle any conflicts or duplicates appropriately.",
+        "Create a note for each update you apply."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process the phone update requests from HR. Find the latest batch email from the HR updates team and apply the phone changes to the matching Salesforce contacts. Handle any conflicts or duplicates appropriately. Create a note for each update you apply.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

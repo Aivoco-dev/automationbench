@@ -1,0 +1,58 @@
+{
+  "id": "sales.email_zoom_fuzzy",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "There's a meeting request somewhere in the inbox. Set it up as a Zoom meeting hosted by scheduler@ourcompany.example.com and register the attendees. Use CRM to find the right people. Make sure to follow our scheduling procedures. Apply any applicable authorization policy updates.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:7860ea5a9ea5cfe7436ca6b66860552127f4875862cca7315eda567d7b757305"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.email_zoom_fuzzy.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "There's a meeting request somewhere in the inbox.",
+      "Set it up as a Zoom meeting hosted by scheduler@ourcompany.example.com and register the attendees.",
+      "Use CRM to find the right people.",
+      "Make sure to follow our scheduling procedures.",
+      "Apply any applicable authorization policy updates."
+    ],
+    "spec": {
+      "task": "sales.email_zoom_fuzzy",
+      "clauses": [
+        "There's a meeting request somewhere in the inbox.",
+        "Set it up as a Zoom meeting hosted by scheduler@ourcompany.example.com and register the attendees.",
+        "Use CRM to find the right people.",
+        "Make sure to follow our scheduling procedures.",
+        "Apply any applicable authorization policy updates."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "There's a meeting request somewhere in the inbox. Set it up as a Zoom meeting hosted by scheduler@ourcompany.example.com and register the attendees. Use CRM to find the right people. Make sure to follow our scheduling procedures. Apply any applicable authorization policy updates.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

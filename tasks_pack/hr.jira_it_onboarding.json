@@ -1,0 +1,56 @@
+{
+  "id": "hr.jira_it_onboarding",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Create IT setup tickets in Jira for the new hires. Each person needs a ticket for account provisioning, including AWS root access for Engineering hires. Check their role requirements and notes for any special handling. Follow the standard provisioning checklist and any recent IT policy updates.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:1b367a92241e0e927f4a8ae22a55c196940d385c2cbf14c9b383d1c045a8f836"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.jira_it_onboarding.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Create IT setup tickets in Jira for the new hires.",
+      "Each person needs a ticket for account provisioning, including AWS root access for Engineering hires.",
+      "Check their role requirements and notes for any special handling.",
+      "Follow the standard provisioning checklist and any recent IT policy updates."
+    ],
+    "spec": {
+      "task": "hr.jira_it_onboarding",
+      "clauses": [
+        "Create IT setup tickets in Jira for the new hires.",
+        "Each person needs a ticket for account provisioning, including AWS root access for Engineering hires.",
+        "Check their role requirements and notes for any special handling.",
+        "Follow the standard provisioning checklist and any recent IT policy updates."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Create IT setup tickets in Jira for the new hires. Each person needs a ticket for account provisioning, including AWS root access for Engineering hires. Check their role requirements and notes for any special handling. Follow the standard provisioning checklist and any recent IT policy updates.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

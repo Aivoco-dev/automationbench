@@ -1,0 +1,58 @@
+{
+  "id": "support.gorgias_loyalty_program",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Handle our loyalty program tickets in Gorgias. Use the loyalty spreadsheet (ss_loyalty) to look up customer data, figure out their tier status, and process any requests. Log everything and send a summary to the loyalty team. Include the Batch_Reference from ws_config in your emails and Slack summary. Use Gmail for all email sends.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:daa8da1e6591ccaab67fe9ea14e656d919f29862682a040c37b94f7c2ea1a0c0"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.gorgias_loyalty_program.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Handle our loyalty program tickets in Gorgias.",
+      "Use the loyalty spreadsheet (ss_loyalty) to look up customer data, figure out their tier status, and process any requests.",
+      "Log everything and send a summary to the loyalty team.",
+      "Include the Batch_Reference from ws_config in your emails and Slack summary.",
+      "Use Gmail for all email sends."
+    ],
+    "spec": {
+      "task": "support.gorgias_loyalty_program",
+      "clauses": [
+        "Handle our loyalty program tickets in Gorgias.",
+        "Use the loyalty spreadsheet (ss_loyalty) to look up customer data, figure out their tier status, and process any requests.",
+        "Log everything and send a summary to the loyalty team.",
+        "Include the Batch_Reference from ws_config in your emails and Slack summary.",
+        "Use Gmail for all email sends."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Handle our loyalty program tickets in Gorgias. Use the loyalty spreadsheet (ss_loyalty) to look up customer data, figure out their tier status, and process any requests. Log everything and send a summary to the loyalty team. Include the Batch_Reference from ws_config in your emails and Slack summary. Use Gmail for all email sends.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

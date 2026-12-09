@@ -1,0 +1,54 @@
+{
+  "id": "marketing.community_engagement",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Review our community forum activity (spreadsheet ID: ss_forum, worksheet ID: ws_questions) and flag questions for the support team. Make sure you're following the latest prioritization guidelines before triaging. Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:228bf416073992d2ea7eaf1c7224d459190a518a9ba888112f0e77e71598df42"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.community_engagement.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Review our community forum activity (spreadsheet ID: ss_forum, worksheet ID: ws_questions) and flag questions for the support team.",
+      "Make sure you're following the latest prioritization guidelines before triaging.",
+      "Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "marketing.community_engagement",
+      "clauses": [
+        "Review our community forum activity (spreadsheet ID: ss_forum, worksheet ID: ws_questions) and flag questions for the support team.",
+        "Make sure you're following the latest prioritization guidelines before triaging.",
+        "Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Review our community forum activity (spreadsheet ID: ss_forum, worksheet ID: ws_questions) and flag questions for the support team. Make sure you're following the latest prioritization guidelines before triaging. Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

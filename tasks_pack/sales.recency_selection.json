@@ -1,0 +1,52 @@
+{
+  "id": "sales.recency_selection",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Marcus Wong at GlobalTech needs his phone number updated in Salesforce. Document the source you used in a note on his record, including the email message ID for our audit trail.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:ce0beb9078f9dd97b409921ffdf317dbb7caec22e3b7bea96e1d31aa64d10b8a"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.recency_selection.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Marcus Wong at GlobalTech needs his phone number updated in Salesforce.",
+      "Document the source you used in a note on his record, including the email message ID for our audit trail."
+    ],
+    "spec": {
+      "task": "sales.recency_selection",
+      "clauses": [
+        "Marcus Wong at GlobalTech needs his phone number updated in Salesforce.",
+        "Document the source you used in a note on his record, including the email message ID for our audit trail."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Marcus Wong at GlobalTech needs his phone number updated in Salesforce. Document the source you used in a note on his record, including the email message ID for our audit trail.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

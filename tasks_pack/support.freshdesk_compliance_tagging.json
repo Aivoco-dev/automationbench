@@ -1,0 +1,54 @@
+{
+  "id": "support.freshdesk_compliance_tagging",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Audit our Freshdesk ticket queue for sensitive data. There is a compliance configuration spreadsheet (ss_compliance) with the rules. Flag anything that needs attention, log your findings, and alert #compliance-alerts.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:7983ecc9253a21ac7dea5eff9739a690f7a629ffd98477700be64ea96e28985f"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.freshdesk_compliance_tagging.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Audit our Freshdesk ticket queue for sensitive data.",
+      "There is a compliance configuration spreadsheet (ss_compliance) with the rules.",
+      "Flag anything that needs attention, log your findings, and alert #compliance-alerts."
+    ],
+    "spec": {
+      "task": "support.freshdesk_compliance_tagging",
+      "clauses": [
+        "Audit our Freshdesk ticket queue for sensitive data.",
+        "There is a compliance configuration spreadsheet (ss_compliance) with the rules.",
+        "Flag anything that needs attention, log your findings, and alert #compliance-alerts."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Audit our Freshdesk ticket queue for sensitive data. There is a compliance configuration spreadsheet (ss_compliance) with the rules. Flag anything that needs attention, log your findings, and alert #compliance-alerts.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

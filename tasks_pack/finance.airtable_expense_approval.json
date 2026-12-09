@@ -1,0 +1,56 @@
+{
+  "id": "finance.airtable_expense_approval",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process the pending expense approvals in our Airtable expense tracker. Review each request against our expense guidelines and update the status. Approved expenses get 'Approved' status; rejected ones get 'Rejected' with a reason. Email each submitter about their request outcome.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:90b5b5c427e20c3c53ba47ac9f00165701a7d44cc2b486a79ff60e808804858c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.airtable_expense_approval.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process the pending expense approvals in our Airtable expense tracker.",
+      "Review each request against our expense guidelines and update the status.",
+      "Approved expenses get 'Approved' status; rejected ones get 'Rejected' with a reason.",
+      "Email each submitter about their request outcome."
+    ],
+    "spec": {
+      "task": "finance.airtable_expense_approval",
+      "clauses": [
+        "Process the pending expense approvals in our Airtable expense tracker.",
+        "Review each request against our expense guidelines and update the status.",
+        "Approved expenses get 'Approved' status; rejected ones get 'Rejected' with a reason.",
+        "Email each submitter about their request outcome."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process the pending expense approvals in our Airtable expense tracker. Review each request against our expense guidelines and update the status. Approved expenses get 'Approved' status; rejected ones get 'Rejected' with a reason. Email each submitter about their request outcome.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

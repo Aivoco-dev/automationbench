@@ -1,0 +1,62 @@
+{
+  "id": "support.helpcrunch_usage_alerts",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Check product usage across HelpCrunch customers. There is a usage spreadsheet with the configured thresholds and alert rules covering classification and actions for each customer type. Follow the rules. Today is 2026-02-07. Use Gmail for all email sends. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the relevant amounts from the source data in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:bf9f898dbf02c7acfe9462dff529b973fc963e5b6b7234fae4d1bd54013c2e5a"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.helpcrunch_usage_alerts.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Check product usage across HelpCrunch customers.",
+      "There is a usage spreadsheet with the configured thresholds and alert rules covering classification and actions for each customer type.",
+      "Follow the rules.",
+      "Today is 2026-02-07.",
+      "Use Gmail for all email sends.",
+      "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+      "Include the relevant amounts from the source data in your message(s)."
+    ],
+    "spec": {
+      "task": "support.helpcrunch_usage_alerts",
+      "clauses": [
+        "Check product usage across HelpCrunch customers.",
+        "There is a usage spreadsheet with the configured thresholds and alert rules covering classification and actions for each customer type.",
+        "Follow the rules.",
+        "Today is 2026-02-07.",
+        "Use Gmail for all email sends.",
+        "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+        "Include the relevant amounts from the source data in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Check product usage across HelpCrunch customers. There is a usage spreadsheet with the configured thresholds and alert rules covering classification and actions for each customer type. Follow the rules. Today is 2026-02-07. Use Gmail for all email sends. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the relevant amounts from the source data in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

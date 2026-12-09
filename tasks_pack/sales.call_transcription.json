@@ -1,0 +1,54 @@
+{
+  "id": "sales.call_transcription",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Review the sales call recording for 'Discovery Call - Acme Corp' and extract action items. Distribute follow-ups to the right people, update the opportunity, and post a summary to the deal channel. Include the relevant amounts from the source data in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:53530d6efb5149b41981625ea7654fcd917165d140a61bc5120747c6f00522ad"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.call_transcription.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Review the sales call recording for 'Discovery Call - Acme Corp' and extract action items.",
+      "Distribute follow-ups to the right people, update the opportunity, and post a summary to the deal channel.",
+      "Include the relevant amounts from the source data in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.call_transcription",
+      "clauses": [
+        "Review the sales call recording for 'Discovery Call - Acme Corp' and extract action items.",
+        "Distribute follow-ups to the right people, update the opportunity, and post a summary to the deal channel.",
+        "Include the relevant amounts from the source data in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Review the sales call recording for 'Discovery Call - Acme Corp' and extract action items. Distribute follow-ups to the right people, update the opportunity, and post a summary to the deal channel. Include the relevant amounts from the source data in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

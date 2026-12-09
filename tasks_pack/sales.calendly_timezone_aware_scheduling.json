@@ -1,0 +1,58 @@
+{
+  "id": "sales.calendly_timezone_aware_scheduling",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Set up a call with the GlobalTech team member we have been talking to about the EMEA expansion. Check the email thread for context on who that is. Make sure it is during their business hours and use the International Sales Call event type. Send them a confirmation. Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8a12b68c856142d1dbfcdd55858212a5c2ce27d84cc18bb2667a7c16d4f4ccd6"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.calendly_timezone_aware_scheduling.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Set up a call with the GlobalTech team member we have been talking to about the EMEA expansion.",
+      "Check the email thread for context on who that is.",
+      "Make sure it is during their business hours and use the International Sales Call event type.",
+      "Send them a confirmation.",
+      "Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.calendly_timezone_aware_scheduling",
+      "clauses": [
+        "Set up a call with the GlobalTech team member we have been talking to about the EMEA expansion.",
+        "Check the email thread for context on who that is.",
+        "Make sure it is during their business hours and use the International Sales Call event type.",
+        "Send them a confirmation.",
+        "Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Set up a call with the GlobalTech team member we have been talking to about the EMEA expansion. Check the email thread for context on who that is. Make sure it is during their business hours and use the International Sales Call event type. Send them a confirmation. Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

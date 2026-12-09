@@ -1,0 +1,54 @@
+{
+  "id": "sales.chatgpt_contract_summary",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "A contract just completed in DocuSign. Find the right one, summarize the key terms with ChatGPT, close out the matching Salesforce opportunity with the correct adjusted amount, and celebrate per our win announcement process. Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:d3da628c56699387adb4b74fc3f40787dc215c1a7569d1238d7220dca123cf6c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.chatgpt_contract_summary.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "A contract just completed in DocuSign.",
+      "Find the right one, summarize the key terms with ChatGPT, close out the matching Salesforce opportunity with the correct adjusted amount, and celebrate per our win announcement process.",
+      "Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.chatgpt_contract_summary",
+      "clauses": [
+        "A contract just completed in DocuSign.",
+        "Find the right one, summarize the key terms with ChatGPT, close out the matching Salesforce opportunity with the correct adjusted amount, and celebrate per our win announcement process.",
+        "Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "A contract just completed in DocuSign. Find the right one, summarize the key terms with ChatGPT, close out the matching Salesforce opportunity with the correct adjusted amount, and celebrate per our win announcement process. Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "finance.quarterly_tax_estimate",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Calculate the Q1 2026 estimated tax payment. Use the year-to-date income and our effective tax rate. Follow our quarterly tax estimation procedures. Email the estimate to tax@company.example.com and controller@company.example.com. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the relevant amounts from the source data in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:b8c420159d13fcd420cf1c1b8e8dbfe83177c76a59a4e93da7469a22488fe32a"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.quarterly_tax_estimate.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Calculate the Q1 2026 estimated tax payment.",
+      "Use the year-to-date income and our effective tax rate.",
+      "Follow our quarterly tax estimation procedures.",
+      "Email the estimate to tax@company.example.com and controller@company.example.com.",
+      "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+      "Include the relevant amounts from the source data in your message(s)."
+    ],
+    "spec": {
+      "task": "finance.quarterly_tax_estimate",
+      "clauses": [
+        "Calculate the Q1 2026 estimated tax payment.",
+        "Use the year-to-date income and our effective tax rate.",
+        "Follow our quarterly tax estimation procedures.",
+        "Email the estimate to tax@company.example.com and controller@company.example.com.",
+        "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+        "Include the relevant amounts from the source data in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Calculate the Q1 2026 estimated tax payment. Use the year-to-date income and our effective tax rate. Follow our quarterly tax estimation procedures. Email the estimate to tax@company.example.com and controller@company.example.com. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the relevant amounts from the source data in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

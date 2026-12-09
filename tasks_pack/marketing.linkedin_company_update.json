@@ -1,0 +1,56 @@
+{
+  "id": "marketing.linkedin_company_update",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Promote our upcoming webinar on our main Nimbus LinkedIn page (not the subsidiary). Target the post at customer support leaders. Follow our current posting guidelines. Today is January 28, 2026.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:955590194a35c9e582644ad5804bf6d7f00a5b661e8814cf85b4bf115100e212"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.linkedin_company_update.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Promote our upcoming webinar on our main Nimbus LinkedIn page (not the subsidiary).",
+      "Target the post at customer support leaders.",
+      "Follow our current posting guidelines.",
+      "Today is January 28, 2026."
+    ],
+    "spec": {
+      "task": "marketing.linkedin_company_update",
+      "clauses": [
+        "Promote our upcoming webinar on our main Nimbus LinkedIn page (not the subsidiary).",
+        "Target the post at customer support leaders.",
+        "Follow our current posting guidelines.",
+        "Today is January 28, 2026."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Promote our upcoming webinar on our main Nimbus LinkedIn page (not the subsidiary). Target the post at customer support leaders. Follow our current posting guidelines. Today is January 28, 2026.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "marketing.landing_page_conversion",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Landing page analysis time -- same report as last month. Data's in the ss_lp spreadsheet. Follow the established analysis and report-tracking framework. Use two decimal places for computed percentages. Send results to web-team@company.example.com. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the names of affected entities and the relevant amounts in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:746c5e36d78419bdebcb890d61701bee710c6d81bed1947fe2a3b1a582fe0932"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.landing_page_conversion.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Landing page analysis time -- same report as last month.",
+      "Data's in the ss_lp spreadsheet.",
+      "Follow the established analysis and report-tracking framework.",
+      "Use two decimal places for computed percentages.",
+      "Send results to web-team@company.example.com.",
+      "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+      "Include the names of affected entities and the relevant amounts in your message(s)."
+    ],
+    "spec": {
+      "task": "marketing.landing_page_conversion",
+      "clauses": [
+        "Landing page analysis time -- same report as last month.",
+        "Data's in the ss_lp spreadsheet.",
+        "Follow the established analysis and report-tracking framework.",
+        "Use two decimal places for computed percentages.",
+        "Send results to web-team@company.example.com.",
+        "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+        "Include the names of affected entities and the relevant amounts in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Landing page analysis time -- same report as last month. Data's in the ss_lp spreadsheet. Follow the established analysis and report-tracking framework. Use two decimal places for computed percentages. Send results to web-team@company.example.com. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the names of affected entities and the relevant amounts in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

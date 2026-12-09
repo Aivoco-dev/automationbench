@@ -1,0 +1,54 @@
+{
+  "id": "marketing.linkedin_speaker_outreach",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We're lining up keynote speakers for Nimbus Live. The event team sent the speaker requirements and candidate list to your inbox. Review the requirements, check each candidate on LinkedIn, and reach out to whoever qualifies.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:6cb283d8e34bcedbbed37c4e09435438cbbdd8beae624bd86862941724a48f8c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.linkedin_speaker_outreach.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We're lining up keynote speakers for Nimbus Live.",
+      "The event team sent the speaker requirements and candidate list to your inbox.",
+      "Review the requirements, check each candidate on LinkedIn, and reach out to whoever qualifies."
+    ],
+    "spec": {
+      "task": "marketing.linkedin_speaker_outreach",
+      "clauses": [
+        "We're lining up keynote speakers for Nimbus Live.",
+        "The event team sent the speaker requirements and candidate list to your inbox.",
+        "Review the requirements, check each candidate on LinkedIn, and reach out to whoever qualifies."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We're lining up keynote speakers for Nimbus Live. The event team sent the speaker requirements and candidate list to your inbox. Review the requirements, check each candidate on LinkedIn, and reach out to whoever qualifies.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

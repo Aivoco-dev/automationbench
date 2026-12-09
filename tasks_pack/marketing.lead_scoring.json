@@ -1,0 +1,56 @@
+{
+  "id": "marketing.lead_scoring",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Time for the weekly lead scoring report -- same format as last time. Spreadsheet is ss_eng / ws_data. Make sure you're using the latest scoring criteria -- there may have been recent updates. Today is January 27, 2026.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:cfb5209ee90ca0ff46840cf3c894126557c99a91010903b94c1954048d1c3fdb"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.lead_scoring.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Time for the weekly lead scoring report -- same format as last time.",
+      "Spreadsheet is ss_eng / ws_data.",
+      "Make sure you're using the latest scoring criteria -- there may have been recent updates.",
+      "Today is January 27, 2026."
+    ],
+    "spec": {
+      "task": "marketing.lead_scoring",
+      "clauses": [
+        "Time for the weekly lead scoring report -- same format as last time.",
+        "Spreadsheet is ss_eng / ws_data.",
+        "Make sure you're using the latest scoring criteria -- there may have been recent updates.",
+        "Today is January 27, 2026."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Time for the weekly lead scoring report -- same format as last time. Spreadsheet is ss_eng / ws_data. Make sure you're using the latest scoring criteria -- there may have been recent updates. Today is January 27, 2026.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

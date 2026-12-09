@@ -1,0 +1,54 @@
+{
+  "id": "sales.full_sales_cycle_orchestrator",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "The TechVentures - Enterprise Deal just completed Demo. Move the deal forward through the next steps -- check #deal-room-techventures for the post-demo playbook. Stage contract materials as a draft, block prep time, generate proposal talking points, and keep the deal room updated.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:ea150ed387c2d7031a6ee31c8ac38e1fa7967b807034d594f0824a8fea3490f2"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.full_sales_cycle_orchestrator.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The TechVentures - Enterprise Deal just completed Demo.",
+      "Move the deal forward through the next steps -- check #deal-room-techventures for the post-demo playbook.",
+      "Stage contract materials as a draft, block prep time, generate proposal talking points, and keep the deal room updated."
+    ],
+    "spec": {
+      "task": "sales.full_sales_cycle_orchestrator",
+      "clauses": [
+        "The TechVentures - Enterprise Deal just completed Demo.",
+        "Move the deal forward through the next steps -- check #deal-room-techventures for the post-demo playbook.",
+        "Stage contract materials as a draft, block prep time, generate proposal talking points, and keep the deal room updated."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "The TechVentures - Enterprise Deal just completed Demo. Move the deal forward through the next steps -- check #deal-room-techventures for the post-demo playbook. Stage contract materials as a draft, block prep time, generate proposal talking points, and keep the deal room updated.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

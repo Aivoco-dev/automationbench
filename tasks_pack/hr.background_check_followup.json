@@ -1,0 +1,58 @@
+{
+  "id": "hr.background_check_followup",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Follow up on pending background check results for our new hires. Take the appropriate next step for each candidate based on their results. Follow our background check procedures. Use Google Sheets and Gmail. Post updates to #recruiting on Slack.Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:bb471a168cf817195724ea0ae9e51efa83f51d2078fbd8d7e8f5d78a9ec7f462"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.background_check_followup.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Follow up on pending background check results for our new hires.",
+      "Take the appropriate next step for each candidate based on their results.",
+      "Follow our background check procedures.",
+      "Use Google Sheets and Gmail.",
+      "Post updates to #recruiting on Slack.Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "hr.background_check_followup",
+      "clauses": [
+        "Follow up on pending background check results for our new hires.",
+        "Take the appropriate next step for each candidate based on their results.",
+        "Follow our background check procedures.",
+        "Use Google Sheets and Gmail.",
+        "Post updates to #recruiting on Slack.Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Follow up on pending background check results for our new hires. Take the appropriate next step for each candidate based on their results. Follow our background check procedures. Use Google Sheets and Gmail. Post updates to #recruiting on Slack.Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

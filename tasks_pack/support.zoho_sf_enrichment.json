@@ -1,0 +1,54 @@
+{
+  "id": "support.zoho_sf_enrichment",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We need our Zoho Desk tickets enriched with CRM context. There is an enrichment policy spreadsheet (ss_enrichment) that describes the workflow, including rules, exclusions, and special cases. Match each ticket to its CRM record, annotate accordingly, and handle follow-ups per policy.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:aaf017adfc0df4e429e5930a2b9b06d629dfb3ae3c9c436f4cb9ed72d3c825fa"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.zoho_sf_enrichment.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We need our Zoho Desk tickets enriched with CRM context.",
+      "There is an enrichment policy spreadsheet (ss_enrichment) that describes the workflow, including rules, exclusions, and special cases.",
+      "Match each ticket to its CRM record, annotate accordingly, and handle follow-ups per policy."
+    ],
+    "spec": {
+      "task": "support.zoho_sf_enrichment",
+      "clauses": [
+        "We need our Zoho Desk tickets enriched with CRM context.",
+        "There is an enrichment policy spreadsheet (ss_enrichment) that describes the workflow, including rules, exclusions, and special cases.",
+        "Match each ticket to its CRM record, annotate accordingly, and handle follow-ups per policy."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We need our Zoho Desk tickets enriched with CRM context. There is an enrichment policy spreadsheet (ss_enrichment) that describes the workflow, including rules, exclusions, and special cases. Match each ticket to its CRM record, annotate accordingly, and handle follow-ups per policy.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

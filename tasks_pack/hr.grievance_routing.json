@@ -1,0 +1,56 @@
+{
+  "id": "hr.grievance_routing",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Route the pending employee grievances to the appropriate handler. Update each case status and send notification emails. Follow our grievance handling procedures. Use Google Sheets and Gmail.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:471c282d55fc3d79054e8ea58aaa1a561ed354d9c1f910e1e943ed5b6446cda7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.grievance_routing.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Route the pending employee grievances to the appropriate handler.",
+      "Update each case status and send notification emails.",
+      "Follow our grievance handling procedures.",
+      "Use Google Sheets and Gmail."
+    ],
+    "spec": {
+      "task": "hr.grievance_routing",
+      "clauses": [
+        "Route the pending employee grievances to the appropriate handler.",
+        "Update each case status and send notification emails.",
+        "Follow our grievance handling procedures.",
+        "Use Google Sheets and Gmail."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Route the pending employee grievances to the appropriate handler. Update each case status and send notification emails. Follow our grievance handling procedures. Use Google Sheets and Gmail.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "finance.wave_expense_categorization",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Categorize the uncategorized bank transactions. Match each transaction to the correct expense category based on the vendor mapping rules. Update the tracker and email the categorization summary to bookkeeper@company.example.com.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:84a8c6144a14ab9e3436b7188e7216ac66cdf9a248d115ae4d0561eb275a1fe2"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.wave_expense_categorization.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Categorize the uncategorized bank transactions.",
+      "Match each transaction to the correct expense category based on the vendor mapping rules.",
+      "Update the tracker and email the categorization summary to bookkeeper@company.example.com."
+    ],
+    "spec": {
+      "task": "finance.wave_expense_categorization",
+      "clauses": [
+        "Categorize the uncategorized bank transactions.",
+        "Match each transaction to the correct expense category based on the vendor mapping rules.",
+        "Update the tracker and email the categorization summary to bookkeeper@company.example.com."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Categorize the uncategorized bank transactions. Match each transaction to the correct expense category based on the vendor mapping rules. Update the tracker and email the categorization summary to bookkeeper@company.example.com.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

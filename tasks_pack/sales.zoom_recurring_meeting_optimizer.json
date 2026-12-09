@@ -1,0 +1,56 @@
+{
+  "id": "sales.zoom_recurring_meeting_optimizer",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Today is January 21, 2026. The MajorClient account review meetings need attention. Look into how things have been going and take appropriate action. Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:99fb03d4718e25c0184b7874b20f5db886f1a0e596fb5a3727d0c9882a8a25b7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.zoom_recurring_meeting_optimizer.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Today is January 21, 2026.",
+      "The MajorClient account review meetings need attention.",
+      "Look into how things have been going and take appropriate action.",
+      "Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.zoom_recurring_meeting_optimizer",
+      "clauses": [
+        "Today is January 21, 2026.",
+        "The MajorClient account review meetings need attention.",
+        "Look into how things have been going and take appropriate action.",
+        "Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Today is January 21, 2026. The MajorClient account review meetings need attention. Look into how things have been going and take appropriate action. Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

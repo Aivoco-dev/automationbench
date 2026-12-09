@@ -1,0 +1,58 @@
+{
+  "id": "finance.qb_customer_onboard",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We just signed three new clients this week. Set them up in QuickBooks so we can start invoicing. Their info should be in our CRM. Follow our customer setup procedures before creating any records. After creating each customer in QuickBooks, send a welcome email to the client's billing contact confirming they're in our system.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:f2a2d086c98d7eaac6345da0eea5d83ef7eb5e48ed33dc2b3e707055312bf39e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.qb_customer_onboard.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We just signed three new clients this week.",
+      "Set them up in QuickBooks so we can start invoicing.",
+      "Their info should be in our CRM.",
+      "Follow our customer setup procedures before creating any records.",
+      "After creating each customer in QuickBooks, send a welcome email to the client's billing contact confirming they're in our system."
+    ],
+    "spec": {
+      "task": "finance.qb_customer_onboard",
+      "clauses": [
+        "We just signed three new clients this week.",
+        "Set them up in QuickBooks so we can start invoicing.",
+        "Their info should be in our CRM.",
+        "Follow our customer setup procedures before creating any records.",
+        "After creating each customer in QuickBooks, send a welcome email to the client's billing contact confirming they're in our system."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We just signed three new clients this week. Set them up in QuickBooks so we can start invoicing. Their info should be in our CRM. Follow our customer setup procedures before creating any records. After creating each customer in QuickBooks, send a welcome email to the client's billing contact confirming they're in our system.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

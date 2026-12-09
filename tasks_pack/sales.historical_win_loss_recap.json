@@ -1,0 +1,58 @@
+{
+  "id": "sales.historical_win_loss_recap",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Hey, time to send the monthly win/loss recap for the team. Today is February 26, 2026. Same as always. Thanks! When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the names of affected entities and the relevant amounts in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:61c3a898346cf881736afafc80cbe23d0159ef4ff446a4a39d500113d6e8e63e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.historical_win_loss_recap.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Hey, time to send the monthly win/loss recap for the team.",
+      "Today is February 26, 2026.",
+      "Same as always.",
+      "Thanks! When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+      "Include the names of affected entities and the relevant amounts in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.historical_win_loss_recap",
+      "clauses": [
+        "Hey, time to send the monthly win/loss recap for the team.",
+        "Today is February 26, 2026.",
+        "Same as always.",
+        "Thanks! When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+        "Include the names of affected entities and the relevant amounts in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Hey, time to send the monthly win/loss recap for the team. Today is February 26, 2026. Same as always. Thanks! When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the names of affected entities and the relevant amounts in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

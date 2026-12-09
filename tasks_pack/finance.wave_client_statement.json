@@ -1,0 +1,56 @@
+{
+  "id": "finance.wave_client_statement",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Generate and send monthly account statements to clients with outstanding balances. Review outstanding balances and email each client their statement showing all unpaid invoices, total balance, and aging breakdown. Follow our standard statement distribution policy. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3c1f19db94cbb228b3143a8e9e3cf65683a2d3607b087e0f162f05f3f27e2810"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.wave_client_statement.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Generate and send monthly account statements to clients with outstanding balances.",
+      "Review outstanding balances and email each client their statement showing all unpaid invoices, total balance, and aging breakdown.",
+      "Follow our standard statement distribution policy.",
+      "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round)."
+    ],
+    "spec": {
+      "task": "finance.wave_client_statement",
+      "clauses": [
+        "Generate and send monthly account statements to clients with outstanding balances.",
+        "Review outstanding balances and email each client their statement showing all unpaid invoices, total balance, and aging breakdown.",
+        "Follow our standard statement distribution policy.",
+        "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Generate and send monthly account statements to clients with outstanding balances. Review outstanding balances and email each client their statement showing all unpaid invoices, total balance, and aging breakdown. Follow our standard statement distribution policy. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

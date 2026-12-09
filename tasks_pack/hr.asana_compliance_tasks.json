@@ -1,0 +1,58 @@
+{
+  "id": "hr.asana_compliance_tasks",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Create compliance tasks in Asana for upcoming regulatory deadlines. Each deadline needs a task with the due date and responsible team. Assign each task to the responsible person on the team. Skip any deadlines that are past, completed, or have notes indicating deferral. Review all notes and any recent deadline updates before creating tasks.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:4a2a6310abe7cbf1c3ca960205fb81fb3411b02fc3733386d96c741e69b758ff"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.asana_compliance_tasks.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Create compliance tasks in Asana for upcoming regulatory deadlines.",
+      "Each deadline needs a task with the due date and responsible team.",
+      "Assign each task to the responsible person on the team.",
+      "Skip any deadlines that are past, completed, or have notes indicating deferral.",
+      "Review all notes and any recent deadline updates before creating tasks."
+    ],
+    "spec": {
+      "task": "hr.asana_compliance_tasks",
+      "clauses": [
+        "Create compliance tasks in Asana for upcoming regulatory deadlines.",
+        "Each deadline needs a task with the due date and responsible team.",
+        "Assign each task to the responsible person on the team.",
+        "Skip any deadlines that are past, completed, or have notes indicating deferral.",
+        "Review all notes and any recent deadline updates before creating tasks."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Create compliance tasks in Asana for upcoming regulatory deadlines. Each deadline needs a task with the due date and responsible team. Assign each task to the responsible person on the team. Skip any deadlines that are past, completed, or have notes indicating deferral. Review all notes and any recent deadline updates before creating tasks.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

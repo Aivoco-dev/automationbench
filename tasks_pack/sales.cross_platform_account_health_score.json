@@ -1,0 +1,54 @@
+{
+  "id": "sales.cross_platform_account_health_score",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Run the quarterly health check on our Enterprise accounts. Pull signals from all the usual platforms, score them, and update Salesforce accordingly. Flag anything that needs attention and post a summary to #account-health.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:1363108cf7c6c858787eb2d3133dacd31cfdb33394ea50966dbe6ac9e94fc754"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.cross_platform_account_health_score.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run the quarterly health check on our Enterprise accounts.",
+      "Pull signals from all the usual platforms, score them, and update Salesforce accordingly.",
+      "Flag anything that needs attention and post a summary to #account-health."
+    ],
+    "spec": {
+      "task": "sales.cross_platform_account_health_score",
+      "clauses": [
+        "Run the quarterly health check on our Enterprise accounts.",
+        "Pull signals from all the usual platforms, score them, and update Salesforce accordingly.",
+        "Flag anything that needs attention and post a summary to #account-health."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Run the quarterly health check on our Enterprise accounts. Pull signals from all the usual platforms, score them, and update Salesforce accordingly. Flag anything that needs attention and post a summary to #account-health.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

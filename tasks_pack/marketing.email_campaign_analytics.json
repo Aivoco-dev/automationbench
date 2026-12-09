@@ -1,0 +1,56 @@
+{
+  "id": "marketing.email_campaign_analytics",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Post the monthly email campaign summary. Same format as last month. Today is January 27, 2026. Include the names of affected entities and the relevant amounts in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8dedbf9333c79b886fd1a49303d08866aeb3714c33cee69ff982b7632ff970e3"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.email_campaign_analytics.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Post the monthly email campaign summary.",
+      "Same format as last month.",
+      "Today is January 27, 2026.",
+      "Include the names of affected entities and the relevant amounts in your message(s)."
+    ],
+    "spec": {
+      "task": "marketing.email_campaign_analytics",
+      "clauses": [
+        "Post the monthly email campaign summary.",
+        "Same format as last month.",
+        "Today is January 27, 2026.",
+        "Include the names of affected entities and the relevant amounts in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Post the monthly email campaign summary. Same format as last month. Today is January 27, 2026. Include the names of affected entities and the relevant amounts in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

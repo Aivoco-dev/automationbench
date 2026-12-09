@@ -1,0 +1,54 @@
+{
+  "id": "support.hiver_escalation_patterns",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We're seeing some recurring themes in our escalated Hiver conversations. There's a pattern definitions spreadsheet (ss_patterns) that should help you classify them. Log what you find, create tickets for the serious ones, and share the analysis with the ops channel.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:198397741b39d09298260e14e6070568df99636742e5a52006c77b3310826f48"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.hiver_escalation_patterns.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We're seeing some recurring themes in our escalated Hiver conversations.",
+      "There's a pattern definitions spreadsheet (ss_patterns) that should help you classify them.",
+      "Log what you find, create tickets for the serious ones, and share the analysis with the ops channel."
+    ],
+    "spec": {
+      "task": "support.hiver_escalation_patterns",
+      "clauses": [
+        "We're seeing some recurring themes in our escalated Hiver conversations.",
+        "There's a pattern definitions spreadsheet (ss_patterns) that should help you classify them.",
+        "Log what you find, create tickets for the serious ones, and share the analysis with the ops channel."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We're seeing some recurring themes in our escalated Hiver conversations. There's a pattern definitions spreadsheet (ss_patterns) that should help you classify them. Log what you find, create tickets for the serious ones, and share the analysis with the ops channel.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

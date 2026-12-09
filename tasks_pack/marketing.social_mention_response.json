@@ -1,0 +1,54 @@
+{
+  "id": "marketing.social_mention_response",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Review unresponded social mentions (ss_mentions / ws_unresponded) and draft responses using the priority rules the social media lead shared. Add drafts to the response queue (ss_responses / ws_queue). Today is January 27, 2026.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:273556eec0fa1d33c42658c053e2435c447ddc11e0c583e9b0a0f1355d0d4f56"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.social_mention_response.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Review unresponded social mentions (ss_mentions / ws_unresponded) and draft responses using the priority rules the social media lead shared.",
+      "Add drafts to the response queue (ss_responses / ws_queue).",
+      "Today is January 27, 2026."
+    ],
+    "spec": {
+      "task": "marketing.social_mention_response",
+      "clauses": [
+        "Review unresponded social mentions (ss_mentions / ws_unresponded) and draft responses using the priority rules the social media lead shared.",
+        "Add drafts to the response queue (ss_responses / ws_queue).",
+        "Today is January 27, 2026."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Review unresponded social mentions (ss_mentions / ws_unresponded) and draft responses using the priority rules the social media lead shared. Add drafts to the response queue (ss_responses / ws_queue). Today is January 27, 2026.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

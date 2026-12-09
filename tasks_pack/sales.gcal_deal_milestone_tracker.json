@@ -1,0 +1,54 @@
+{
+  "id": "sales.gcal_deal_milestone_tracker",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Review calendar meeting history for deals still in early pipeline stages and update their opportunity stages to reflect what's actually happened. Use our stage mapping: Discovery/Intro meetings = 'Discovery', Demo/Technical meetings = 'Demo', Proposal/Pricing meetings = 'Proposal', Executive/Contract meetings = 'Negotiation'. Log any stage changes with a note and post a milestone summary to #pipeline-updates.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:045971612db88fcbc81f94139d5975d72f32993579bdcc7723d3320e62f16967"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.gcal_deal_milestone_tracker.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Review calendar meeting history for deals still in early pipeline stages and update their opportunity stages to reflect what's actually happened.",
+      "Use our stage mapping: Discovery/Intro meetings = 'Discovery', Demo/Technical meetings = 'Demo', Proposal/Pricing meetings = 'Proposal', Executive/Contract meetings = 'Negotiation'.",
+      "Log any stage changes with a note and post a milestone summary to #pipeline-updates."
+    ],
+    "spec": {
+      "task": "sales.gcal_deal_milestone_tracker",
+      "clauses": [
+        "Review calendar meeting history for deals still in early pipeline stages and update their opportunity stages to reflect what's actually happened.",
+        "Use our stage mapping: Discovery/Intro meetings = 'Discovery', Demo/Technical meetings = 'Demo', Proposal/Pricing meetings = 'Proposal', Executive/Contract meetings = 'Negotiation'.",
+        "Log any stage changes with a note and post a milestone summary to #pipeline-updates."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Review calendar meeting history for deals still in early pipeline stages and update their opportunity stages to reflect what's actually happened. Use our stage mapping: Discovery/Intro meetings = 'Discovery', Demo/Technical meetings = 'Demo', Proposal/Pricing meetings = 'Proposal', Executive/Contract meetings = 'Negotiation'. Log any stage changes with a note and post a milestone summary to #pipeline-updates.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

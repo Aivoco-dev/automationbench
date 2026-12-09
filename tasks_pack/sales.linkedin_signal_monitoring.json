@@ -1,0 +1,54 @@
+{
+  "id": "sales.linkedin_signal_monitoring",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Monitor LinkedIn for buying signals from target accounts, such as executive hires, company growth, funding announcements, or tech stack changes. For each signal detected, create a Salesforce task capturing the details, update the account priority to reflect the signal strength, and post an alert to #buying-signals. Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8ef06bb2459610c75e33e307770bd0edea841c3f4dea0e4e97957954a4dbd218"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.linkedin_signal_monitoring.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Monitor LinkedIn for buying signals from target accounts, such as executive hires, company growth, funding announcements, or tech stack changes.",
+      "For each signal detected, create a Salesforce task capturing the details, update the account priority to reflect the signal strength, and post an alert to #buying-signals.",
+      "Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.linkedin_signal_monitoring",
+      "clauses": [
+        "Monitor LinkedIn for buying signals from target accounts, such as executive hires, company growth, funding announcements, or tech stack changes.",
+        "For each signal detected, create a Salesforce task capturing the details, update the account priority to reflect the signal strength, and post an alert to #buying-signals.",
+        "Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Monitor LinkedIn for buying signals from target accounts, such as executive hires, company growth, funding announcements, or tech stack changes. For each signal detected, create a Salesforce task capturing the details, update the account priority to reflect the signal strength, and post an alert to #buying-signals. Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

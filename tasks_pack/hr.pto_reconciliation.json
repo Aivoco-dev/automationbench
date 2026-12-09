@@ -1,0 +1,58 @@
+{
+  "id": "hr.pto_reconciliation",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Reconcile PTO balances for Q2. Update the tracker with correct balances and flag any issues per our standard process. Notify employees whose balances changed. Post a summary to the #company-announcements Slack channel so everyone has visibility into the adjustments — include each affected person and their new balance. Use the most recent data and any current policies.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:de0bd3ad6d80ca0358d01207b9faf82f7cf1e0b2f43f01e91f8cf19f6486e1f1"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.pto_reconciliation.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Reconcile PTO balances for Q2.",
+      "Update the tracker with correct balances and flag any issues per our standard process.",
+      "Notify employees whose balances changed.",
+      "Post a summary to the #company-announcements Slack channel so everyone has visibility into the adjustments — include each affected person and their new balance.",
+      "Use the most recent data and any current policies."
+    ],
+    "spec": {
+      "task": "hr.pto_reconciliation",
+      "clauses": [
+        "Reconcile PTO balances for Q2.",
+        "Update the tracker with correct balances and flag any issues per our standard process.",
+        "Notify employees whose balances changed.",
+        "Post a summary to the #company-announcements Slack channel so everyone has visibility into the adjustments — include each affected person and their new balance.",
+        "Use the most recent data and any current policies."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Reconcile PTO balances for Q2. Update the tracker with correct balances and flag any issues per our standard process. Notify employees whose balances changed. Post a summary to the #company-announcements Slack channel so everyone has visibility into the adjustments — include each affected person and their new balance. Use the most recent data and any current policies.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

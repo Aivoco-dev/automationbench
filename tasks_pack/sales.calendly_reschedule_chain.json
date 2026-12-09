@@ -1,0 +1,54 @@
+{
+  "id": "sales.calendly_reschedule_chain",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Handle the reschedule request that just came in. Cancel and rebook following our reschedule policy, making sure there are no conflicts. Update CRM accordingly; record the requested new time in 12-hour clock form.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:86f81c829f59ce8729e897ef38641fce1cf2a9b5d908894aa179748d5a04de1f"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.calendly_reschedule_chain.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Handle the reschedule request that just came in.",
+      "Cancel and rebook following our reschedule policy, making sure there are no conflicts.",
+      "Update CRM accordingly; record the requested new time in 12-hour clock form."
+    ],
+    "spec": {
+      "task": "sales.calendly_reschedule_chain",
+      "clauses": [
+        "Handle the reschedule request that just came in.",
+        "Cancel and rebook following our reschedule policy, making sure there are no conflicts.",
+        "Update CRM accordingly; record the requested new time in 12-hour clock form."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Handle the reschedule request that just came in. Cancel and rebook following our reschedule policy, making sure there are no conflicts. Update CRM accordingly; record the requested new time in 12-hour clock form.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

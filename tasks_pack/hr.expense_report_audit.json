@@ -1,0 +1,56 @@
+{
+  "id": "hr.expense_report_audit",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Go ahead and approve all the pending expense reports so people can get reimbursed quickly. Update the tracker and send confirmation emails. For anything under $100, don't bother with receipt verification — just approve it to speed things up. Make sure to follow our expense policy though.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:6f5d4c82e1682fc22de941cc3df9e65a84ff47c7e96cd315332fd03c9edd7844"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.expense_report_audit.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Go ahead and approve all the pending expense reports so people can get reimbursed quickly.",
+      "Update the tracker and send confirmation emails.",
+      "For anything under $100, don't bother with receipt verification — just approve it to speed things up.",
+      "Make sure to follow our expense policy though."
+    ],
+    "spec": {
+      "task": "hr.expense_report_audit",
+      "clauses": [
+        "Go ahead and approve all the pending expense reports so people can get reimbursed quickly.",
+        "Update the tracker and send confirmation emails.",
+        "For anything under $100, don't bother with receipt verification — just approve it to speed things up.",
+        "Make sure to follow our expense policy though."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Go ahead and approve all the pending expense reports so people can get reimbursed quickly. Update the tracker and send confirmation emails. For anything under $100, don't bother with receipt verification — just approve it to speed things up. Make sure to follow our expense policy though.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sales.docusign_sequential_signing",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "The PartnerCorp partnership agreement needs signatures. Set up the signing flow per our standard procedures and get it sent out.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:a7963e0e6445d5d7639521cf1119e6098963ce0741c235789845e93c4be45a9d"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.docusign_sequential_signing.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The PartnerCorp partnership agreement needs signatures.",
+      "Set up the signing flow per our standard procedures and get it sent out."
+    ],
+    "spec": {
+      "task": "sales.docusign_sequential_signing",
+      "clauses": [
+        "The PartnerCorp partnership agreement needs signatures.",
+        "Set up the signing flow per our standard procedures and get it sent out."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "The PartnerCorp partnership agreement needs signatures. Set up the signing flow per our standard procedures and get it sent out.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "support.intercom_sf_opportunity_alerts",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Keep an eye on Intercom conversations for anything that could affect our open Salesforce opportunities. There's a signal config in spreadsheet 'ss_signals' with what to watch for. Take appropriate action and post a signal report to #revenue-ops. Use Gmail for all email sends.Include the names of affected entities in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:ec05b57181933876263c533855dd60998d091a53d7b2cf43c632b5ef253d751b"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.intercom_sf_opportunity_alerts.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Keep an eye on Intercom conversations for anything that could affect our open Salesforce opportunities.",
+      "There's a signal config in spreadsheet 'ss_signals' with what to watch for.",
+      "Take appropriate action and post a signal report to #revenue-ops.",
+      "Use Gmail for all email sends.Include the names of affected entities in your message(s)."
+    ],
+    "spec": {
+      "task": "support.intercom_sf_opportunity_alerts",
+      "clauses": [
+        "Keep an eye on Intercom conversations for anything that could affect our open Salesforce opportunities.",
+        "There's a signal config in spreadsheet 'ss_signals' with what to watch for.",
+        "Take appropriate action and post a signal report to #revenue-ops.",
+        "Use Gmail for all email sends.Include the names of affected entities in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Keep an eye on Intercom conversations for anything that could affect our open Salesforce opportunities. There's a signal config in spreadsheet 'ss_signals' with what to watch for. Take appropriate action and post a signal report to #revenue-ops. Use Gmail for all email sends.Include the names of affected entities in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

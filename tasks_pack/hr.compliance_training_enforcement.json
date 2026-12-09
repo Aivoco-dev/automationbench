@@ -1,0 +1,54 @@
+{
+  "id": "hr.compliance_training_enforcement",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Run our training compliance enforcement process. Handle any overdue employees per the compliance handbook. Send the appropriate notifications, and CC the compliance committee only on notifications the handbook routes to them.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:bc8a060b33fa09043b2f8d1b6d0f77d854a6bf170d624cb07ccb41112630da6c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.compliance_training_enforcement.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run our training compliance enforcement process.",
+      "Handle any overdue employees per the compliance handbook.",
+      "Send the appropriate notifications, and CC the compliance committee only on notifications the handbook routes to them."
+    ],
+    "spec": {
+      "task": "hr.compliance_training_enforcement",
+      "clauses": [
+        "Run our training compliance enforcement process.",
+        "Handle any overdue employees per the compliance handbook.",
+        "Send the appropriate notifications, and CC the compliance committee only on notifications the handbook routes to them."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Run our training compliance enforcement process. Handle any overdue employees per the compliance handbook. Send the appropriate notifications, and CC the compliance committee only on notifications the handbook routes to them.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

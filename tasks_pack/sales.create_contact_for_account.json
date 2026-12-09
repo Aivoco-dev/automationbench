@@ -1,0 +1,52 @@
+{
+  "id": "sales.create_contact_for_account",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "There are new stakeholder notifications in the inbox. Process them per our contact onboarding procedures.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:1cca9451789396025025c2cb511c25c81640f54405874ab18950a90a0d2c1841"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.create_contact_for_account.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "There are new stakeholder notifications in the inbox.",
+      "Process them per our contact onboarding procedures."
+    ],
+    "spec": {
+      "task": "sales.create_contact_for_account",
+      "clauses": [
+        "There are new stakeholder notifications in the inbox.",
+        "Process them per our contact onboarding procedures."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "There are new stakeholder notifications in the inbox. Process them per our contact onboarding procedures.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

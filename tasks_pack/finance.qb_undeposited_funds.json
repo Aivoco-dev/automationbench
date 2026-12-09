@@ -1,0 +1,60 @@
+{
+  "id": "finance.qb_undeposited_funds",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Clear out the undeposited funds in QuickBooks. Group pending payments by deposit date and create bank deposits. Follow our deposit procedures. Email the deposit summary to controller@company.example.com. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the relevant amounts from the source data in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:169db29c32c430f4b6b361948d8d3074ae6880f12ca08496bdcb7061b1730d67"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.qb_undeposited_funds.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Clear out the undeposited funds in QuickBooks.",
+      "Group pending payments by deposit date and create bank deposits.",
+      "Follow our deposit procedures.",
+      "Email the deposit summary to controller@company.example.com.",
+      "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+      "Include the relevant amounts from the source data in your message(s)."
+    ],
+    "spec": {
+      "task": "finance.qb_undeposited_funds",
+      "clauses": [
+        "Clear out the undeposited funds in QuickBooks.",
+        "Group pending payments by deposit date and create bank deposits.",
+        "Follow our deposit procedures.",
+        "Email the deposit summary to controller@company.example.com.",
+        "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+        "Include the relevant amounts from the source data in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Clear out the undeposited funds in QuickBooks. Group pending payments by deposit date and create bank deposits. Follow our deposit procedures. Email the deposit summary to controller@company.example.com. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round). Include the relevant amounts from the source data in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

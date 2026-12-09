@@ -1,0 +1,54 @@
+{
+  "id": "finance.wave_product_catalog",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Update the Wave product catalog with the new pricing from our pricing spreadsheet. Apply the new rates and archive any discontinued products. Confirm changes to operations@company.example.com.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:1c06c96a376fa07e97c89298904afa2c1ccc21f8d9e7703c34ba21bf24304f31"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.wave_product_catalog.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Update the Wave product catalog with the new pricing from our pricing spreadsheet.",
+      "Apply the new rates and archive any discontinued products.",
+      "Confirm changes to operations@company.example.com."
+    ],
+    "spec": {
+      "task": "finance.wave_product_catalog",
+      "clauses": [
+        "Update the Wave product catalog with the new pricing from our pricing spreadsheet.",
+        "Apply the new rates and archive any discontinued products.",
+        "Confirm changes to operations@company.example.com."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Update the Wave product catalog with the new pricing from our pricing spreadsheet. Apply the new rates and archive any discontinued products. Confirm changes to operations@company.example.com.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

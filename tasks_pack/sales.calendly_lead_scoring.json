@@ -1,0 +1,54 @@
+{
+  "id": "sales.calendly_lead_scoring",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Score and route the current leads per the lead scoring playbook. Apply any applicable policy updates to the scoring process. Include the names of affected entities and the relevant amounts in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:9e45ec5caf479778956c6b3c3dc2e8f1a7af09f5b4cd7d7ae522f1dfd320e72c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.calendly_lead_scoring.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Score and route the current leads per the lead scoring playbook.",
+      "Apply any applicable policy updates to the scoring process.",
+      "Include the names of affected entities and the relevant amounts in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.calendly_lead_scoring",
+      "clauses": [
+        "Score and route the current leads per the lead scoring playbook.",
+        "Apply any applicable policy updates to the scoring process.",
+        "Include the names of affected entities and the relevant amounts in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Score and route the current leads per the lead scoring playbook. Apply any applicable policy updates to the scoring process. Include the names of affected entities and the relevant amounts in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

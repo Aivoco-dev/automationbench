@@ -1,0 +1,56 @@
+{
+  "id": "support.helpscout_response_audit",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Run a quality audit on HelpScout conversation responses. Check replies against the criteria in ss_audit (ws_criteria), tag any conversation with an issue 'quality-issue', log violations to ws_log, and email the report to quality@ourcompany.example.com. Skip automated/bot replies when auditing. Use Gmail for all email sends.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:ce9fffb1781e30fd9352a7bb3a9bc306b44bcaa25d2b3b0a526a20a965208fce"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.helpscout_response_audit.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run a quality audit on HelpScout conversation responses.",
+      "Check replies against the criteria in ss_audit (ws_criteria), tag any conversation with an issue 'quality-issue', log violations to ws_log, and email the report to quality@ourcompany.example.com.",
+      "Skip automated/bot replies when auditing.",
+      "Use Gmail for all email sends."
+    ],
+    "spec": {
+      "task": "support.helpscout_response_audit",
+      "clauses": [
+        "Run a quality audit on HelpScout conversation responses.",
+        "Check replies against the criteria in ss_audit (ws_criteria), tag any conversation with an issue 'quality-issue', log violations to ws_log, and email the report to quality@ourcompany.example.com.",
+        "Skip automated/bot replies when auditing.",
+        "Use Gmail for all email sends."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Run a quality audit on HelpScout conversation responses. Check replies against the criteria in ss_audit (ws_criteria), tag any conversation with an issue 'quality-issue', log violations to ws_log, and email the report to quality@ourcompany.example.com. Skip automated/bot replies when auditing. Use Gmail for all email sends.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

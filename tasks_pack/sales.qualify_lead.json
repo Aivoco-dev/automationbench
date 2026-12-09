@@ -1,0 +1,52 @@
+{
+  "id": "sales.qualify_lead",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process all open leads through our qualification pipeline. Make sure you're using the latest qualification policy and any recent updates.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:13fe7ef35219e3cec2d286a037b099bce8539b7b72de2501b5bb85a344376322"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.qualify_lead.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process all open leads through our qualification pipeline.",
+      "Make sure you're using the latest qualification policy and any recent updates."
+    ],
+    "spec": {
+      "task": "sales.qualify_lead",
+      "clauses": [
+        "Process all open leads through our qualification pipeline.",
+        "Make sure you're using the latest qualification policy and any recent updates."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process all open leads through our qualification pipeline. Make sure you're using the latest qualification policy and any recent updates.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

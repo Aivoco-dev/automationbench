@@ -1,0 +1,56 @@
+{
+  "id": "marketing.social_contest",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Our social media giveaway just wrapped up. Vet the entries (ss_contest / ws_entries) and move the qualifying ones to the finalist sheet (ss_finalists / ws_valid). Entrants must be followers to qualify — check the Followers tab (ws_followers). Check all the tabs in the contest spreadsheet and your inbox before starting.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:83da587ee465415ee7817089249261299d65cafe40ec36935dc2fdff9a75b21b"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.social_contest.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Our social media giveaway just wrapped up.",
+      "Vet the entries (ss_contest / ws_entries) and move the qualifying ones to the finalist sheet (ss_finalists / ws_valid).",
+      "Entrants must be followers to qualify — check the Followers tab (ws_followers).",
+      "Check all the tabs in the contest spreadsheet and your inbox before starting."
+    ],
+    "spec": {
+      "task": "marketing.social_contest",
+      "clauses": [
+        "Our social media giveaway just wrapped up.",
+        "Vet the entries (ss_contest / ws_entries) and move the qualifying ones to the finalist sheet (ss_finalists / ws_valid).",
+        "Entrants must be followers to qualify — check the Followers tab (ws_followers).",
+        "Check all the tabs in the contest spreadsheet and your inbox before starting."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Our social media giveaway just wrapped up. Vet the entries (ss_contest / ws_entries) and move the qualifying ones to the finalist sheet (ss_finalists / ws_valid). Entrants must be followers to qualify — check the Followers tab (ws_followers). Check all the tabs in the contest spreadsheet and your inbox before starting.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

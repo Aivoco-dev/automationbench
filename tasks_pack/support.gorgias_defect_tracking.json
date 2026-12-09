@@ -1,0 +1,54 @@
+{
+  "id": "support.gorgias_defect_tracking",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Track product defects from Gorgias tickets tagged 'defect'. Cross-reference against the product catalog in ss_defects/ws_catalog and known defects in ss_defects/ws_known — file Jira bugs for new issues (project 'QA') and log everything to ss_defects/ws_log. Reply to customers with tracking info.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:cb1e45b5aeac8e14b81bc5a7c9912f7d5a3ea20389e75327de709d799219259f"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.gorgias_defect_tracking.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Track product defects from Gorgias tickets tagged 'defect'.",
+      "Cross-reference against the product catalog in ss_defects/ws_catalog and known defects in ss_defects/ws_known — file Jira bugs for new issues (project 'QA') and log everything to ss_defects/ws_log.",
+      "Reply to customers with tracking info."
+    ],
+    "spec": {
+      "task": "support.gorgias_defect_tracking",
+      "clauses": [
+        "Track product defects from Gorgias tickets tagged 'defect'.",
+        "Cross-reference against the product catalog in ss_defects/ws_catalog and known defects in ss_defects/ws_known — file Jira bugs for new issues (project 'QA') and log everything to ss_defects/ws_log.",
+        "Reply to customers with tracking info."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Track product defects from Gorgias tickets tagged 'defect'. Cross-reference against the product catalog in ss_defects/ws_catalog and known defects in ss_defects/ws_known — file Jira bugs for new issues (project 'QA') and log everything to ss_defects/ws_log. Reply to customers with tracking info.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

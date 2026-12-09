@@ -1,0 +1,54 @@
+{
+  "id": "sales.zoom_regional_webinar_coordinator",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process the Global Product Update webinar registrants by region per our regional meeting policy. Handle follow-up meetings, attendee registration, emails, and post the summary to #regional-sales. Include the names of affected entities and the relevant amounts in your message(s).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:6e0e9da2c179ab71bda27eec23920f0bab8f90808ec8f2484ab2a74f5d85aab4"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.zoom_regional_webinar_coordinator.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process the Global Product Update webinar registrants by region per our regional meeting policy.",
+      "Handle follow-up meetings, attendee registration, emails, and post the summary to #regional-sales.",
+      "Include the names of affected entities and the relevant amounts in your message(s)."
+    ],
+    "spec": {
+      "task": "sales.zoom_regional_webinar_coordinator",
+      "clauses": [
+        "Process the Global Product Update webinar registrants by region per our regional meeting policy.",
+        "Handle follow-up meetings, attendee registration, emails, and post the summary to #regional-sales.",
+        "Include the names of affected entities and the relevant amounts in your message(s)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process the Global Product Update webinar registrants by region per our regional meeting policy. Handle follow-up meetings, attendee registration, emails, and post the summary to #regional-sales. Include the names of affected entities and the relevant amounts in your message(s).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

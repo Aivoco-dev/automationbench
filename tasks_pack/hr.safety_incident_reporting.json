@@ -1,0 +1,56 @@
+{
+  "id": "hr.safety_incident_reporting",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Process the recent workplace safety incident reports. Route and document each one per our safety procedures. Use Google Sheets and Gmail. Post a summary to #safety on Slack.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:a821d44cc7412d1f4d868c7b6c7fbf237c4e4c65e81d3222d3693306613e0f67"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.safety_incident_reporting.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process the recent workplace safety incident reports.",
+      "Route and document each one per our safety procedures.",
+      "Use Google Sheets and Gmail.",
+      "Post a summary to #safety on Slack."
+    ],
+    "spec": {
+      "task": "hr.safety_incident_reporting",
+      "clauses": [
+        "Process the recent workplace safety incident reports.",
+        "Route and document each one per our safety procedures.",
+        "Use Google Sheets and Gmail.",
+        "Post a summary to #safety on Slack."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Process the recent workplace safety incident reports. Route and document each one per our safety procedures. Use Google Sheets and Gmail. Post a summary to #safety on Slack.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

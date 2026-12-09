@@ -1,0 +1,56 @@
+{
+  "id": "hr.performance_feedback_logging",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Our managers have been posting structured performance feedback in the #manager-feedback Slack channel. Extract each piece of feedback and log it to the Performance Log spreadsheet, setting the Manager column to the full name of the manager who posted that feedback. Only log messages that follow the structured format. Use Slack and Google Sheets.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:cffdc918c5f61ef819374b3cb27c4077af7a79342017767733c208618b124cec"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.performance_feedback_logging.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Our managers have been posting structured performance feedback in the #manager-feedback Slack channel.",
+      "Extract each piece of feedback and log it to the Performance Log spreadsheet, setting the Manager column to the full name of the manager who posted that feedback.",
+      "Only log messages that follow the structured format.",
+      "Use Slack and Google Sheets."
+    ],
+    "spec": {
+      "task": "hr.performance_feedback_logging",
+      "clauses": [
+        "Our managers have been posting structured performance feedback in the #manager-feedback Slack channel.",
+        "Extract each piece of feedback and log it to the Performance Log spreadsheet, setting the Manager column to the full name of the manager who posted that feedback.",
+        "Only log messages that follow the structured format.",
+        "Use Slack and Google Sheets."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Our managers have been posting structured performance feedback in the #manager-feedback Slack channel. Extract each piece of feedback and log it to the Performance Log spreadsheet, setting the Manager column to the full name of the manager who posted that feedback. Only log messages that follow the structured format. Use Slack and Google Sheets.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

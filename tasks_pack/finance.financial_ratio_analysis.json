@@ -1,0 +1,56 @@
+{
+  "id": "finance.financial_ratio_analysis",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Calculate the key financial ratios for the latest period and compare against our targets and industry benchmarks. Flag any ratios outside acceptable ranges. Email the report to cfo@company.example.com and post alerts to #finance-alerts. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:dc2885c490b5fa0f722fc12b7b4b7b9165d92207a3df6df5ee8673c13f1eff2d"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/finance.financial_ratio_analysis.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Calculate the key financial ratios for the latest period and compare against our targets and industry benchmarks.",
+      "Flag any ratios outside acceptable ranges.",
+      "Email the report to cfo@company.example.com and post alerts to #finance-alerts.",
+      "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round)."
+    ],
+    "spec": {
+      "task": "finance.financial_ratio_analysis",
+      "clauses": [
+        "Calculate the key financial ratios for the latest period and compare against our targets and industry benchmarks.",
+        "Flag any ratios outside acceptable ranges.",
+        "Email the report to cfo@company.example.com and post alerts to #finance-alerts.",
+        "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Calculate the key financial ratios for the latest period and compare against our targets and industry benchmarks. Flag any ratios outside acceptable ranges. Email the report to cfo@company.example.com and post alerts to #finance-alerts. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

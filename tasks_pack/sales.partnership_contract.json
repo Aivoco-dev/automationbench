@@ -1,0 +1,52 @@
+{
+  "id": "sales.partnership_contract",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Complete the partnership deal contract workflow for Acme. Process the contract per our standard policies and update everything in Salesforce.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:65132850b822c04a357b5c5f71b6cc92a69d2558d7e2b2b0fdf1443e89f9fabc"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.partnership_contract.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Complete the partnership deal contract workflow for Acme.",
+      "Process the contract per our standard policies and update everything in Salesforce."
+    ],
+    "spec": {
+      "task": "sales.partnership_contract",
+      "clauses": [
+        "Complete the partnership deal contract workflow for Acme.",
+        "Process the contract per our standard policies and update everything in Salesforce."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Complete the partnership deal contract workflow for Acme. Process the contract per our standard policies and update everything in Salesforce.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

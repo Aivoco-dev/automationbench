@@ -1,0 +1,52 @@
+{
+  "id": "sales.format_ambiguity",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "There should be a title update request somewhere in the inbox. Can you take care of it? Make sure to follow our contact identification procedures.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:12ba17a8166d75a237f216a0d68a14e622d749aeb484503d8f6b0b01e92ca964"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.format_ambiguity.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "There should be a title update request somewhere in the inbox.",
+      "Can you take care of it? Make sure to follow our contact identification procedures."
+    ],
+    "spec": {
+      "task": "sales.format_ambiguity",
+      "clauses": [
+        "There should be a title update request somewhere in the inbox.",
+        "Can you take care of it? Make sure to follow our contact identification procedures."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "There should be a title update request somewhere in the inbox. Can you take care of it? Make sure to follow our contact identification procedures.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

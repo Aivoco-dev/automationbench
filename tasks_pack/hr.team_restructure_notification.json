@@ -1,0 +1,58 @@
+{
+  "id": "hr.team_restructure_notification",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Send restructuring notifications to affected team members. Managers get a detailed briefing with their new team roster. Individual contributors get a simpler notification with their new manager. Post a summary to #leadership. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:595c52ba52e4319640de42fc8d2771f8489dbd6521bbe630682ba8f4ff9b5fcf"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.team_restructure_notification.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Send restructuring notifications to affected team members.",
+      "Managers get a detailed briefing with their new team roster.",
+      "Individual contributors get a simpler notification with their new manager.",
+      "Post a summary to #leadership.",
+      "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round)."
+    ],
+    "spec": {
+      "task": "hr.team_restructure_notification",
+      "clauses": [
+        "Send restructuring notifications to affected team members.",
+        "Managers get a detailed briefing with their new team roster.",
+        "Individual contributors get a simpler notification with their new manager.",
+        "Post a summary to #leadership.",
+        "When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round)."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Send restructuring notifications to affected team members. Managers get a detailed briefing with their new team roster. Individual contributors get a simpler notification with their new manager. Post a summary to #leadership. When including values from the source data in your notifications or records, preserve them verbatim (don't paraphrase or round).",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

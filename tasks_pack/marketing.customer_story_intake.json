@@ -1,0 +1,52 @@
+{
+  "id": "marketing.customer_story_intake",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "We've got case study submissions in the inbox. Find the best one, create a HubSpot ticket titled 'Case Study Review - [Company]' to track it, and follow up with the customer.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:d536e1d2a185a2c85fa5b831e37aea9e899dc578bdb5faf99202a3bca8393a2c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.customer_story_intake.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "We've got case study submissions in the inbox.",
+      "Find the best one, create a HubSpot ticket titled 'Case Study Review - [Company]' to track it, and follow up with the customer."
+    ],
+    "spec": {
+      "task": "marketing.customer_story_intake",
+      "clauses": [
+        "We've got case study submissions in the inbox.",
+        "Find the best one, create a HubSpot ticket titled 'Case Study Review - [Company]' to track it, and follow up with the customer."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "We've got case study submissions in the inbox. Find the best one, create a HubSpot ticket titled 'Case Study Review - [Company]' to track it, and follow up with the customer.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

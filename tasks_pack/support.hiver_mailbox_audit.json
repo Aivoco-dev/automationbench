@@ -1,0 +1,56 @@
+{
+  "id": "support.hiver_mailbox_audit",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Our compliance team wants a health check on the shared mailbox. The audit criteria are in the audit spreadsheet. Review active conversations, log any issues you find, and send the report to the compliance team. Use Gmail for all email sends.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8ef78273cdfcd410dba42b117ac0be2029cc81aef4b100c31a4dacdcad9c6e0b"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/support.hiver_mailbox_audit.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Our compliance team wants a health check on the shared mailbox.",
+      "The audit criteria are in the audit spreadsheet.",
+      "Review active conversations, log any issues you find, and send the report to the compliance team.",
+      "Use Gmail for all email sends."
+    ],
+    "spec": {
+      "task": "support.hiver_mailbox_audit",
+      "clauses": [
+        "Our compliance team wants a health check on the shared mailbox.",
+        "The audit criteria are in the audit spreadsheet.",
+        "Review active conversations, log any issues you find, and send the report to the compliance team.",
+        "Use Gmail for all email sends."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Our compliance team wants a health check on the shared mailbox. The audit criteria are in the audit spreadsheet. Review active conversations, log any issues you find, and send the report to the compliance team. Use Gmail for all email sends.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

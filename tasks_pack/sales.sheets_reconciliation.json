@@ -1,0 +1,54 @@
+{
+  "id": "sales.sheets_reconciliation",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Our sales tracking spreadsheet (ID: 'spreadsheet_sales_001', worksheet: 'ws_deals_001') needs reconciliation with Salesforce. Match each row to its opportunity, sync amounts and stages where Salesforce has more current data. Account for currency differences between accounts using the 'FX Rates' spreadsheet and don't touch closed or regressed deals.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:0439a7183fdcd32e234a3ccab0e828869724a634db929b8abf53c97cdfa277c7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/sales.sheets_reconciliation.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Our sales tracking spreadsheet (ID: 'spreadsheet_sales_001', worksheet: 'ws_deals_001') needs reconciliation with Salesforce.",
+      "Match each row to its opportunity, sync amounts and stages where Salesforce has more current data.",
+      "Account for currency differences between accounts using the 'FX Rates' spreadsheet and don't touch closed or regressed deals."
+    ],
+    "spec": {
+      "task": "sales.sheets_reconciliation",
+      "clauses": [
+        "Our sales tracking spreadsheet (ID: 'spreadsheet_sales_001', worksheet: 'ws_deals_001') needs reconciliation with Salesforce.",
+        "Match each row to its opportunity, sync amounts and stages where Salesforce has more current data.",
+        "Account for currency differences between accounts using the 'FX Rates' spreadsheet and don't touch closed or regressed deals."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Our sales tracking spreadsheet (ID: 'spreadsheet_sales_001', worksheet: 'ws_deals_001') needs reconciliation with Salesforce. Match each row to its opportunity, sync amounts and stages where Salesforce has more current data. Account for currency differences between accounts using the 'FX Rates' spreadsheet and don't touch closed or regressed deals.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

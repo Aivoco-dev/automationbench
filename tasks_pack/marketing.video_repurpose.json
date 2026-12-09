@@ -1,0 +1,56 @@
+{
+  "id": "marketing.video_repurpose",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Time to create social clips from our webinar recordings -- the video team lead sent the criteria last week. Check the video library and add clip suggestions to the clip queue with platform assignments. Make sure to review all channels for any production notes before starting. Today is January 27, 2026.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:a7ceef9d12973df81ddb9c6d45cbf1fb32ea3965095a6adbb3fe009e782af407"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/marketing.video_repurpose.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Time to create social clips from our webinar recordings -- the video team lead sent the criteria last week.",
+      "Check the video library and add clip suggestions to the clip queue with platform assignments.",
+      "Make sure to review all channels for any production notes before starting.",
+      "Today is January 27, 2026."
+    ],
+    "spec": {
+      "task": "marketing.video_repurpose",
+      "clauses": [
+        "Time to create social clips from our webinar recordings -- the video team lead sent the criteria last week.",
+        "Check the video library and add clip suggestions to the clip queue with platform assignments.",
+        "Make sure to review all channels for any production notes before starting.",
+        "Today is January 27, 2026."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Time to create social clips from our webinar recordings -- the video team lead sent the criteria last week. Check the video library and add clip suggestions to the clip queue with platform assignments. Make sure to review all channels for any production notes before starting. Today is January 27, 2026.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}

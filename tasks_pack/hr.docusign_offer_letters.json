@@ -1,0 +1,58 @@
+{
+  "id": "hr.docusign_offer_letters",
+  "image": "automationbench/public",
+  "source": {
+    "release": "1.0.6",
+    "instruction": "Send out the approved offer letters through DocuSign. Each candidate needs the offer sent for signature with the correct terms. Only send offers that have been fully approved. After each approved offer is sent, update its DocuSign status in the tracker using the tracker convention. Use DocuSign and Google Sheets.",
+    "checks": [
+      "simulated app state",
+      "rubric partial credit"
+    ],
+    "verifier": [
+      "automationbench.rubric.partial_credit"
+    ],
+    "evaluator": null,
+    "digest": "sha256:860e538cb92ec483c4803cc66e626a3d32667f4a5968b7b79b935c8f812cc193"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "attempts/NNN/hr.docusign_offer_letters.json (third transcript entry)",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Send out the approved offer letters through DocuSign.",
+      "Each candidate needs the offer sent for signature with the correct terms.",
+      "Only send offers that have been fully approved.",
+      "After each approved offer is sent, update its DocuSign status in the tracker using the tracker convention.",
+      "Use DocuSign and Google Sheets."
+    ],
+    "spec": {
+      "task": "hr.docusign_offer_letters",
+      "clauses": [
+        "Send out the approved offer letters through DocuSign.",
+        "Each candidate needs the offer sent for signature with the correct terms.",
+        "Only send offers that have been fully approved.",
+        "After each approved offer is sent, update its DocuSign status in the tracker using the tracker convention.",
+        "Use DocuSign and Google Sheets."
+      ],
+      "artifacts": [],
+      "checks": [
+        "simulated app state",
+        "rubric partial credit"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release request is carried verbatim inside the benchmark prompt object; the restatement step and the rubric partial credit are the harness additions"
+  },
+  "converted": {
+    "instruction": "Send out the approved offer letters through DocuSign. Each candidate needs the offer sent for signature with the correct terms. Only send offers that have been fully approved. After each approved offer is sent, update its DocuSign status in the tracker using the tracker convention. Use DocuSign and Google Sheets.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "rubric",
+      "levels": 5
+    }
+  }
+}
